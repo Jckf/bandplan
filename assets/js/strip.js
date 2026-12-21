@@ -59,19 +59,28 @@ export function createStrip(canvas, tip, ui, on) {
   // ------------------------------------------------------------------- view
 
   let gliding = 0;
+  let goal = null;   // where a running animation ends: { a, b }
   const stillMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-  function place(na, nb) {
+  // settled is false for the frames of an animation, which are not announced.
+  function place(na, nb, settled = true) {
     const span = clamp(nb - na, MIN_SPAN, LOG_MAX - LOG_MIN);
     v.a = clamp(na, LOG_MIN, LOG_MAX - span);
     v.b = v.a + span;
-    draw.renderBase();
+    if (settled) goal = null;
+    draw.renderBase(settled);
   }
 
   // Show a view at once: what dragging, the wheel and pinching use.
   function setView(na, nb) {
     cancelAnimationFrame(gliding);
     place(na, nb);
+  }
+
+  // The view of the given span that has the log-frequency pivot at pixel x.
+  function viewAround(pivot, x, rawSpan) {
+    const span = clamp(rawSpan, MIN_SPAN, LOG_MAX - LOG_MIN);
+    return [pivot - (x / v.W) * span, pivot - (x / v.W) * span + span];
   }
 
   // Move to a view with a short animated zoom, so it is clear where it lies in
@@ -83,23 +92,20 @@ export function createStrip(canvas, tip, ui, on) {
     const a1 = clamp(na, LOG_MIN, LOG_MAX - span1), mid = a1 + span1 / 2;
     const span0 = v.b - v.a, at0 = (mid - v.a) / span0;
     if (stillMotion.matches || !v.W || (Math.abs(a1 - v.a) < 1e-9 && Math.abs(span1 - span0) < 1e-9)) return place(a1, a1 + span1);
+    goal = { a: a1, b: a1 + span1 };
     const started = performance.now(), duration = 420;
     const frame = (now) => {
       const t = Math.min((now - started) / duration, 1);
       const e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
       const span = span0 * Math.pow(span1 / span0, e);
       const at = at0 + (0.5 - at0) * e;
-      if (t < 1) { place(mid - at * span, mid - at * span + span); gliding = requestAnimationFrame(frame); }
+      if (t < 1) { place(mid - at * span, mid - at * span + span, false); gliding = requestAnimationFrame(frame); }
       else place(a1, a1 + span1);
     };
     gliding = requestAnimationFrame(frame);
   }
 
-  // Show a span of the given size with the log-frequency pivot at pixel x.
-  function setSpanAround(pivot, x, rawSpan) {
-    const span = clamp(rawSpan, MIN_SPAN, LOG_MAX - LOG_MIN);
-    setView(pivot - (x / v.W) * span, pivot - (x / v.W) * span + span);
-  }
+  const setSpanAround = (pivot, x, span) => setView(...viewAround(pivot, x, span));
 
   const zoomAt = (x, factor) => setSpanAround(v.a + (x / v.W) * (v.b - v.a), x, (v.b - v.a) * factor);
 
@@ -113,12 +119,12 @@ export function createStrip(canvas, tip, ui, on) {
   const panBy = (fraction) => setView(v.a + (v.b - v.a) * fraction, v.b + (v.b - v.a) * fraction);
 
   // The zoom buttons and keys: around the selected frequency when it is in view.
+  // A press during an animation continues from where that animation is heading.
   function zoomBy(factor) {
-    const sel = ui.sel != null ? v.xOf(ui.sel) : NaN;
+    const from = goal || v;
+    const sel = ui.sel != null ? ((Math.log10(ui.sel) - from.a) / (from.b - from.a)) * v.W : NaN;
     const x = sel > 0 && sel < v.W ? sel : v.W / 2;
-    const span = clamp((v.b - v.a) * factor, MIN_SPAN, LOG_MAX - LOG_MIN);
-    const pivot = v.a + (x / v.W) * (v.b - v.a);
-    glideTo(pivot - (x / v.W) * span, pivot - (x / v.W) * span + span);
+    glideTo(...viewAround(from.a + (x / v.W) * (from.b - from.a), x, (from.b - from.a) * factor));
   }
 
   // ---------------------------------------------------------------- tooltip

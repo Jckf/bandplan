@@ -273,7 +273,8 @@ export function createRenderer(canvas, v, ui) {
     g.fillText(text, 6, y + h / 2);
   }
 
-  function renderBase() {
+  // announce: also update the description of the canvas for screen readers.
+  function renderBase(announce = true) {
     if (!v.W) return;
     g.clearRect(0, 0, v.W, v.H);
     drawNames();
@@ -292,7 +293,7 @@ export function createRenderer(canvas, v, ui) {
     if (model.bands.length) drawBandLabels(v.axisTop + AXIS_H, BANDS_H);
     drawScale(v.axisTop);
     v.lanes.forEach((lane, i) => sideLabel(lane.label, v.tops[i], 17));
-    canvas.setAttribute("aria-label", `Frekvensspekteret, viser ${fmtFreq(v.snap(v.hzAt(0)))} til ${fmtFreq(v.snap(v.hzAt(v.W)))}`);
+    if (announce) canvas.setAttribute("aria-label", `Frekvensspekteret, viser ${fmtFreq(v.snap(v.hzAt(0)))} til ${fmtFreq(v.snap(v.hzAt(v.W)))}`);
     paint();
   }
 
