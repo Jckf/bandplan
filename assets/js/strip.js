@@ -54,11 +54,41 @@ export function createStrip(canvas, tip, ui, on) {
 
   // ------------------------------------------------------------------- view
 
-  function setView(na, nb) {
+  let gliding = 0;
+  const stillMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  function place(na, nb) {
     const span = clamp(nb - na, MIN_SPAN, LOG_MAX - LOG_MIN);
     v.a = clamp(na, LOG_MIN, LOG_MAX - span);
     v.b = v.a + span;
     draw.renderBase();
+  }
+
+  // Show a view at once: what dragging, the wheel and pinching use.
+  function setView(na, nb) {
+    cancelAnimationFrame(gliding);
+    place(na, nb);
+  }
+
+  // Move to a view with a short animated zoom, so it is clear where it lies in
+  // the spectrum. The span shrinks or grows evenly on the log scale while the
+  // middle of the target travels in a straight line to the middle of the view.
+  function glideTo(na, nb) {
+    cancelAnimationFrame(gliding);
+    const span1 = clamp(nb - na, MIN_SPAN, LOG_MAX - LOG_MIN);
+    const a1 = clamp(na, LOG_MIN, LOG_MAX - span1), mid = a1 + span1 / 2;
+    const span0 = v.b - v.a, at0 = (mid - v.a) / span0;
+    if (stillMotion.matches || !v.W || (Math.abs(a1 - v.a) < 1e-9 && Math.abs(span1 - span0) < 1e-9)) return place(a1, a1 + span1);
+    const started = performance.now(), duration = 420;
+    const frame = (now) => {
+      const t = Math.min((now - started) / duration, 1);
+      const e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      const span = span0 * Math.pow(span1 / span0, e);
+      const at = at0 + (0.5 - at0) * e;
+      if (t < 1) { place(mid - at * span, mid - at * span + span); gliding = requestAnimationFrame(frame); }
+      else place(a1, a1 + span1);
+    };
+    gliding = requestAnimationFrame(frame);
   }
 
   // Show a span of the given size with the log-frequency pivot at pixel x.
@@ -72,15 +102,19 @@ export function createStrip(canvas, tip, ui, on) {
   function showRange(lo, hi) {
     const la = Math.log10(lo), lb = Math.log10(hi);
     const pad = Math.max((lb - la) * 0.2, MIN_SPAN);
-    setView(la - pad, lb + pad);
+    glideTo(la - pad, lb + pad);
   }
 
-  const showAll = () => setView(LOG_MIN, LOG_MAX);
+  const showAll = () => glideTo(LOG_MIN, LOG_MAX);
   const panBy = (fraction) => setView(v.a + (v.b - v.a) * fraction, v.b + (v.b - v.a) * fraction);
 
+  // The zoom buttons and keys: around the selected frequency when it is in view.
   function zoomBy(factor) {
-    const x = ui.sel != null ? v.xOf(ui.sel) : NaN;
-    zoomAt(x > 0 && x < v.W ? x : v.W / 2, factor);
+    const sel = ui.sel != null ? v.xOf(ui.sel) : NaN;
+    const x = sel > 0 && sel < v.W ? sel : v.W / 2;
+    const span = clamp((v.b - v.a) * factor, MIN_SPAN, LOG_MAX - LOG_MIN);
+    const pivot = v.a + (x / v.W) * (v.b - v.a);
+    glideTo(pivot - (x / v.W) * span, pivot - (x / v.W) * span + span);
   }
 
   // ---------------------------------------------------------------- tooltip
