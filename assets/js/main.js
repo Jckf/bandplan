@@ -117,18 +117,28 @@ function markBands() {
   $("bands").querySelectorAll("button").forEach((button) => button.setAttribute("aria-pressed", inBand(model.bands[+button.dataset.i])));
 }
 
-// What the colours mean. The lanes and name rows are explained where they are chosen.
+// What the colours and signs mean. The lanes and name rows are explained where they are chosen.
 function renderLegend() {
-  const sw = (c, extra = "") => `<i style="background:${c};${extra}"></i>`;
+  const sw = (c) => `<i style="background:${c}"></i>`;
   const items = (groups) => Object.values(groups).map(([n, c]) => `<li>${sw(c)}${n}</li>`).join("");
+  const grey = SERVICE_GROUPS.other[1];
   $("legend").innerHTML = `
-    <h3>Farger i ITU, CEPT og Nkom</h3>
+    <h3>Tjenester i ITU, CEPT og Nkom</h3>
     <ul>${items(SERVICE_GROUPS)}</ul>
-    <ul><li>${sw("#9aa7a0")}Primær</li><li><i class="hatch" style="background-color:#9aa7a0"></i>Sekundær</li></ul>
-    <h3>Farger i båndplanen</h3>
+    <ul><li>${sw(grey)}Primær</li><li><i class="hatch" style="background-color:${grey}"></i>Sekundær</li></ul>
+    <h3>Båndplan</h3>
     <ul>${items(PLAN_GROUPS)}</ul>
-    <h3>Farge i Fribruk</h3>
-    <ul><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul>`;
+    <ul class="signs">
+      <li><i class="dot"></i>Kanal fra NRRLs kanalplaner, vises når du zoomer inn</li>
+      <li><i class="bar"></i>Enkeltfrekvens i båndplanen, vises når du zoomer inn</li>
+    </ul>
+    <h3>Amatør</h3>
+    <ul class="signs">
+      <li>${sw(SERVICE_GROUPS.amateur[1])}Åpent med lisensen du har valgt</li>
+      <li><i class="dashed"></i>Krever full lisens. Navnet på båndet er da nedtonet</li>
+    </ul>
+    <h3>Fribruk</h3>
+    <ul class="signs"><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul>`;
 }
 
 function renderSources() {

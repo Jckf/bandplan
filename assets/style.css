@@ -282,6 +282,10 @@ button, input { font: inherit; color: inherit; }
 .legend { font-size: 0.875rem; }
 .legend ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem 1rem; margin: 0; padding: 0; list-style: none; }
 .legend ul + ul { margin-top: 0.6rem; }
+.legend ul.signs { grid-template-columns: 1fr; }
+.legend i.dot { width: 0.45rem; height: 0.45rem; margin: 0 0.6rem 0 0.2rem; border-radius: 50%; background: var(--dial-text); vertical-align: 0.1rem; }
+.legend i.bar { width: 2px; margin: 0 0.8rem 0 0.4rem; border-radius: 0; background: var(--dial-text); }
+.legend i.dashed { background: none; border: 1px dashed var(--amber); }
 .legend li { display: grid; grid-template-columns: auto 1fr; align-items: baseline; }   /* wrapped names stay clear of the swatch */
 .legend i {
   display: inline-block;
