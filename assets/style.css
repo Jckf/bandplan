@@ -173,12 +173,14 @@ button, input { font: inherit; color: inherit; }
 .switch.small legend { float: left; padding: 0; margin-right: 0.5rem; color: #b9c8cc; }
 .switch.small span { padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); background: transparent; }
 
-.lanes-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; border: 0; margin: 0 0 0 0.75rem; padding: 0; font-size: 0.9375rem; }
+.lanes-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; border: 0; margin: 0 1rem 0 0; padding: 0; font-size: 0.9375rem; }
 .lanes-pick legend { float: left; padding: 0; margin-right: 0.5rem; color: #b9c8cc; }
 .lanes-pick input { position: absolute; opacity: 0; }
 .lanes-pick span { display: block; padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); border-radius: 999px; color: #b9c8cc; cursor: pointer; }
 .lanes-pick input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); font-weight: 500; }
 .lanes-pick input:focus-visible + span { outline: 3px solid var(--needle); outline-offset: 2px; }
+
+.view-opts > summary { margin: 0 clamp(1rem, 4vw, 3rem) 0.6rem; cursor: pointer; color: #b9c8cc; font-size: 0.9375rem; width: fit-content; }
 .legend i.hatch { background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--on-colour) 75%, transparent) 0 2px, transparent 2px 5px); }
 
 
@@ -377,8 +379,13 @@ ul.plain li { margin: 0.2rem 0; }
   .lookup input { width: 100%; }
   .detail { grid-template-columns: 1fr; gap: 1.25rem; }
   .legend { grid-template-columns: 1fr; }
-  .switch.small, .lanes-pick { margin-left: 0; width: 100%; }
+  .switch.small, .lanes-pick { margin-left: 0; margin-right: 0; width: 100%; }
   .chain th { width: 6.5rem; }
+}
+
+/* On wide screens the lane and name choices are always open, without their heading. */
+@media (min-width: 861px) {
+  .view-opts > summary { display: none; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

@@ -189,6 +189,9 @@ window.addEventListener("popstate", fromAddress);
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
+// On wide screens the choice of lanes and band names is always open.
+if (!narrow()) $("view-opts").open = true;
+
 renderPicker($("lanes"), LANES, ui.lanes, "lanes");
 renderPicker($("markers"), MARKERS, ui.markers, "markers");
 renderLegend();
