@@ -6,6 +6,8 @@ export const model = {
   services: {},     // ITU service name -> { nb, class }
   sources: {},
   rules: [],        // unique regulation rules
+  licences: [],     // ranges of the licences in Nkom's list, widest first
+  seaAir: { bands: [], points: [] },   // bands and single frequencies for sea and air
   planSegs: [],     // band plan segments, widest first
   planPoints: [],   // band plan entries on a single frequency
   channels: [],
@@ -50,6 +52,10 @@ export async function load(url) {
   model.services = data.services;
   model.sources = data.sources;
   model.zones = data.exclusion_zones;
+  // Widest first, so a narrow licence or band is drawn on top of a wide one.
+  const widestFirst = (p, q) => (q.upper_hz - q.lower_hz) - (p.upper_hz - p.lower_hz);
+  model.licences = [...data.licences].sort(widestFirst);
+  model.seaAir = { bands: [...data.sea_air.bands].sort(widestFirst), points: data.sea_air.frequencies };
   const le = data.licence_exempt;
   model.exempt = le.provisions.filter((p) => p.kind !== "mask");
   model.exemptMasks = le.provisions.filter((p) => p.kind === "mask");
@@ -151,6 +157,20 @@ const covers = (p, lo, hi) => p.ranges.some((r) => (lo === hi ? r[0] <= lo && lo
 export const exemptIn = (lo, hi = lo) => model.exempt.filter((p) => covers(p, lo, hi));
 export const masksIn = (lo, hi = lo) => model.exemptMasks.filter((p) => covers(p, lo, hi));
 export const conditionsFor = (section) => model.exemptConditions.filter((c) => c.section === section);
+
+// Licences in Nkom's list that touch the range and have not expired.
+export const licencesIn = (lo, hi = lo, day = today()) =>
+  model.licences.filter((l) => l.lower_hz <= hi && l.upper_hz >= lo && l.expires >= day);
+
+// Bands for sea and air that touch the range, and the single frequencies in it.
+// For one frequency, a named frequency within a channel's width counts.
+export function seaAirIn(lo, hi = lo) {
+  const slack = lo === hi ? (lo < 30e6 ? 500 : 12500) : 0;
+  return {
+    bands: model.seaAir.bands.filter((b) => b.lower_hz <= hi && b.upper_hz >= lo),
+    points: model.seaAir.points.filter((p) => p.hz >= lo - slack && p.hz <= hi + slack),
+  };
+}
 
 export const zonesIn = (lo, hi = lo) => model.zones.filter((z) => z.lower_hz <= hi && z.upper_hz >= lo);
 

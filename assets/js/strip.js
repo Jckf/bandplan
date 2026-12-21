@@ -2,7 +2,7 @@
 // Drawing is in strip-draw.js and input handling in strip-input.js.
 
 import { clamp, esc, num, fmtFreq, fmtRange } from "./format.js";
-import { model, findSeg, segFor, rulesAt, planAt, exemptIn, MIN_HZ, MAX_HZ } from "./model.js";
+import { model, findSeg, segFor, rulesAt, planAt, exemptIn, licencesIn, seaAirIn, MIN_HZ, MAX_HZ } from "./model.js";
 import { PLAN_GROUPS, LANES, MARKERS, STATUS, NARROW_SCREEN } from "./palette.js";
 import { createRenderer, LANE_GAP, AXIS_H, NAME_H, BANDS_H, TAG_H } from "./strip-draw.js";
 import { attachInput } from "./strip-input.js";
@@ -153,6 +153,15 @@ export function createStrip(canvas, tip, ui, on) {
       for (const p of found.slice(0, 4)) lines.push(p.title + (p.limit ? `, ${p.limit}` : ""));
       if (found.length > 4) lines.push(`og ${found.length - 4} til`);
       if (!found.length) lines.push("Ingen generell tillatelse her");
+    } else if (lane.key === "users") {
+      const holders = [...new Set(licencesIn(hz).map((l) => `${l.holder}: ${l.use}`))];
+      lines.push(...holders.slice(0, 4));
+      if (holders.length > 4) lines.push(`og ${holders.length - 4} til`);
+      const sea = seaAirIn(hz);
+      // A named frequency counts when the pointer is within a few pixels of its line.
+      const near = model.seaAir.points.filter((p) => Math.abs(v.xOf(p.hz) - x) <= 3);
+      lines.push(...near.map((p) => `${fmtFreq(p.hz)}: ${p.use}`), ...new Set(sea.bands.map((b) => b.use)));
+      if (!lines.length) lines.push("Ingen tillatelser i Nkoms oversikt her");
     } else if (lane.key === "plan") {
       const p = planAt(seg, hz).filter((q) => !q.plan);
       if (p.length) lines.push(...p.slice(0, 2).map((q) => `${PLAN_GROUPS[q.class][0]}${q.mode ? `: ${q.mode}` : ""}`));

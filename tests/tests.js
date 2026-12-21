@@ -1,7 +1,7 @@
 // Checks of the logic that decides what the page says, and of the page itself
 // in a frame. Open tests/index.html from a local web server. The result is also left in window.testResults.
 
-import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals } from "../assets/js/model.js";
+import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn } from "../assets/js/model.js";
 import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
 import { fmtFreq, fmtRange, num } from "../assets/js/format.js";
 import { MARKERS, LANES } from "../assets/js/palette.js";
@@ -91,6 +91,14 @@ check("ITU names do not overlap", MARKERS.find((m) => m.key === "itu").levels, 1
 check("waveguide bands need two levels", MARKERS.find((m) => m.key === "waveguide").levels, 2);
 check("every allocation level has a lane", ["itu_region1", "eca", "norway"].every((k) => LANES.some((l) => l.key === k)), true);
 check("27 amateur bands", model.bands.length, 27);
+
+// Licences, sea and air
+check("Nødnett is DSB's", licencesIn(382 * MHZ, 382 * MHZ, "2027-01-01").map((l) => [l.use, l.direction]), [["Nød- og beredskapssamband", "up"]]);
+check("an expired licence is left out", licencesIn(382 * MHZ, 382 * MHZ, "2099-01-01"), []);
+check("121.5 MHz is the aeronautical emergency frequency", seaAirIn(121.5 * MHZ).points.map((p) => p.footnote), ["5.200"]);
+check("a named frequency counts within a channel's width", seaAirIn(156.805 * MHZ).points.length, 1);
+check("but not a channel away", seaAirIn(156.85 * MHZ).points.length, 0);
+check("maritime VHF around channel 16", seaAirIn(156.8 * MHZ).bands.some((b) => b.kind === "maritime"), true);
 
 // The page itself, in a frame: what the checks above cannot see, such as text
 // drawn on the canvas, styles that went missing and controls that stopped working.

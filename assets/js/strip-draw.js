@@ -1,7 +1,7 @@
 // Draws the spectrum: the rows of band names, the lanes, the scale and the selection.
 
 import { clamp, num, fmtFreq, fmtRange, fmtSize, freqUnit } from "./format.js";
-import { model, activeRules } from "./model.js";
+import { model, activeRules, today } from "./model.js";
 import { SERVICE_GROUPS, PLAN_GROUPS, STATUS, EXEMPT_COLOUR, BAND_PRIORITY, cssVar } from "./palette.js";
 
 export const LANE_GAP = 6;
@@ -176,6 +176,31 @@ export function createRenderer(canvas, v, ui) {
     }
   }
 
+  // Who uses the frequencies. Upper half: the holders of licences in Nkom's
+  // list. Lower half: bands for sea and air, with lines at the frequencies
+  // named for distress, safety and navigation.
+  const SEA_AIR = { maritime: "maritime", aviation: "aeronautical" };
+  function drawUsers(y, h) {
+    const half = Math.floor(h / 2), day = today();
+    const row = (items, top, height, colourOf, textOf) => {
+      for (const it of items) {
+        const x0 = v.xOf(it.lower_hz), x1 = v.xOf(it.upper_hz);
+        if (x1 < 0 || x0 > v.W) continue;
+        const inset = x1 - x0 > 3 ? 0.5 : 0;
+        const w = block(x0 + inset, x1 - inset, top, height, colourOf(it), false, 1);
+        if (w > 30) label(textOf(it), x0, x1, top, height);
+      }
+    };
+    row(model.licences.filter((l) => l.expires >= day), y, half - 1, (l) => SERVICE_GROUPS[l.group][1], (l) => l.holder);
+    row(model.seaAir.bands, y + half, h - half, (b) => SERVICE_GROUPS[SEA_AIR[b.kind]][1], (b) => b.use);
+    for (const p of model.seaAir.points) {
+      const x = Math.round(v.xOf(p.hz));
+      if (x < 0 || x > v.W) continue;
+      g.fillStyle = colour.ink; g.fillRect(x - 1.5, y + half, 3, h - half);   // dark edge, so the line shows on any colour
+      g.fillStyle = colour.text; g.fillRect(x - 0.5, y + half, 1, h - half);
+    }
+  }
+
   function drawExempt(y, h) {
     for (const span of model.exemptSpans) {
       const x0 = v.xOf(span.lo), x1 = v.xOf(span.hi);
@@ -288,6 +313,7 @@ export function createRenderer(canvas, v, ui) {
       if (lane.key === "regulation") drawRegulation(y, lane.h);
       else if (lane.key === "plan") drawPlan(y, lane.h);
       else if (lane.key === "exempt") drawExempt(y, lane.h);
+      else if (lane.key === "users") drawUsers(y, lane.h);
       else drawAllocations(lane.key, y, lane.h);
     });
     if (model.bands.length) drawBandLabels(v.axisTop + AXIS_H, BANDS_H);

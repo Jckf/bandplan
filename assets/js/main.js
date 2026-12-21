@@ -137,6 +137,12 @@ function renderLegend() {
       <li>${sw(SERVICE_GROUPS.amateur[1])}Åpent med lisensen du har valgt</li>
       <li><i class="dashed"></i>Krever full lisens. Navnet på båndet er da nedtonet</li>
     </ul>
+    <h3>Brukere</h3>
+    <ul class="signs">
+      <li>${sw(SERVICE_GROUPS.mobile[1])}Øverst: hvem som har tillatelse, med farge etter tjeneste</li>
+      <li>${sw(SERVICE_GROUPS.maritime[1])}Nederst: bånd for sjøfart og luftfart</li>
+      <li><i class="bar"></i>Frekvens for nød, sikkerhet eller navigasjon</li>
+    </ul>
     <h3>Fribruk</h3>
     <ul class="signs"><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul>`;
 }

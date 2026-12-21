@@ -1,7 +1,7 @@
 // The answer and the detail blocks below the spectrum.
 
 import { esc, num, fmtFreq, fmtRange, fmtSize, fmtDate, freqUnit, listAnd } from "./format.js";
-import { model, exemptIn, masksIn, conditionsFor, zonesIn } from "./model.js";
+import { model, exemptIn, masksIn, conditionsFor, zonesIn, licencesIn, seaAirIn } from "./model.js";
 import { PLAN_GROUPS, STATUS } from "./palette.js";
 import { frequencyVerdict, rangeVerdict, LICENCE, powerUnit } from "./verdict.js";
 
@@ -137,6 +137,29 @@ function exemptBlock(lo, hi = lo) {
     <p class="src">Bindende. <a href="${esc(src.url)}">Fribruksforskriften</a>, sist endret ved ${esc(src.last_amended || "")}. Tekst fra Lovdata. Bruken er ikke beskyttet mot forstyrrelser, og dette er ikke amatørradio: amatørlisensen gir ingen ekstra rettigheter her.${zoneNote(lo, hi)}</p></section>`;
 }
 
+// Who holds licences here in Nkom's list, and what sea and air use the
+// frequencies for. Open when the list is short.
+const DIRECTION = { up: " (opplink)", down: " (nedlink)" };
+function usersBlock(lo, hi = lo) {
+  const licences = licencesIn(lo, hi).sort((p, q) => p.lower_hz - q.lower_hz || p.holder.localeCompare(q.holder, "nb"));
+  const { bands, points } = seaAirIn(lo, hi);
+  if (!licences.length && !bands.length && !points.length) return "";
+  const where = (l) => (l.national ? "hele landet" : l.area || "deler av landet");
+  const byHolder = new Map();
+  for (const l of licences) byHolder.set(l.holder, [...(byHolder.get(l.holder) || []), l]);
+  const holders = [...byHolder].map(([holder, list]) => `<li><b>${esc(holder)}</b><ul class="plain">${list.map((l) =>
+    `<li>${fmtRange(l.lower_hz, l.upper_hz)}${DIRECTION[l.direction] || ""}: ${esc(l.use)}, ${esc(where(l))}, til ${fmtDate(l.expires)}</li>`).join("")}</ul></li>`).join("");
+  const sea = [
+    ...points.map((p) => `<li><b>${fmtFreq(p.hz)}</b>: ${esc(p.use)} <span class="ref">ITU ${esc(p.footnote)}</span></li>`),
+    ...bands.map((b) => `<li>${fmtRange(b.lower_hz, b.upper_hz)}: ${esc(b.use)}</li>`),
+  ].join("");
+  const count = byHolder.size + points.length + bands.length;
+  return `<details class="block users"${count <= 6 ? " open" : ""}><summary>Tillatelser, sjøfart og luftfart</summary>
+    ${holders ? `<h3>Tillatelser</h3><ul class="plain">${holders}</ul>` : ""}
+    ${sea ? `<h3>Sjøfart og luftfart</h3><ul class="plain">${sea}</ul>` : ""}
+    <p class="src">Tillatelsene er fra <a href="${esc(model.sources.licences.url)}">Nkoms oversikt</a>, hentet ${fmtDate(model.sources.licences.retrieved)}. Den har ikke alle tillatelser i Norge. Bånd for sjøfart og luftfart er fra Nkoms frekvensplan, og enkeltfrekvensene fra ITUs radioreglement.</p></details>`;
+}
+
 function usesBlock(segs) {
   const apps = [...new Set(segs.flatMap((s) => s.applications))].sort();
   if (!apps.length) return "";
@@ -192,6 +215,7 @@ function renderFrequency(ui, verdict, body) {
     <div>
       ${chainBlock("Hvem bruker frekvensen", (k) => seg.allocations[k], `Gjelder ${fmtRange(seg.lower_hz, seg.upper_hz)}.`)}
       ${notes.length ? `<section class="block"><h2>Der kildene spriker</h2><ul class="notes">${notes.map((n) => `<li>${n}</li>`).join("")}</ul></section>` : ""}
+      ${usersBlock(hz)}
       ${usesBlock([seg])}
       ${seg.footnotes.length ? `<details class="block footnotes" id="fn"><summary>Fotnoter (${seg.footnotes.length})</summary><p class="src" id="fn-status">Henter fotnoter …</p><dl id="fn-list" lang="en"></dl></details>` : ""}
     </div>`;
@@ -277,6 +301,7 @@ function renderRange(ui, verdict, body, zoomTo) {
     <div>${rulesBlock("Regler i området", shown, !mine.length)}${planBlock}${exemptBlock(lo, hi)}</div>
     <div>${chainBlock("Hvem bruker frekvensene", (k) => unionServices(segs, k),
       `Samlet for hele området, som dekker ${segs.length} ${segs.length === 1 ? "segment" : "segmenter"}. En tjeneste står som primær hvis den er det i minst ett av dem. Klikk på en frekvens for detaljer.`)}
+      ${usersBlock(lo, hi)}
       ${usesBlock(segs)}</div>`;
 }
 
