@@ -7,7 +7,7 @@ import { SERVICE_GROUPS, PLAN_GROUPS, STATUS, EXEMPT_COLOUR, BAND_PRIORITY, cssV
 export const LANE_GAP = 6;
 export const AXIS_H = 34;
 export const NAME_H = 22;   // one level in a row of band names above the lanes
-export const BANDS_H = 20;   // the amateur band names under the scale
+export const BANDS_H = 20;   // one row of amateur band names under the scale
 export const TAG_H = 24;    // room under the scale for the tag of the selected frequency
 const UI_FONT = "Barlow, sans-serif";
 const SCALE_FONT = "'Barlow Condensed', Barlow, sans-serif";
@@ -93,29 +93,40 @@ export function createRenderer(canvas, v, ui) {
   }
 
   // The names of the amateur bands under the scale, below their marks. Where names would collide
-  // the better known band wins; the rest appear when zoomed in. Each name hangs
+  // they move to a second row, the better known band first. Each name hangs
   // from a line that starts at the scale. Clicking a name
   // selects the band, so where each was drawn is kept in v.bandLabels.
   function drawBandLabels(y, h) {
     v.bandLabels = [];
     const rank = (b) => { const i = BAND_PRIORITY.indexOf(b.name); return i < 0 ? BAND_PRIORITY.length : i; };
     g.font = `600 13px ${SCALE_FONT}`;
-    g.textBaseline = "middle"; g.textAlign = "center";
     for (const band of [...model.bands].sort((p, q) => rank(p) - rank(q))) {
       const b0 = v.xOf(band.lower_hz), b1 = v.xOf(band.upper_hz);
       if (b1 < 0 || b0 > v.W) continue;
       const w = g.measureText(band.name).width + 10;
       const mid = clamp((Math.max(b0, 0) + Math.min(b1, v.W)) / 2, w / 2 + Math.min(v.gutter, 8), v.W - w / 2);
       const x0 = mid - w / 2, x1 = mid + w / 2;
-      if (v.bandLabels.some((l) => x0 < l.x1 + 3 && x1 > l.x0 - 3)) continue;
-      v.bandLabels.push({ x0, x1, y0: y, y1: y + h, band });
-      const locked = ui.licence === "limited" && !band.limited;
-      // A line from the scale down to the name, at the band's place on the scale.
-      const at = Math.round(clamp((b0 + b1) / 2, x0 + 4, x1 - 4)) + 0.5;
-      g.strokeStyle = alpha(SERVICE_GROUPS.amateur[1], locked ? 0.4 : 0.8); g.lineWidth = 1;
-      g.beginPath(); g.moveTo(at, v.axisTop + 1); g.lineTo(at, y + 2); g.stroke();
-      g.fillStyle = locked ? alpha(colour.text, 0.55) : colour.text;
-      g.fillText(band.name, mid, y + h / 2 + 2);
+      // The first row with room; a name that fits in none waits until the view is zoomed in.
+      let row = 0;
+      while (row < v.bandRows && v.bandLabels.some((l) => l.row === row && x0 < l.x1 + 3 && x1 > l.x0 - 3)) row++;
+      if (row === v.bandRows) continue;
+      v.bandLabels.push({ x0, x1, y0: y + row * h, y1: y + (row + 1) * h, row, mid, band,
+        at: Math.round(clamp((b0 + b1) / 2, x0 + 4, x1 - 4)) + 0.5,   // the band's place on the scale
+        locked: ui.licence === "limited" && !band.limited });
+    }
+    // Lines from the scale down to each name, then the names on a backing, so a
+    // line to the second row passes behind the names in the first.
+    g.lineWidth = 1;
+    for (const l of v.bandLabels) {
+      g.strokeStyle = alpha(SERVICE_GROUPS.amateur[1], l.locked ? 0.4 : 0.8);
+      g.beginPath(); g.moveTo(l.at, v.axisTop + 1); g.lineTo(l.at, l.y0 + 2); g.stroke();
+    }
+    g.textBaseline = "middle"; g.textAlign = "center";
+    for (const l of v.bandLabels) {
+      g.fillStyle = colour.glass;
+      g.fillRect(l.x0, l.y0 + 3, l.x1 - l.x0, h - 3);
+      g.fillStyle = l.locked ? alpha(colour.text, 0.55) : colour.text;
+      g.fillText(l.band.name, l.mid, l.y0 + h / 2 + 2);
     }
   }
 

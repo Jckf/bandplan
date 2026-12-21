@@ -24,6 +24,7 @@ export function createStrip(canvas, tip, ui, on) {
     lanes: [], tops: [], axisTop: 0,   // lanes shown, where each starts, and where the scale starts
     rows: [], headH: 0,                // rows of band names shown, and their total height
     bandLabels: [],                    // where the amateur band names were drawn: { x0, x1, y0, y1, band }
+    bandRows: 1,                       // rows available for those names
     xOf: (hz) => ((Math.log10(hz) - v.a) / (v.b - v.a)) * v.W,
     hzAt: (x) => Math.pow(10, v.a + (x / v.W) * (v.b - v.a)),
     // Round a position to a precision that makes sense at the current zoom.
@@ -33,6 +34,8 @@ export function createStrip(canvas, tip, ui, on) {
       return Math.max(Math.round(hz / step) * step, 1);
     },
   };
+
+  const narrowScreen = window.matchMedia("(max-width: 860px)");
 
   // Which lanes and rows are shown decides where each one sits and how tall the canvas is.
   function layout() {
@@ -45,7 +48,9 @@ export function createStrip(canvas, tip, ui, on) {
     });
     v.tops = v.lanes.map((_, i) => v.headH + v.lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
     v.axisTop = v.lanes.reduce((y, l) => y + l.h + LANE_GAP, v.headH);
-    canvas.style.height = `${v.axisTop + AXIS_H + BANDS_H + TAG_H}px`;
+    // Narrow screens have the band shortcuts above the spectrum, so one row of names is enough there.
+    v.bandRows = narrowScreen.matches ? 1 : 2;
+    canvas.style.height = `${v.axisTop + AXIS_H + v.bandRows * BANDS_H + TAG_H}px`;
   }
   layout();
 
@@ -220,6 +225,7 @@ export function createStrip(canvas, tip, ui, on) {
   });
 
   new ResizeObserver(draw.resize).observe(canvas);
+  narrowScreen.addEventListener("change", () => { layout(); draw.resize(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw.renderBase);
 
   return {
