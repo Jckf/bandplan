@@ -32,6 +32,7 @@ const strip = createStrip($("strip"), $("tip"), ui, {
   // Steps with the arrow keys replace the address instead of adding to the history.
   freq: (hz, step) => selectFreq(hz, { push: !step }),
   range: (lo, hi, bandName) => selectRange(lo, hi, { bandName }),
+  band: (band) => selectBand(band),
 });
 
 const narrow = () => window.matchMedia("(max-width: 860px)").matches;

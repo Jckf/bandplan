@@ -14,7 +14,7 @@ const MIN_SPAN = 2e-5;
 /**
  * ui: { sel, range, licence, dragMode, lanes, markers } owned by the caller. lanes and markers are Sets
  * of the keys of the lanes and the rows of band names to show.
- * on: { freq(hz, step), range(lo, hi, bandName?) } called when the user picks something.
+ * on: { freq(hz, step), range(lo, hi, bandName?), band(band) } called when the user picks something.
  * step is true when the frequency was moved with the arrow keys.
  */
 export function createStrip(canvas, tip, ui, on) {
@@ -23,6 +23,7 @@ export function createStrip(canvas, tip, ui, on) {
     W: 0, H: 0, a: LOG_MIN, b: LOG_MAX, hover: null, gutter: 64,
     lanes: [], tops: [], axisTop: 0,   // lanes shown, where each starts, and where the scale starts
     rows: [], headH: 0,                // rows of band names shown, and their total height
+    bandLabels: [],                    // where the amateur band names were drawn: { x0, x1, y0, y1, band }
     xOf: (hz) => ((Math.log10(hz) - v.a) / (v.b - v.a)) * v.W,
     hzAt: (x) => Math.pow(10, v.a + (x / v.W) * (v.b - v.a)),
     // Round a position to a precision that makes sense at the current zoom.
@@ -42,8 +43,9 @@ export function createStrip(canvas, tip, ui, on) {
       v.headH += row.h;
       return row;
     });
-    v.tops = v.lanes.map((_, i) => v.headH + v.lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
-    v.axisTop = v.lanes.reduce((y, l) => y + l.h + LANE_GAP, v.headH);
+    let y = v.headH;
+    v.tops = v.lanes.map((l) => { const top = y + (l.head || 0); y = top + l.h + LANE_GAP; return top; });
+    v.axisTop = y;
     canvas.style.height = `${v.axisTop + AXIS_H + TAG_H}px`;
   }
   layout();
@@ -84,11 +86,14 @@ export function createStrip(canvas, tip, ui, on) {
   // ---------------------------------------------------------------- tooltip
 
   const rowAt = (y) => v.rows.find((r) => y < r.y + r.h);
+  const bandLabelAt = (x, y) => v.bandLabels.find((l) => x >= l.x0 && x <= l.x1 && y >= l.y0 && y <= l.y1);
 
   function describe(x, y) {
     const hz = v.hzAt(x), seg = findSeg(hz);
     const lane = v.lanes[v.tops.findIndex((t, i) => y >= t && y < t + v.lanes[i].h)];
     const lines = [];
+    const named = bandLabelAt(x, y);
+    if (named) return [named.band.name, [fmtRange(named.band.lower_hz, named.band.upper_hz)]];
     if (y < v.headH) {
       const row = rowAt(y);
       const here = row.bands.filter((q) => hz >= q.lo && hz < q.hi);
@@ -152,6 +157,8 @@ export function createStrip(canvas, tip, ui, on) {
 
   function click(x, y) {
     const hz = v.hzAt(x);
+    const label = bandLabelAt(x, y);
+    if (label) return on.band(label.band);
     if (y < v.headH) {
       // On a band name: select that band, the narrowest if several overlap here.
       const row = rowAt(y);
@@ -176,6 +183,7 @@ export function createStrip(canvas, tip, ui, on) {
     setView, setSpanAround, zoomAt, zoomBy, panBy, showAll, click, step,
     range: (lo, hi) => on.range(lo, hi),
     paint: draw.paint, showTip, hint, hideTip,
+    overLabel: (x, y) => !!bandLabelAt(x, y) || y < v.headH,
   });
 
   new ResizeObserver(draw.resize).observe(canvas);

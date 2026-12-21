@@ -6,7 +6,8 @@ import { MIN_HZ, MAX_HZ } from "./model.js";
 /**
  * v: the shared view state. ui: { sel, range, dragMode } owned by the page.
  * act: what the input can ask for: setView, zoomAt, zoomBy, panBy, showAll,
- * click(x, y), range(lo, hi), step(hz), paint, showTip(x, y), hint(x, y, text), hideTip.
+ * click(x, y), range(lo, hi), step(hz), paint, showTip(x, y), hint(x, y, text), hideTip,
+ * overLabel(x, y): whether the point is on a name that can be clicked.
  */
 export function attachInput(canvas, v, ui, act) {
   const pointers = new Map();
@@ -61,7 +62,7 @@ export function attachInput(canvas, v, ui, act) {
       }
     }
     if (e.pointerType === "mouse" && !pointers.size) {
-      canvas.style.cursor = e.offsetY >= v.axisTop || ui.dragMode === "pan" ? "grab" : "";
+      canvas.style.cursor = act.overLabel(e.offsetX, e.offsetY) ? "pointer" : e.offsetY >= v.axisTop || ui.dragMode === "pan" ? "grab" : "";
       v.hover = v.hzAt(e.offsetX);
       act.paint();
       act.showTip(e.offsetX, e.offsetY);

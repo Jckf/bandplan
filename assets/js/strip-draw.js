@@ -2,7 +2,7 @@
 
 import { clamp, num, fmtFreq, fmtRange, fmtSize, freqUnit } from "./format.js";
 import { model, activeRules } from "./model.js";
-import { SERVICE_GROUPS, PLAN_GROUPS, STATUS, EXEMPT_COLOUR, cssVar } from "./palette.js";
+import { SERVICE_GROUPS, PLAN_GROUPS, STATUS, EXEMPT_COLOUR, BAND_PRIORITY, cssVar } from "./palette.js";
 
 export const LANE_GAP = 6;
 export const AXIS_H = 34;
@@ -88,6 +88,27 @@ export function createRenderer(canvas, v, ui) {
         block(x0 + inset, x1 - inset, y, h, SERVICE_GROUPS[sv.class][1], main.status === "secondary");
         if (list.length === 1) label(sv.nb, x0, x1, y, h);
       }
+    }
+  }
+
+  // The names of the amateur bands above their marks. Where names would collide
+  // the better known band wins; the rest appear when zoomed in. Clicking a name
+  // selects the band, so where each was drawn is kept in v.bandLabels.
+  function drawBandLabels(y, h) {
+    v.bandLabels = [];
+    const rank = (b) => { const i = BAND_PRIORITY.indexOf(b.name); return i < 0 ? BAND_PRIORITY.length : i; };
+    g.font = `600 13px ${SCALE_FONT}`;
+    g.textBaseline = "middle"; g.textAlign = "center";
+    for (const band of [...model.bands].sort((p, q) => rank(p) - rank(q))) {
+      const b0 = v.xOf(band.lower_hz), b1 = v.xOf(band.upper_hz);
+      if (b1 < 0 || b0 > v.W) continue;
+      const w = g.measureText(band.name).width + 10;
+      const mid = clamp((Math.max(b0, 0) + Math.min(b1, v.W)) / 2, w / 2 + Math.min(v.gutter, 8), v.W - w / 2);
+      const x0 = mid - w / 2, x1 = mid + w / 2;
+      if (v.bandLabels.some((l) => x0 < l.x1 + 3 && x1 > l.x0 - 3)) continue;
+      v.bandLabels.push({ x0, x1, y0: y, y1: y + h, band });
+      g.fillStyle = ui.licence === "limited" && !band.limited ? alpha(colour.text, 0.55) : colour.text;
+      g.fillText(band.name, mid, y + h / 2 + 1);
     }
   }
 
@@ -235,12 +256,13 @@ export function createRenderer(canvas, v, ui) {
     drawNames();
     g.font = `600 13px ${SCALE_FONT}`;
     v.gutter = Math.max(0, ...v.lanes.map((l) => g.measureText(l.label).width)) + 16;
+    v.bandLabels = [];
     v.lanes.forEach((lane, i) => {
       const y = v.tops[i];
       g.fillStyle = colour.lane;
       g.fillRect(0, y, v.W, lane.h);
       if (!model.segs.length) return;
-      if (lane.key === "regulation") drawRegulation(y, lane.h);
+      if (lane.key === "regulation") { drawBandLabels(y - lane.head, lane.head); drawRegulation(y, lane.h); }
       else if (lane.key === "plan") drawPlan(y, lane.h);
       else if (lane.key === "exempt") drawExempt(y, lane.h);
       else drawAllocations(lane.key, y, lane.h);
