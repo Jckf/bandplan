@@ -180,7 +180,11 @@ button, input { font: inherit; color: inherit; }
 .lanes-pick input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); font-weight: 500; }
 .lanes-pick input:focus-visible + span { outline: 3px solid var(--needle); outline-offset: 2px; }
 
-.view-opts > summary { margin: 0 clamp(1rem, 4vw, 3rem) 0.6rem; cursor: pointer; color: #b9c8cc; font-size: 0.9375rem; width: fit-content; }
+.dial-tools .view-toggle { margin-left: 0.75rem; }
+.dial-tools .view-toggle::after { content: " ▾"; }
+.dial-tools .view-toggle[aria-expanded="true"] { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); }
+.dial-tools .view-toggle[aria-expanded="true"]::after { content: " ▴"; }
+.view-opts[hidden] { display: none; }
 .legend i.hatch { background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--on-colour) 75%, transparent) 0 2px, transparent 2px 5px); }
 
 .update { margin: 0; padding: 0.6rem clamp(1rem, 4vw, 3rem); background: var(--amber); color: var(--on-colour); font-weight: 500; }
@@ -387,12 +391,8 @@ ul.plain li { margin: 0.2rem 0; }
   .detail { grid-template-columns: 1fr; gap: 1.25rem; }
   .legend { grid-template-columns: 1fr; }
   .switch.small, .lanes-pick { margin-left: 0; margin-right: 0; width: 100%; }
+  .dial-tools .view-toggle { margin-left: 0; }
   .chain th { width: 6.5rem; }
-}
-
-/* On wide screens the lane and name choices are always open, without their heading. */
-@media (min-width: 861px) {
-  .view-opts > summary { display: none; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

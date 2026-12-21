@@ -198,8 +198,12 @@ if ("serviceWorker" in navigator) {
 }
 $("reload").addEventListener("click", () => location.reload());
 
-// On wide screens the choice of lanes and band names is always open.
-if (!narrow()) $("view-opts").open = true;
+// The choice of lanes and band names sits behind one button.
+$("view-toggle").addEventListener("click", (e) => {
+  const open = $("view-opts").hidden;
+  $("view-opts").hidden = !open;
+  e.currentTarget.setAttribute("aria-expanded", open);
+});
 
 renderPicker($("lanes"), LANES, ui.lanes, "lanes");
 renderPicker($("markers"), MARKERS, ui.markers, "markers");

@@ -51,18 +51,16 @@
         <label><input type="radio" name="drag" value="select"><span>velge område</span></label>
         <label><input type="radio" name="drag" value="pan"><span>flytte</span></label>
       </fieldset>
+      <button type="button" id="view-toggle" class="view-toggle" aria-expanded="false" aria-controls="view-opts">Visning</button>
     </div>
-    <details class="view-opts" id="view-opts">
-      <summary>Velg lag og båndnavn</summary>
-      <div class="dial-tools">
+    <div class="dial-tools view-opts" id="view-opts" hidden>
         <fieldset class="lanes-pick" id="lanes">
           <legend>Vis lag</legend>
         </fieldset>
         <fieldset class="lanes-pick" id="markers">
           <legend>Vis båndnavn</legend>
         </fieldset>
-      </div>
-    </details>
+    </div>
     <div class="strip-wrap">
       <canvas id="strip" tabindex="0" role="application" aria-label="Frekvensspekteret" aria-describedby="strip-help"></canvas>
       <div id="tip" class="tip" hidden></div>
