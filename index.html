@@ -63,26 +63,27 @@
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
       </button>
     </div>
-    <aside class="panel" id="panel" aria-labelledby="panel-title" tabindex="-1" hidden>
-      <div class="panel-head">
-        <h2 id="panel-title">Visning og forklaring</h2>
-        <button type="button" id="panel-close" aria-label="Lukk">×</button>
-      </div>
-      <fieldset class="pick" id="lanes">
-        <legend>Lag</legend>
-      </fieldset>
-      <fieldset class="pick" id="markers">
-        <legend>Navn på frekvensområder</legend>
-      </fieldset>
-      <div class="legend" id="legend"></div>
-      <h3>Slik bruker du spekteret</h3>
-      <p id="strip-help" class="help">Klikk for å velge en frekvens, eller på et båndnavn for å velge hele båndet. Hold Ctrl (⌘ på Mac) og rull, eller knip, for å zoome. Med tastaturet: piltastene flytter den valgte frekvensen, Shift og piltast flytter utsnittet, pluss og minus zoomer.</p>
-    </aside>
     <div class="strip-wrap">
       <canvas id="strip" tabindex="0" role="application" aria-label="Frekvensspekteret" aria-describedby="strip-help"></canvas>
       <div id="tip" class="tip" hidden></div>
     </div>
   </section>
+
+  <aside class="panel" id="panel" aria-labelledby="panel-title" tabindex="-1" hidden>
+    <div class="panel-head">
+      <h2 id="panel-title">Visning og forklaring</h2>
+      <button type="button" id="panel-close" aria-label="Lukk">×</button>
+    </div>
+    <fieldset class="pick" id="lanes">
+      <legend>Lag</legend>
+    </fieldset>
+    <fieldset class="pick" id="markers">
+      <legend>Navn på frekvensområder</legend>
+    </fieldset>
+    <div class="legend" id="legend"></div>
+    <h3>Slik bruker du spekteret</h3>
+    <p id="strip-help" class="help">Klikk for å velge en frekvens, eller på et båndnavn for å velge hele båndet. Hold Ctrl (⌘ på Mac) og rull, eller knip, for å zoome. Med tastaturet: piltastene flytter den valgte frekvensen, Shift og piltast flytter utsnittet, pluss og minus zoomer.</p>
+  </aside>
 
   <main>
     <div class="verdict" id="verdict" aria-live="polite"></div>

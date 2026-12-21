@@ -216,17 +216,25 @@ if ("serviceWorker" in navigator && local) {
 }
 $("reload").addEventListener("click", () => location.reload());
 
-// The side panel with what to show and what it means. It is not modal: the
-// spectrum stays in use while it is open, so a choice shows at once.
+// The side panel with what to show and what it means. On wide screens the page
+// makes room for it and stays in use, so a choice shows at once. Elsewhere it
+// lies over the page, and the page behind is out of reach until it is closed.
+const roomy = window.matchMedia(WIDE_SCREEN);
+function coverPage() {
+  const cover = !$("panel").hidden && !roomy.matches;
+  for (const el of document.body.children) if (el.id !== "panel" && el.tagName !== "SCRIPT") el.inert = cover;
+}
 function showPanel(open) {
   $("panel").hidden = !open;
   $("view-toggle").setAttribute("aria-expanded", open);
   document.body.classList.toggle("panel-open", open);
+  coverPage();
   (open ? $("panel") : $("view-toggle")).focus();
 }
+roomy.addEventListener("change", coverPage);
 $("view-toggle").addEventListener("click", () => showPanel($("panel").hidden));
 $("panel-close").addEventListener("click", () => showPanel(false));
-$("panel").addEventListener("keydown", (e) => { if (e.key === "Escape") showPanel(false); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("panel").hidden) showPanel(false); });
 
 renderPicker($("lanes"), LANES, ui.lanes, "lanes");
 renderPicker($("markers"), MARKERS, ui.markers, "markers");
