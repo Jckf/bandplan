@@ -5,6 +5,7 @@ Norwegian band plan data, collected 2026-12-21. All frequencies are integer Hz.
 Two kinds of files live here:
 
 - **Fetched**: `cept/eca.json`, `nkom/allocations.json` and `nkom/licence-exempt.json` are downloaded by `python3 tools/build_bandplan.py --fetch`.
+  A weekly GitHub Actions job (`.github/workflows/refresh-data.yml`) does this and opens a pull request when one of them has changed.
 - **Hand-maintained**: `nkom/amateur-regulation.json`, `iaru-r1/*.json` and `nrrl/*.json` were typed in from the regulation text and the band plan PDFs. They are sources in this repository, not build output: edit them directly when a publisher issues a new edition.
 
 `bandplan.json` is generated from all of them. After any change run `python3 tools/build_bandplan.py && python3 tools/check.py`. The build stops on a service name or band plan mode it does not recognise, and `check.py` tests the invariants (contiguous spectrum, rules covering their segments, limited licence never exceeding full, band plan segments inside their bands).

@@ -1,0 +1,50 @@
+# Fetches the allocation tables and fribruksforskriften again once a week and
+# opens a pull request when one of them has changed. Nothing is published
+# without that pull request being reviewed and merged.
+#
+# Not covered: the amateur regulation and the band plans, which are typed in by
+# hand (see data/README.md).
+#
+# Needs "Allow GitHub Actions to create and approve pull requests" under
+# Settings > Actions > General.
+name: Check the sources for changes
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # Mondays, early morning
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch the sources and rebuild
+        run: python3 tools/build_bandplan.py --fetch
+      - name: Check the result
+        run: python3 tools/check.py
+      - name: Open a pull request if a source changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The date of the fetch always changes; that alone is not a change.
+          if git diff --quiet -I'"retrieved"' -- data; then
+            echo "The sources are unchanged."
+            exit 0
+          fi
+          branch="data-refresh-$(date +%F)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git commit -am "Refresh the fetched data"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "A source has changed: refresh the fetched data" \
+            --body "The weekly check found a change in Nkom's allocation table, the European table or fribruksforskriften. Review the diff under data/ before merging: merging publishes it."
