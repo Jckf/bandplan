@@ -174,6 +174,10 @@ button, input { font: inherit; color: inherit; }
 
 .strip-wrap { position: relative; }
 
+.explain { padding: 0 clamp(1rem, 4vw, 3rem); margin-top: 0.5rem; }
+.explain summary { cursor: pointer; color: #b9c8cc; font-size: 0.9375rem; width: fit-content; }
+.explain .help, .explain .legend { padding-left: 0; padding-right: 0; }
+
 .tip {
   position: absolute;
   z-index: 2;
@@ -288,6 +292,10 @@ h2 {
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1.25rem; margin: 0; }
 .facts dt { color: var(--ink-soft); }
 .facts dd { margin: 0; font-weight: 500; }
+details.block > summary { cursor: pointer; font: 600 1.35rem/1.2 var(--cond); }
+details.block[open] > summary { margin-bottom: 0.6rem; }
+.compare { margin-top: 0.75rem; }
+.compare summary { cursor: pointer; color: var(--ink-soft); font-size: 0.9375rem; }
 .provision { border-top: 1px solid var(--line, #d5dcde); padding: 0.45rem 0; }
 .provision summary { cursor: pointer; }
 .provision summary b { font-weight: 600; }

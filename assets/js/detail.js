@@ -74,12 +74,13 @@ function chainRow(title, sub, list) {
 
 function chainBlock(title, pick, note) {
   return `<section class="block"><h2>${title}</h2>
-    <table class="chain">
-      ${chainRow("ITU", "Region 1", pick("itu_region1"))}
-      ${chainRow("CEPT", "Europa", pick("eca"))}
-      ${chainRow("Nkom", "Norge", pick("norway"))}
-    </table>
-    <p class="src">${note}</p></section>`;
+    <table class="chain">${chainRow("Nkom", "Norge", pick("norway"))}</table>
+    <p class="src">${note}</p>
+    <details class="compare"><summary>Sammenlign med ITU og CEPT</summary>
+      <table class="chain">
+        ${chainRow("ITU", "Region 1", pick("itu_region1"))}
+        ${chainRow("CEPT", "Europa", pick("eca"))}
+      </table></details></section>`;
 }
 
 // ---- Licence-exempt use (fribruksforskriften) ----
@@ -131,7 +132,7 @@ function exemptBlock(lo, hi = lo) {
 function usesBlock(segs) {
   const apps = [...new Set(segs.flatMap((s) => s.applications))].sort();
   if (!apps.length) return "";
-  return `<section class="block"><h2>Bruk i Norge</h2><p lang="en">${apps.map(esc).join(", ")}</p><p class="src">Fra Nkoms frekvensportal, som oppgir dette på engelsk.</p></section>`;
+  return `<details class="block"><summary>Bruk i Norge</summary><p lang="en">${apps.map(esc).join(", ")}</p><p class="src">Fra Nkoms frekvensportal, som oppgir dette på engelsk.</p></details>`;
 }
 
 const EXEMPT_HINT = " Noe utstyr kan likevel brukes uten egen tillatelse, se under.";
@@ -211,17 +212,20 @@ function renderFrequency(ui, verdict, body) {
       ${chainBlock("Hvem bruker frekvensen", (k) => seg.allocations[k], `Gjelder ${fmtRange(seg.lower_hz, seg.upper_hz)}.`)}
       ${notes.length ? `<section class="block"><h2>Der kildene spriker</h2><ul class="notes">${notes.map((n) => `<li>${n}</li>`).join("")}</ul></section>` : ""}
       ${usesBlock([seg])}
-      ${seg.footnotes.length ? `<section class="block footnotes"><h2>Fotnoter</h2><button type="button" class="plainbtn" id="show-fn">Vis ${seg.footnotes.length} ${seg.footnotes.length === 1 ? "fotnote" : "fotnoter"}</button><dl id="fn-list" lang="en"></dl></section>` : ""}
+      ${seg.footnotes.length ? `<details class="block footnotes" id="fn"><summary>Fotnoter (${seg.footnotes.length})</summary><p class="src" id="fn-status">Henter fotnoter …</p><dl id="fn-list" lang="en"></dl></details>` : ""}
     </div>`;
 
-  const btn = body.querySelector("#show-fn");
-  if (btn) btn.addEventListener("click", () => showFootnotes(seg.footnotes, btn, body.querySelector("#fn-list")));
+  const fn = body.querySelector("#fn");
+  if (fn) fn.addEventListener("toggle", () => {
+    if (fn.open && !fn.dataset.loaded) showFootnotes(seg.footnotes, fn, body.querySelector("#fn-status"), body.querySelector("#fn-list"));
+  });
 }
 
 let footnotes = null;
 
-async function showFootnotes(ids, btn, list) {
-  btn.disabled = true; btn.textContent = "Henter fotnoter …";
+async function showFootnotes(ids, box, status, list) {
+  box.dataset.loaded = "1";
+  status.hidden = false; status.textContent = "Henter fotnoter …";
   try {
     if (!footnotes) {
       const [nkom, eca] = await Promise.all(["data/nkom/allocations.json", "data/cept/eca.json"].map((u) => fetch(u).then((r) => {
@@ -231,9 +235,10 @@ async function showFootnotes(ids, btn, list) {
       footnotes = { ...nkom.footnotes, ...eca.footnotes };
     }
     list.innerHTML = ids.map((id) => `<dt>${esc(id)}</dt><dd>${esc(footnotes[id.trim()] || "Teksten finnes ikke i kildene.")}</dd>`).join("");
-    btn.remove();
+    status.hidden = true;
   } catch (e) {
-    btn.disabled = false; btn.textContent = "Kunne ikke hente fotnotene. Prøv igjen";
+    delete box.dataset.loaded;   // closing and opening again retries
+    status.textContent = "Kunne ikke hente fotnotene. Lukk og åpne for å prøve igjen.";
   }
 }
 
