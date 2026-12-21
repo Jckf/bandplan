@@ -2,20 +2,21 @@
 
 import { clamp, esc, num, fmtFreq, fmtRange, fmtSize, freqUnit } from "./format.js";
 import { model, findSeg, segFor, rulesAt, activeRules, planAt, exemptIn } from "./model.js";
-import { SERVICE_GROUPS, PLAN_GROUPS, LANES, ITU_BANDS, STATUS, EXEMPT_COLOUR, cssVar } from "./palette.js";
+import { SERVICE_GROUPS, PLAN_GROUPS, LANES, MARKERS, STATUS, EXEMPT_COLOUR, cssVar } from "./palette.js";
 
 const LOG_MIN = Math.log10(3e3);
 const LOG_MAX = Math.log10(3e12);
 const MIN_SPAN = 2e-5;
 const LANE_GAP = 6;
 const AXIS_H = 34;
-const BANDS_H = 22;   // the row of ITU band names above the lanes
+const NAME_H = 22;   // one level in a row of band names above the lanes
 const TAG_H = 24;   // room under the scale for the tag of the selected frequency
 const UI_FONT = "Barlow, sans-serif";
 const SCALE_FONT = "'Barlow Condensed', Barlow, sans-serif";
 
 /**
- * ui: { sel, range, licence, dragMode, lanes } owned by the caller. lanes is a Set of lane keys to show.
+ * ui: { sel, range, licence, dragMode, lanes, markers } owned by the caller. lanes and markers are Sets
+ * of the keys of the lanes and the rows of band names to show.
  * on: { freq(hz), range(lo, hi, bandName?) } called when the user picks something.
  */
 export function createStrip(canvas, tip, ui, on) {
@@ -27,13 +28,19 @@ export function createStrip(canvas, tip, ui, on) {
     lane: cssVar("--lane"), text: cssVar("--dial-text"), line: cssVar("--dial-line") });
   readColours();
   let W = 0, H = 0, a = LOG_MIN, b = LOG_MAX, hover = null, hatch = null, gutter = 64;
-  let lanes = [], tops = [], axisTop = 0;
+  let lanes = [], tops = [], axisTop = 0, rows = [], headH = 0;
 
   // Which lanes are shown decides where each one sits and how tall the canvas is.
   function layout() {
     lanes = LANES.filter((l) => ui.lanes.has(l.key));
-    tops = lanes.map((_, i) => BANDS_H + lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
-    axisTop = lanes.reduce((y, l) => y + l.h + LANE_GAP, BANDS_H);
+    headH = 0;
+    rows = MARKERS.filter((m) => ui.markers.has(m.key)).map((m) => {
+      const row = { ...m, y: headH, h: m.levels * NAME_H };
+      headH += row.h;
+      return row;
+    });
+    tops = lanes.map((_, i) => headH + lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
+    axisTop = lanes.reduce((y, l) => y + l.h + LANE_GAP, headH);
     canvas.style.height = `${axisTop + AXIS_H + TAG_H}px`;
   }
   layout();
@@ -207,31 +214,42 @@ export function createStrip(canvas, tip, ui, on) {
     }
   }
 
-  // LF, MF, HF and so on, each named in the middle of the part of it that is in view.
-  function drawBandNames() {
-    g.textBaseline = "middle"; g.textAlign = "center"; g.lineWidth = 1; g.strokeStyle = colour.line;
-    for (const band of ITU_BANDS) {
-      const x0 = xOf(band.lo), x1 = xOf(band.hi);
-      if (x1 < 0 || x0 > W) continue;
-      if (x0 > 0) { g.beginPath(); g.moveTo(Math.round(x0) + 0.5, 3); g.lineTo(Math.round(x0) + 0.5, BANDS_H - 3); g.stroke(); }
-      const left = Math.max(x0, 0), room = Math.min(x1, W) - left - 12;
-      g.font = `600 13px ${SCALE_FONT}`;
-      const wAbbr = g.measureText(band.abbr).width;
-      if (room < wAbbr) continue;
-      const long = band.name ? ` ${band.name}` : "";
-      g.font = `500 13px ${SCALE_FONT}`;
-      const wName = long && wAbbr + g.measureText(long).width <= room ? g.measureText(long).width : 0;
-      const x = left + 6 + room / 2 - (wAbbr + wName) / 2;
-      g.textAlign = "left";
-      g.fillStyle = colour.text; g.font = `600 13px ${SCALE_FONT}`; g.fillText(band.abbr, x, BANDS_H / 2);
-      if (wName) { g.globalAlpha = 0.75; g.font = `500 13px ${SCALE_FONT}`; g.fillText(long, x + wAbbr, BANDS_H / 2); g.globalAlpha = 1; }
+  // Rows of band names. Each band is a block with its name in the middle of the part in view.
+  function drawNames() {
+    g.textBaseline = "middle"; g.textAlign = "left";
+    for (const row of rows) {
+      for (const band of row.bands) {
+        const x0 = Math.max(xOf(band.lo), 0), x1 = Math.min(xOf(band.hi), W);
+        if (x1 <= x0) continue;
+        const y = row.y + band.level * NAME_H;
+        g.fillStyle = colour.lane;
+        g.fillRect(x0 + 0.5, y + 1, Math.max(x1 - x0 - 1, 1), NAME_H - 2);
+        const room = x1 - x0 - 8;
+        g.font = `600 13px ${SCALE_FONT}`;
+        const wAbbr = g.measureText(band.abbr).width;
+        if (room < wAbbr) continue;
+        const long = band.name ? ` ${band.name}` : "";
+        g.font = `500 13px ${SCALE_FONT}`;
+        const wName = long && wAbbr + g.measureText(long).width <= room ? g.measureText(long).width : 0;
+        const x = (x0 + x1) / 2 - (wAbbr + wName) / 2;
+        g.fillStyle = colour.text; g.font = `600 13px ${SCALE_FONT}`; g.fillText(band.abbr, x, y + NAME_H / 2);
+        if (wName) { g.globalAlpha = 0.75; g.font = `500 13px ${SCALE_FONT}`; g.fillText(long, x + wAbbr, y + NAME_H / 2); g.globalAlpha = 1; }
+      }
+    }
+    if (rows.length < 2) return;   // a single row needs no label
+    g.font = `600 13px ${SCALE_FONT}`;
+    for (const row of rows) {
+      g.fillStyle = "rgba(15,42,51,0.88)";
+      g.fillRect(0, row.y + 1, g.measureText(row.label).width + 12, NAME_H - 2);
+      g.fillStyle = colour.text;
+      g.fillText(row.label, 6, row.y + NAME_H / 2);
     }
   }
 
   function renderBase() {
     if (!W) return;
     g.clearRect(0, 0, W, H);
-    drawBandNames();
+    drawNames();
     g.font = `600 13px ${SCALE_FONT}`;
     gutter = Math.max(0, ...lanes.map((l) => g.measureText(l.label).width)) + 16;
     lanes.forEach((lane, i) => {
@@ -272,17 +290,17 @@ export function createStrip(canvas, tip, ui, on) {
     if (hover != null) {
       const x = xOf(hover);
       ctx.strokeStyle = "rgba(223,232,234,0.6)"; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(x, BANDS_H); ctx.lineTo(x, axisTop + 8); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x, headH); ctx.lineTo(x, axisTop + 8); ctx.stroke();
     }
     if (ui.range) {
       const x0 = clamp(xOf(ui.range.lo), -2, W + 2), x1 = clamp(xOf(ui.range.hi), -2, W + 2);
       if (x1 > 0 && x0 < W) {
         ctx.fillStyle = "rgba(224,36,94,0.22)";
-        ctx.fillRect(x0, BANDS_H, x1 - x0, axisTop + 8 - BANDS_H);
+        ctx.fillRect(x0, headH, x1 - x0, axisTop + 8 - headH);
         ctx.strokeStyle = colour.needle; ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.moveTo(x0, BANDS_H); ctx.lineTo(x0, axisTop + 8);
-        ctx.moveTo(x1, BANDS_H); ctx.lineTo(x1, axisTop + 8);
+        ctx.moveTo(x0, headH); ctx.lineTo(x0, axisTop + 8);
+        ctx.moveTo(x1, headH); ctx.lineTo(x1, axisTop + 8);
         ctx.stroke();
         tag(fmtRange(ui.range.lo, ui.range.hi), (x0 + x1) / 2);
       }
@@ -291,7 +309,7 @@ export function createStrip(canvas, tip, ui, on) {
       const x = xOf(ui.sel);
       if (x >= 0 && x <= W) {
         ctx.strokeStyle = colour.needle; ctx.lineWidth = 2;
-        ctx.beginPath(); ctx.moveTo(x, BANDS_H); ctx.lineTo(x, axisTop + 8); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x, headH); ctx.lineTo(x, axisTop + 8); ctx.stroke();
         tag(fmtFreq(ui.sel), x);
       }
     }
@@ -349,9 +367,10 @@ export function createStrip(canvas, tip, ui, on) {
     const hz = hzAt(x), seg = findSeg(hz);
     const lane = lanes[tops.findIndex((t, i) => y >= t && y < t + lanes[i].h)];
     const lines = [];
-    if (y < BANDS_H) {
-      const band = ITU_BANDS.find((q) => hz >= q.lo && hz < q.hi) || ITU_BANDS[ITU_BANDS.length - 1];
-      return [band.name ? `${band.abbr}, ${band.name}` : band.abbr, [fmtRange(band.lo, band.hi)]];
+    if (y < headH) {
+      const row = rows.find((r) => y < r.y + r.h);
+      const here = row.bands.filter((q) => hz >= q.lo && hz < q.hi);
+      return [row.label, here.length ? here.map((q) => `${q.abbr}${q.name ? `, ${q.name}` : ""}: ${fmtRange(q.lo, q.hi)}`) : ["Ikke navngitt her"]];
     }
     if (!lane) return [fmtFreq(snap(hz)), lines];
     if (lane.key === "regulation") {
@@ -515,7 +534,7 @@ export function createStrip(canvas, tip, ui, on) {
   return {
     refresh: renderBase,   // after data, licence or drag mode changes
     retheme() { readColours(); renderBase(); },
-    setLanes() { layout(); resize(); },   // after ui.lanes changes
+    setLanes() { layout(); resize(); },   // after ui.lanes or ui.markers changes
     paint,                 // after the selection changes
     showRange,
     showAll: () => setView(LOG_MIN, LOG_MAX),

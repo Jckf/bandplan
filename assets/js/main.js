@@ -3,26 +3,28 @@
 
 import { num, fmtDate } from "./format.js";
 import { model, load, parseQuery, segFor, rulesAt, bandAt, bandHash } from "./model.js";
-import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR } from "./palette.js";
+import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, MARKERS } from "./palette.js";
 import { createStrip } from "./strip.js";
 import { renderDetail, renderError } from "./detail.js";
 
 const $ = (id) => document.getElementById(id);
 
+// What the spectrum shows until the visitor chooses otherwise.
 const DEFAULT_LANES = ["norway", "regulation", "plan"];
+const DEFAULT_MARKERS = ["itu"];
 
-function savedLanes() {
+function savedKeys(name, items, fallback) {
   let saved = null;
-  try { saved = localStorage.getItem("lanes"); } catch (e) { /* private mode */ }
-  const keys = saved == null ? DEFAULT_LANES : saved.split(",").filter((k) => LANES.some((l) => l.key === k));
-  return new Set(keys);
+  try { saved = localStorage.getItem(name); } catch (e) { /* private mode */ }
+  return new Set(saved == null ? fallback : saved.split(",").filter((k) => items.some((it) => it.key === k)));
 }
 
 const ui = {
   sel: null,       // selected frequency in Hz
   range: null,     // or a selected range { lo, hi }
   licence: "full",
-  lanes: savedLanes(),   // which lanes the spectrum shows
+  lanes: savedKeys("lanes", LANES, DEFAULT_LANES),           // which lanes the spectrum shows
+  markers: savedKeys("markers", MARKERS, DEFAULT_MARKERS),   // and which rows of band names
   dragMode: window.matchMedia("(pointer: coarse)").matches ? "pan" : "select",
 };
 
@@ -105,7 +107,7 @@ function renderLegend() {
   const items = (groups) => Object.values(groups).map(([n, c]) => `<li>${sw(c)}${n}</li>`).join("");
   $("legend").innerHTML = `
     <div><h2>Lagene</h2><ul class="lanes">${LANES.map((l) => `<li><b>${l.label}</b><span>${l.what}</span></li>`).join("")}</ul>
-      <p class="help-note">Øverst står ITUs navn på frekvensområdene, fra VLF til THF. Hvert område dekker en tierpotens, for eksempel HF fra 3 til 30 MHz.</p></div>
+      <h2 class="more">Navn på frekvensområder</h2><ul class="lanes">${MARKERS.map((m) => `<li><b>${m.label}</b><span>${m.what}</span></li>`).join("")}</ul></div>
     <div><h2>Tjenester i ITU, CEPT og Nkom</h2><ul>${items(SERVICE_GROUPS)}
       <li class="gap">${sw("#9aa7a0")}Primær</li><li>${sw("#9aa7a0", hatch)}Sekundær</li></ul></div>
     <div><h2>Båndplan</h2><ul>${items(PLAN_GROUPS)}</ul>
@@ -136,13 +138,13 @@ strip.setDragMode(ui.dragMode);
 
 document.addEventListener("themechange", () => strip.retheme());
 
-// One switch per lane. The choice is remembered.
-function renderLanePicker() {
-  $("lanes").insertAdjacentHTML("beforeend", LANES.map((l) =>
-    `<label title="${l.what}"><input type="checkbox" value="${l.key}"${ui.lanes.has(l.key) ? " checked" : ""}><span>${l.label}</span></label>`).join(""));
-  $("lanes").addEventListener("change", (e) => {
-    if (e.target.checked) ui.lanes.add(e.target.value); else ui.lanes.delete(e.target.value);
-    try { localStorage.setItem("lanes", [...ui.lanes].join(",")); } catch (err) { /* private mode */ }
+// One switch per lane or row of band names. The choice is remembered.
+function renderPicker(id, items, chosen) {
+  $(id).insertAdjacentHTML("beforeend", items.map((it) =>
+    `<label title="${it.what}"><input type="checkbox" value="${it.key}"${chosen.has(it.key) ? " checked" : ""}><span>${it.label}</span></label>`).join(""));
+  $(id).addEventListener("change", (e) => {
+    if (e.target.checked) chosen.add(e.target.value); else chosen.delete(e.target.value);
+    try { localStorage.setItem(id, [...chosen].join(",")); } catch (err) { /* private mode */ }
     strip.setLanes();
   });
 }
@@ -168,7 +170,8 @@ window.addEventListener("hashchange", fromHash);
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
-renderLanePicker();
+renderPicker("lanes", LANES, ui.lanes);
+renderPicker("markers", MARKERS, ui.markers);
 renderLegend();
 renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
 load("data/bandplan.json").then(() => {

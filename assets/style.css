@@ -177,7 +177,6 @@ button, input { font: inherit; color: inherit; }
 
 .explain { padding: 0 clamp(1rem, 4vw, 3rem); margin-top: 0.5rem; }
 .explain summary { cursor: pointer; color: #b9c8cc; font-size: 0.9375rem; width: fit-content; }
-.help-note { margin: 0.6rem 0 0; font-size: 0.9375rem; color: #b9c8cc; max-width: 34rem; }
 .explain .help, .explain .legend { padding-left: 0; padding-right: 0; }
 
 .tip {
@@ -232,7 +231,7 @@ button, input { font: inherit; color: inherit; }
 .legend h2.more { margin-top: 0.75rem; }
 .legend ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; margin: 0; padding: 0; list-style: none; }
 .legend ul.lanes { display: block; }
-.legend ul.lanes li { display: grid; grid-template-columns: 4.75rem 1fr; margin: 0.1rem 0; }
+.legend ul.lanes li { display: grid; grid-template-columns: 5.5rem 1fr; margin: 0.1rem 0; }
 .legend b { color: var(--dial-text); font-weight: 600; }
 .legend i {
   display: inline-block;
