@@ -54,7 +54,7 @@ function rulesBlock(title, rules, showLicence) {
   if (!rules.length) return "";
   const lo = Math.min(...rules.map((r) => r.regulation_band_hz[0])), hi = Math.max(...rules.map((r) => r.regulation_band_hz[1]));
   const sections = [...new Set(rules.map((r) => r.section))].join(" og ");
-  return `<section class="block"><h2>${title}</h2>
+  return `<section class="block lead"><h2>${title}</h2>
     ${rules.map((r) => ruleHtml(r, showLicence)).join("")}
     <p class="src">Bindende. <a href="${esc(model.sources.regulation.url)}">Forskrift om radioamatørvirksomhet</a> ${sections}. Ved forstyrrelser skal effekten ned til 100 W.${zoneNote(lo, hi)}</p></section>`;
 }

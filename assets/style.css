@@ -300,6 +300,12 @@ h2 {
 
 .block + .block { margin-top: 1rem; }
 
+/* The rules are the answer itself, so they stand on the page, not on a card. */
+.block.lead { background: none; border-radius: 0; padding: 0 0 0.75rem; }
+.block.lead .rule h3 { font-size: 1.15rem; }
+.block.lead .facts { font-size: 1.0625rem; gap: 0.4rem 1.5rem; }
+.block.lead + .block { margin-top: 1.25rem; }
+
 .block .src { margin: 0.75rem 0 0; font-size: 0.875rem; color: var(--ink-soft); }
 
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1.25rem; margin: 0; }
