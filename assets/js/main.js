@@ -142,6 +142,7 @@ function renderLegend() {
       <li>${sw(SERVICE_GROUPS.mobile[1])}Øverst: hvem som har tillatelse, med farge etter tjeneste</li>
       <li>${sw(SERVICE_GROUPS.maritime[1])}Nederst: bånd for sjøfart og luftfart</li>
       <li><i class="bar"></i>Frekvens for nød, sikkerhet eller navigasjon</li>
+      <li><i class="bar thin"></i>Flyplassfrekvens, vises når du zoomer inn</li>
     </ul>
     <h3>Fribruk</h3>
     <ul class="signs"><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul>`;

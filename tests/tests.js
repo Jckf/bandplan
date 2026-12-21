@@ -1,7 +1,7 @@
 // Checks of the logic that decides what the page says, and of the page itself
 // in a frame. Open tests/index.html from a local web server. The result is also left in window.testResults.
 
-import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn } from "../assets/js/model.js";
+import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn, airportsIn } from "../assets/js/model.js";
 import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
 import { fmtFreq, fmtRange, num } from "../assets/js/format.js";
 import { MARKERS, LANES } from "../assets/js/palette.js";
@@ -98,6 +98,9 @@ check("an expired licence is left out", licencesIn(382 * MHZ, 382 * MHZ, "2099-0
 check("121.5 MHz is the aeronautical emergency frequency", seaAirIn(121.5 * MHZ).points.map((p) => p.footnote), ["5.200"]);
 check("a named frequency counts within a channel's width", seaAirIn(156.805 * MHZ).points.length, 1);
 check("but not a channel away", seaAirIn(156.85 * MHZ).points.length, 0);
+check("every airport has a name without markup", model.airports.filter((a) => !a.airport || /[<>]/.test(a.airport + a.what)), []);
+check("a tower frequency is found from the frequency the channel is on", airportsIn(118.3 * MHZ).every((a) => a.published === "118.305 MHz") && airportsIn(118.3 * MHZ).length > 0, true);
+check("the emergency frequency is not repeated per airport", airportsIn(121.5 * MHZ), []);
 check("maritime VHF around channel 16", seaAirIn(156.8 * MHZ).bands.some((b) => b.kind === "maritime"), true);
 
 // The page itself, in a frame: what the checks above cannot see, such as text

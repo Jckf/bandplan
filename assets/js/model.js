@@ -8,6 +8,7 @@ export const model = {
   rules: [],        // unique regulation rules
   licences: [],     // ranges of the licences in Nkom's list, widest first
   seaAir: { bands: [], points: [] },   // bands and single frequencies for sea and air
+  airports: [],     // frequencies of airports: { hz, published, icao, airport, what, kind }
   planSegs: [],     // band plan segments, widest first
   planPoints: [],   // band plan entries on a single frequency
   channels: [],
@@ -56,6 +57,7 @@ export async function load(url) {
   const widestFirst = (p, q) => (q.upper_hz - q.lower_hz) - (p.upper_hz - p.lower_hz);
   model.licences = [...data.licences].sort(widestFirst);
   model.seaAir = { bands: [...data.sea_air.bands].sort(widestFirst), points: data.sea_air.frequencies };
+  model.airports = data.airports;
   const le = data.licence_exempt;
   model.exempt = le.provisions.filter((p) => p.kind !== "mask");
   model.exemptMasks = le.provisions.filter((p) => p.kind === "mask");
@@ -170,6 +172,14 @@ export function seaAirIn(lo, hi = lo) {
     bands: model.seaAir.bands.filter((b) => b.lower_hz <= hi && b.upper_hz >= lo),
     points: model.seaAir.points.filter((p) => p.hz >= lo - slack && p.hz <= hi + slack),
   };
+}
+
+// Airport frequencies in the range. The AIP prints voice channels by name,
+// up to 5 kHz from the frequency itself (118.305 is on 118.3 MHz), so for one
+// frequency those within 5 kHz count.
+export function airportsIn(lo, hi = lo) {
+  const slack = lo === hi ? 5000 : 0;
+  return model.airports.filter((a) => a.hz >= lo - slack && a.hz <= hi + slack);
 }
 
 export const zonesIn = (lo, hi = lo) => model.zones.filter((z) => z.lower_hz <= hi && z.upper_hz >= lo);

@@ -37,7 +37,7 @@ export const LANES = [
   { key: "itu_region1", label: "ITU", what: "internasjonal tildeling for Region 1 (Europa, Afrika og deler av Asia)", h: 44 },
   { key: "eca", label: "CEPT", what: "felles europeisk tildeling", h: 44 },
   { key: "norway", label: "Nkom", what: "tildeling i Norge etter Nkoms frekvensplan", h: 44 },
-  { key: "users", label: "Brukere", what: "hvem som har tillatelse til frekvensene i Nkoms oversikt, og bånd og frekvenser for sjøfart og luftfart", h: 40 },
+  { key: "users", label: "Brukere", what: "hvem som har tillatelse til frekvensene i Nkoms oversikt, bånd og frekvenser for sjøfart og luftfart, og flyplassenes frekvenser", h: 40 },
   { key: "regulation", label: "Amatør", what: "der radioamatører kan sende etter forskrift om radioamatørvirksomhet", h: 34 },
   { key: "plan", label: "Båndplan", what: "anbefalt bruk av amatørbåndene, fra NRRL og IARU", h: 40 },
   { key: "exempt", label: "Fribruk", what: "der alle kan bruke utstyr som oppfyller kravene, uten egen tillatelse, etter fribruksforskriften", h: 30 },

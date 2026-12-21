@@ -1,7 +1,7 @@
 // The answer and the detail blocks below the spectrum.
 
 import { esc, num, fmtFreq, fmtRange, fmtSize, fmtDate, freqUnit, listAnd } from "./format.js";
-import { model, exemptIn, masksIn, conditionsFor, zonesIn, licencesIn, seaAirIn } from "./model.js";
+import { model, exemptIn, masksIn, conditionsFor, zonesIn, licencesIn, seaAirIn, airportsIn } from "./model.js";
 import { PLAN_GROUPS, STATUS } from "./palette.js";
 import { frequencyVerdict, rangeVerdict, LICENCE, powerUnit } from "./verdict.js";
 
@@ -143,7 +143,12 @@ const DIRECTION = { up: " (opplink)", down: " (nedlink)" };
 function usersBlock(lo, hi = lo) {
   const licences = licencesIn(lo, hi).sort((p, q) => p.lower_hz - q.lower_hz || p.holder.localeCompare(q.holder, "nb"));
   const { bands, points } = seaAirIn(lo, hi);
-  if (!licences.length && !bands.length && !points.length) return "";
+  // Airports: one line each, with their frequencies in the range.
+  const byAirport = new Map();
+  for (const a of airportsIn(lo, hi)) byAirport.set(a.icao, [...(byAirport.get(a.icao) || []), a]);
+  const fields = [...byAirport.values()].sort((p, q) => p[0].airport.localeCompare(q[0].airport, "nb")).map((list) =>
+    `<li><b>${esc(list[0].airport)}</b> (${esc(list[0].icao)}): ${list.map((a) => `${esc(a.what)} ${esc(a.published.replace(".", ","))}`).join("; ")}</li>`).join("");
+  if (!licences.length && !bands.length && !points.length && !fields) return "";
   const where = (l) => (l.national ? "hele landet" : l.area || "deler av landet");
   const byHolder = new Map();
   for (const l of licences) byHolder.set(l.holder, [...(byHolder.get(l.holder) || []), l]);
@@ -153,11 +158,13 @@ function usersBlock(lo, hi = lo) {
     ...points.map((p) => `<li><b>${fmtFreq(p.hz)}</b>: ${esc(p.use)} <span class="ref">ITU ${esc(p.footnote)}</span></li>`),
     ...bands.map((b) => `<li>${fmtRange(b.lower_hz, b.upper_hz)}: ${esc(b.use)}</li>`),
   ].join("");
-  const count = byHolder.size + points.length + bands.length;
+  const count = byHolder.size + points.length + bands.length + byAirport.size;
   return `<details class="block users"${count <= 6 ? " open" : ""}><summary>Tillatelser, sjøfart og luftfart</summary>
     ${holders ? `<h3>Tillatelser</h3><ul class="plain">${holders}</ul>` : ""}
     ${sea ? `<h3>Sjøfart og luftfart</h3><ul class="plain">${sea}</ul>` : ""}
-    <p class="src">Tillatelsene er fra <a href="${esc(model.sources.licences.url)}">Nkoms oversikt</a>, hentet ${fmtDate(model.sources.licences.retrieved)}. Den har ikke alle tillatelser i Norge. Bånd for sjøfart og luftfart er fra Nkoms frekvensplan, og enkeltfrekvensene fra ITUs radioreglement.</p></details>`;
+    ${fields ? `<h3>Flyplasser</h3><ul class="plain">${fields}</ul>` : ""}
+    <p class="src">Tillatelsene er fra <a href="${esc(model.sources.licences.url)}">Nkoms oversikt</a>, hentet ${fmtDate(model.sources.licences.retrieved)}. Den har ikke alle tillatelser i Norge. Bånd for sjøfart og luftfart er fra Nkoms frekvensplan, og enkeltfrekvensene fra ITUs radioreglement.
+      Flyplassenes frekvenser er fra <a href="${esc(model.sources.airports.url)}">Avinors AIP Norge</a>, utgaven som gjelder fra ${fmtDate(model.sources.airports.edition)}. Talefrekvensene står som kanalnavn, slik de stilles inn i flyet.</p></details>`;
 }
 
 function usesBlock(segs) {

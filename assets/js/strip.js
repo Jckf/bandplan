@@ -160,7 +160,11 @@ export function createStrip(canvas, tip, ui, on) {
       const sea = seaAirIn(hz);
       // A named frequency counts when the pointer is within a few pixels of its line.
       const near = model.seaAir.points.filter((p) => Math.abs(v.xOf(p.hz) - x) <= 3);
-      lines.push(...near.map((p) => `${fmtFreq(p.hz)}: ${p.use}`), ...new Set(sea.bands.map((b) => b.use)));
+      const fields = model.airports.filter((a) => Math.abs(v.xOf(a.hz) - x) <= 3);
+      lines.push(...near.map((p) => `${fmtFreq(p.hz)}: ${p.use}`));
+      lines.push(...fields.slice(0, 4).map((a) => `${a.published.replace(".", ",")}: ${a.what}, ${a.airport}`));
+      if (fields.length > 4) lines.push(`og ${fields.length - 4} flyplassfrekvenser til`);
+      lines.push(...new Set(sea.bands.map((b) => b.use)));
       if (!lines.length) lines.push("Ingen tillatelser i Nkoms oversikt her");
     } else if (lane.key === "plan") {
       const p = planAt(seg, hz).filter((q) => !q.plan);

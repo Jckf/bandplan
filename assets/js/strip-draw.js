@@ -193,6 +193,14 @@ export function createRenderer(canvas, v, ui) {
     };
     row(model.licences.filter((l) => l.expires >= day), y, half - 1, (l) => SERVICE_GROUPS[l.group][1], (l) => l.holder);
     row(model.seaAir.bands, y + half, h - half, (b) => SERVICE_GROUPS[SEA_AIR[b.kind]][1], (b) => b.use);
+    // Airport frequencies, as thin lines once the view is narrow enough to tell them apart.
+    if (v.b - v.a < 0.25) {
+      g.fillStyle = alpha(colour.ink, 0.8);
+      for (const a of model.airports) {
+        const x = Math.round(v.xOf(a.hz));
+        if (x >= 0 && x <= v.W) g.fillRect(x, y + half + (a.kind === "voice" ? 0 : (h - half) / 2), 1, a.kind === "voice" ? h - half : (h - half) / 2);
+      }
+    }
     for (const p of model.seaAir.points) {
       const x = Math.round(v.xOf(p.hz));
       if (x < 0 || x > v.W) continue;
