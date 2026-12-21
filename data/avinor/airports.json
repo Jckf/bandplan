@@ -1,0 +1,3889 @@
+{
+ "source": {
+  "publisher": "Avinor",
+  "title": "AIP Norge, AD 2: ATS communication facilities (2.18) and radio navigation and landing aids (2.19)",
+  "url": "https://aim-prod.avinor.no/no/AIP/",
+  "edition": "2026-11-26",
+  "retrieved": "2026-12-22",
+  "note": "Voice frequencies are 8.33 kHz channel names as printed, not exact carrier frequencies."
+ },
+ "airports": [
+  {
+   "icao": "ENAL",
+   "name": "ÅLESUND / Vigra",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Vigra Information",
+     "frequency_hz": 128655000,
+     "published": "128.655 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Vigra Tower",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Vigra Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 119355000,
+     "published": "119.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 129330000,
+     "published": "129.330 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 24",
+     "ident": "VGR",
+     "frequency_hz": 111950000,
+     "published": "111.950 MHz"
+    },
+    {
+     "type": "GP RWY 24",
+     "ident": null,
+     "frequency_hz": 330950000,
+     "published": "330.950 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "VIG",
+     "frequency_hz": 115800000,
+     "published": "115.800 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENAN",
+   "name": "ANDØYA / Andenes",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Andøya Information",
+     "frequency_hz": 136130000,
+     "published": "136.130 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 118205000,
+     "published": "118.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 118705000,
+     "published": "118.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 122100000,
+     "published": "122.100 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 369250000,
+     "published": "369.250 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 363675000,
+     "published": "363.675 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 257800000,
+     "published": "257.800 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 118205000,
+     "published": "118.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 118705000,
+     "published": "118.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 122100000,
+     "published": "122.100 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Andøya Tower",
+     "frequency_hz": 369250000,
+     "published": "369.250 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 14",
+     "ident": "AN",
+     "frequency_hz": 109350000,
+     "published": "109.350 MHz"
+    },
+    {
+     "type": "VOR/DME",
+     "ident": "AND",
+     "frequency_hz": 112200000,
+     "published": "112.200 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENAS",
+   "name": "NY-ÅLESUND / Hamnerabben",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Ny-Ålesund Information",
+     "frequency_hz": 123900000,
+     "published": "123.900 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Ny-Ålesund Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "NDB",
+     "ident": "NYA",
+     "frequency_hz": 414000,
+     "published": "414.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENAT",
+   "name": "ALTA",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Alta Information",
+     "frequency_hz": 118180000,
+     "published": "118.180 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Alta Tower",
+     "frequency_hz": 120405000,
+     "published": "120.405 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Alta Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Alta Tower",
+     "frequency_hz": 120405000,
+     "published": "120.405 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Alta Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 11",
+     "ident": "AT",
+     "frequency_hz": 108900000,
+     "published": "108.900 MHz"
+    },
+    {
+     "type": "GP RWY 11",
+     "ident": null,
+     "frequency_hz": 329300000,
+     "published": "329.300 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "ATA",
+     "frequency_hz": 117400000,
+     "published": "117.400 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENBL",
+   "name": "FØRDE / Bringeland",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Bringeland Information",
+     "frequency_hz": 131155000,
+     "published": "131.155 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Bringeland Information",
+     "frequency_hz": 118455000,
+     "published": "118.455 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Bringeland Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 07",
+     "ident": "BL",
+     "frequency_hz": 110700000,
+     "published": "110.700 MHz"
+    },
+    {
+     "type": "LOC RWY 25",
+     "ident": "FD",
+     "frequency_hz": 109350000,
+     "published": "109.350 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "BL",
+     "frequency_hz": 374000,
+     "published": "374.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENBN",
+   "name": "BRØNNØYSUND / Brønnøy",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Brønnøy Information",
+     "frequency_hz": 135905000,
+     "published": "135.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Brønnøy Information",
+     "frequency_hz": 119605000,
+     "published": "119.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Brønnøy Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 127905000,
+     "published": "127.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278700000,
+     "published": "278.700 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "D VOR/DME",
+     "ident": "BNN",
+     "frequency_hz": 115300000,
+     "published": "115.300 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENBO",
+   "name": "BODØ",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Bodø Information",
+     "frequency_hz": 123905000,
+     "published": "123.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bodø Tower",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bodø Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bodø Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bodø Tower",
+     "frequency_hz": 398650000,
+     "published": "398.650 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bodø Approach / Radar",
+     "frequency_hz": 119705000,
+     "published": "119.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bodø Approach / Radar",
+     "frequency_hz": 124005000,
+     "published": "124.005 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bodø Approach / Radar",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bodø Approach / Radar",
+     "frequency_hz": 277300000,
+     "published": "277.300 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bodø Approach / Radar",
+     "frequency_hz": 259025000,
+     "published": "259.025 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 07",
+     "ident": "BO",
+     "frequency_hz": 110300000,
+     "published": "110.300 MHz"
+    },
+    {
+     "type": "GP RWY 07",
+     "ident": null,
+     "frequency_hz": 335000000,
+     "published": "335.000 MHz"
+    },
+    {
+     "type": "LOC RWY 25",
+     "ident": "BD",
+     "frequency_hz": 108700000,
+     "published": "108.700 MHz"
+    },
+    {
+     "type": "GP RWY 25",
+     "ident": null,
+     "frequency_hz": 330500000,
+     "published": "330.500 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "BDO",
+     "frequency_hz": 117550000,
+     "published": "117.550 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENBR",
+   "name": "BERGEN / Flesland",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Flesland Information",
+     "frequency_hz": 125255000,
+     "published": "125.255 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "CLR",
+     "callsign": "Flesland Delivery",
+     "frequency_hz": 123405000,
+     "published": "123.405 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Flesland Ground",
+     "frequency_hz": 121905000,
+     "published": "121.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Flesland Tower",
+     "frequency_hz": 119105000,
+     "published": "119.105 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Flesland Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Flesland Director",
+     "frequency_hz": 118855000,
+     "published": "118.855 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Flesland Approach",
+     "frequency_hz": 121005000,
+     "published": "121.005 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Flesland Approach",
+     "frequency_hz": 126105000,
+     "published": "126.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Flesland Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 17",
+     "ident": "BR",
+     "frequency_hz": 109900000,
+     "published": "109.900 MHz"
+    },
+    {
+     "type": "GP RWY 17",
+     "ident": null,
+     "frequency_hz": 333800000,
+     "published": "333.800 MHz"
+    },
+    {
+     "type": "LOC RWY 35",
+     "ident": "BG",
+     "frequency_hz": 110500000,
+     "published": "110.500 MHz"
+    },
+    {
+     "type": "GP RWY 35",
+     "ident": null,
+     "frequency_hz": 329600000,
+     "published": "329.600 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "FLS",
+     "frequency_hz": 115550000,
+     "published": "115.550 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "VOO",
+     "frequency_hz": 114850000,
+     "published": "114.850 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENBS",
+   "name": "BÅTSFJORD",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Båtsfjord Information",
+     "frequency_hz": 123405000,
+     "published": "123.405 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Båtsfjord Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 21",
+     "ident": "BT",
+     "frequency_hz": 111100000,
+     "published": "111.100 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "BX",
+     "frequency_hz": 348000,
+     "published": "348.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENBV",
+   "name": "BERLEVÅG",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Berlevåg Information",
+     "frequency_hz": 132680000,
+     "published": "132.680 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Berlevåg Information",
+     "frequency_hz": 120105000,
+     "published": "120.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Berlevåg Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 24",
+     "ident": "BV",
+     "frequency_hz": 110900000,
+     "published": "110.900 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "BV",
+     "frequency_hz": 399000,
+     "published": "399.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENCN",
+   "name": "KRISTIANSAND / Kjevik",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Kjevik Information",
+     "frequency_hz": 124480000,
+     "published": "124.480 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kjevik Tower",
+     "frequency_hz": 119955000,
+     "published": "119.955 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kjevik Tower",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kjevik Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kjevik Approach",
+     "frequency_hz": 119955000,
+     "published": "119.955 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kjevik Approach",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kjevik Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 03",
+     "ident": "CN",
+     "frequency_hz": 110350000,
+     "published": "110.350 MHz"
+    },
+    {
+     "type": "GP RWY 03",
+     "ident": null,
+     "frequency_hz": 334850000,
+     "published": "334.850 MHz"
+    },
+    {
+     "type": "LOC RWY 21",
+     "ident": "KJ",
+     "frequency_hz": 110900000,
+     "published": "110.900 MHz"
+    },
+    {
+     "type": "GP RWY 21",
+     "ident": null,
+     "frequency_hz": 330800000,
+     "published": "330.800 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "SVA",
+     "frequency_hz": 112100000,
+     "published": "112.100 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENDU",
+   "name": "BARDUFOSS",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Bardufoss Information",
+     "frequency_hz": 129730000,
+     "published": "129.730 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "CLR",
+     "callsign": "Bardufoss Delivery",
+     "frequency_hz": 122100000,
+     "published": "122.100 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "CLR",
+     "callsign": "Bardufoss Delivery",
+     "frequency_hz": 257800000,
+     "published": "257.800 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bardufoss Tower",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bardufoss Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bardufoss Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Bardufoss Tower",
+     "frequency_hz": 280700000,
+     "published": "280.700 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bardufoss Approach/ Radar",
+     "frequency_hz": 118805000,
+     "published": "118.805 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bardufoss Approach/ Radar",
+     "frequency_hz": 125855000,
+     "published": "125.855 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bardufoss Approach/ Radar",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bardufoss Approach/ Radar",
+     "frequency_hz": 275300000,
+     "published": "275.300 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Bardufoss Approach/ Radar",
+     "frequency_hz": 397375000,
+     "published": "397.375 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 10",
+     "ident": "DU",
+     "frequency_hz": 110300000,
+     "published": "110.300 MHz"
+    },
+    {
+     "type": "LOC RWY 28",
+     "ident": "BF",
+     "frequency_hz": 108700000,
+     "published": "108.700 MHz"
+    },
+    {
+     "type": "GP RWY 28",
+     "ident": null,
+     "frequency_hz": 330500000,
+     "published": "330.500 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "TIL",
+     "frequency_hz": 350000,
+     "published": "350.000 KHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "SJA",
+     "frequency_hz": 414000,
+     "published": "414.000 KHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "BDF",
+     "frequency_hz": 114200000,
+     "published": "114.200 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENEG",
+   "name": "HØNEFOSS / Eggemoen",
+   "communication": [
+    {
+     "service": "RADIO",
+     "callsign": "Eggemoen Trafikk",
+     "frequency_hz": 122705000,
+     "published": "122.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 118480000,
+     "published": "118.480 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 129305000,
+     "published": "129.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 120455000,
+     "published": "120.455 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 129305000,
+     "published": "129.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    }
+   ],
+   "navigation_aids": []
+  },
+  {
+   "icao": "ENEV",
+   "name": "HARSTAD / NARVIK / Evenes",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Evenes Information",
+     "frequency_hz": 126030000,
+     "published": "126.030 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Evenes Ground",
+     "frequency_hz": 121855000,
+     "published": "121.855 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Evenes Tower",
+     "frequency_hz": 118005000,
+     "published": "118.005 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Evenes Tower",
+     "frequency_hz": 120105000,
+     "published": "120.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Evenes Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Evenes Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Evenes Tower",
+     "frequency_hz": 308775000,
+     "published": "308.775 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Evenes Tower",
+     "frequency_hz": 257800000,
+     "published": "257.800 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Evenes Tower",
+     "frequency_hz": 369325000,
+     "published": "369.325 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Evenes Approach",
+     "frequency_hz": 120105000,
+     "published": "120.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Evenes Approach",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Evenes Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Evenes Approach",
+     "frequency_hz": 369325000,
+     "published": "369.325 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 17",
+     "ident": "EV",
+     "frequency_hz": 108900000,
+     "published": "108.900 MHz"
+    },
+    {
+     "type": "GP RWY 17",
+     "ident": null,
+     "frequency_hz": 329300000,
+     "published": "329.300 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "EVD",
+     "frequency_hz": 117350000,
+     "published": "117.350 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENFL",
+   "name": "FLORØ",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Florø Information",
+     "frequency_hz": 124630000,
+     "published": "124.630 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Florø Information",
+     "frequency_hz": 119205000,
+     "published": "119.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Florø Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "D VOR/DME",
+     "ident": "FLO",
+     "frequency_hz": 112300000,
+     "published": "112.300 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENGK",
+   "name": "ARENDAL / Gullknapp",
+   "communication": [
+    {
+     "service": "RADIO",
+     "callsign": "Gullknapp Traffic",
+     "frequency_hz": 129905000,
+     "published": "129.905 MHz",
+     "hours": "HX"
+    }
+   ],
+   "navigation_aids": []
+  },
+  {
+   "icao": "ENGM",
+   "name": "OSLO / Gardermoen",
+   "communication": [
+    {
+     "service": "ATIS (ARR)",
+     "callsign": "Gardermoen Arrival Information",
+     "frequency_hz": 126130000,
+     "published": "126.130 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "ATIS (DEP)",
+     "callsign": "Gardermoen Departure Information",
+     "frequency_hz": 127155000,
+     "published": "127.155 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "CLR",
+     "callsign": "Gardermoen Delivery",
+     "frequency_hz": 121680000,
+     "published": "121.680 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "CLR",
+     "callsign": "Gardermoen Delivery",
+     "frequency_hz": 121930000,
+     "published": "121.930 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Gardermoen Ground",
+     "frequency_hz": 121605000,
+     "published": "121.605 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Gardermoen Ground",
+     "frequency_hz": 121905000,
+     "published": "121.905 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Gardermoen Ground",
+     "frequency_hz": 121730000,
+     "published": "121.730 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 120105000,
+     "published": "120.105 MHz",
+     "hours": "H24 H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 118305000,
+     "published": "118.305 MHz",
+     "hours": "H24 H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 120105000,
+     "published": "120.105 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 118705000,
+     "published": "118.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 123330000,
+     "published": "123.330 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 257800000,
+     "published": "257.800 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 118305000,
+     "published": "118.305 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 118705000,
+     "published": "118.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Gardermoen Tower",
+     "frequency_hz": 257800000,
+     "published": "257.800 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Final",
+     "frequency_hz": 128905000,
+     "published": "128.905 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Final",
+     "frequency_hz": 119980000,
+     "published": "119.980 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Final",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 118480000,
+     "published": "118.480 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 129305000,
+     "published": "129.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Director",
+     "frequency_hz": 136405000,
+     "published": "136.405 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Director",
+     "frequency_hz": 119980000,
+     "published": "119.980 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Director",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 120455000,
+     "published": "120.455 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 129305000,
+     "published": "129.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 01L",
+     "ident": "OBW",
+     "frequency_hz": 110300000,
+     "published": "110.300 MHz"
+    },
+    {
+     "type": "GP RWY 01L",
+     "ident": null,
+     "frequency_hz": 335000000,
+     "published": "335.000 MHz"
+    },
+    {
+     "type": "LOC RWY 19R",
+     "ident": "GSW",
+     "frequency_hz": 111300000,
+     "published": "111.300 MHz"
+    },
+    {
+     "type": "GP RWY 19R",
+     "ident": null,
+     "frequency_hz": 332300000,
+     "published": "332.300 MHz"
+    },
+    {
+     "type": "LOC RWY 01R",
+     "ident": "ONE",
+     "frequency_hz": 111950000,
+     "published": "111.950 MHz"
+    },
+    {
+     "type": "GP RWY 01R",
+     "ident": null,
+     "frequency_hz": 330950000,
+     "published": "330.950 MHz"
+    },
+    {
+     "type": "LOC RWY 19L",
+     "ident": "GME",
+     "frequency_hz": 110550000,
+     "published": "110.550 MHz"
+    },
+    {
+     "type": "GP RWY 19L",
+     "ident": null,
+     "frequency_hz": 329450000,
+     "published": "329.450 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "SIG",
+     "frequency_hz": 117700000,
+     "published": "117.700 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "MES",
+     "frequency_hz": 114400000,
+     "published": "114.400 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENHD",
+   "name": "HAUGESUND / Karmøy",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Karmøy Information",
+     "frequency_hz": 118180000,
+     "published": "118.180 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Karmøy Tower",
+     "frequency_hz": 120505000,
+     "published": "120.505 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Karmøy Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 119605000,
+     "published": "119.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 118505000,
+     "published": "118.505 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 363675000,
+     "published": "363.675 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Sola Arrival",
+     "frequency_hz": 119405000,
+     "published": "119.405 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 13",
+     "ident": "HD",
+     "frequency_hz": 109100000,
+     "published": "109.100 MHz"
+    },
+    {
+     "type": "GP RWY 13",
+     "ident": null,
+     "frequency_hz": 331400000,
+     "published": "331.400 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "KRM",
+     "frequency_hz": 115150000,
+     "published": "115.150 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENHF",
+   "name": "HAMMERFEST",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Hammerfest Information",
+     "frequency_hz": 136105000,
+     "published": "136.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Hammerfest Information",
+     "frequency_hz": 121005000,
+     "published": "121.005 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Hammerfest Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 126705000,
+     "published": "126.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 04",
+     "ident": "HA",
+     "frequency_hz": 111350000,
+     "published": "111.350 MHz"
+    },
+    {
+     "type": "LOC RWY 22",
+     "ident": "HF",
+     "frequency_hz": 110700000,
+     "published": "110.700 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "HMF",
+     "frequency_hz": 112400000,
+     "published": "112.400 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENHK",
+   "name": "HASVIK",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Hasvik Information",
+     "frequency_hz": 132305000,
+     "published": "132.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Hasvik Information",
+     "frequency_hz": 119905000,
+     "published": "119.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Hasvik Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 126705000,
+     "published": "126.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 29",
+     "ident": "VK",
+     "frequency_hz": 111500000,
+     "published": "111.500 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "HK",
+     "frequency_hz": 386000,
+     "published": "386.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENHV",
+   "name": "HONNINGSVÅG / Valan",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Valan Information",
+     "frequency_hz": 119805000,
+     "published": "119.805 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Valan Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 26",
+     "ident": "HV",
+     "frequency_hz": 108100000,
+     "published": "108.100 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "HLN",
+     "frequency_hz": 308500,
+     "published": "308.500 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENKB",
+   "name": "KRISTIANSUND / Kvernberget",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Kvernberget Information",
+     "frequency_hz": 135080000,
+     "published": "135.080 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kvernberget Tower",
+     "frequency_hz": 118305000,
+     "published": "118.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kvernberget Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 119355000,
+     "published": "119.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 129330000,
+     "published": "129.330 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 07",
+     "ident": "KB",
+     "frequency_hz": 110100000,
+     "published": "110.100 MHz"
+    },
+    {
+     "type": "GP RWY 07",
+     "ident": null,
+     "frequency_hz": 334400000,
+     "published": "334.400 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "KVB",
+     "frequency_hz": 113800000,
+     "published": "113.800 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENKJ",
+   "name": "LILLESTRØM / Kjeller",
+   "communication": [
+    {
+     "service": "RADIO",
+     "callsign": "Kjeller Traffic",
+     "frequency_hz": 119105000,
+     "published": "119.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "RADIO",
+     "callsign": "Kjeller Traffic",
+     "frequency_hz": 396850000,
+     "published": "396.850 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 118480000,
+     "published": "118.480 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 129305000,
+     "published": "129.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 120455000,
+     "published": "120.455 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 129305000,
+     "published": "129.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Oslo Approach",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    }
+   ],
+   "navigation_aids": []
+  },
+  {
+   "icao": "ENKR",
+   "name": "KIRKENES / Høybuktmoen",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Kirkenes Information",
+     "frequency_hz": 118030000,
+     "published": "118.030 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kirkenes Tower",
+     "frequency_hz": 120355000,
+     "published": "120.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kirkenes Tower",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kirkenes Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Kirkenes Tower",
+     "frequency_hz": 122100000,
+     "published": "122.100 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 120355000,
+     "published": "120.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 122100000,
+     "published": "122.100 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 23",
+     "ident": "KR",
+     "frequency_hz": 110300000,
+     "published": "110.300 MHz"
+    },
+    {
+     "type": "GP RWY 23",
+     "ident": null,
+     "frequency_hz": 335000000,
+     "published": "335.000 MHz"
+    },
+    {
+     "type": "VOR/DME",
+     "ident": "KIK",
+     "frequency_hz": 112000000,
+     "published": "112.000 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENLK",
+   "name": "LEKNES",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Leknes Information",
+     "frequency_hz": 129755000,
+     "published": "129.755 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Leknes Information",
+     "frequency_hz": 120505000,
+     "published": "120.505 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Leknes Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 126455000,
+     "published": "126.455 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278050000,
+     "published": "278.050 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 02",
+     "ident": "LK",
+     "frequency_hz": 108500000,
+     "published": "108.500 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "SAD",
+     "frequency_hz": 348000,
+     "published": "348.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENMH",
+   "name": "MEHAMN",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Mehamn Information",
+     "frequency_hz": 132155000,
+     "published": "132.155 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Mehamn Information",
+     "frequency_hz": 121205000,
+     "published": "121.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Mehamn Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 17",
+     "ident": "MH",
+     "frequency_hz": 109500000,
+     "published": "109.500 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "MH",
+     "frequency_hz": 353000,
+     "published": "353.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENML",
+   "name": "MOLDE / Årø",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Molde Information",
+     "frequency_hz": 130080000,
+     "published": "130.080 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Molde Information",
+     "frequency_hz": 119955000,
+     "published": "119.955 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Molde Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 119355000,
+     "published": "119.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 129330000,
+     "published": "129.330 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 07",
+     "ident": "ML",
+     "frequency_hz": 109750000,
+     "published": "109.750 MHz"
+    },
+    {
+     "type": "GP RWY 07",
+     "ident": null,
+     "frequency_hz": 333050000,
+     "published": "333.050 MHz"
+    },
+    {
+     "type": "LOC RWY 25",
+     "ident": "ME",
+     "frequency_hz": 109100000,
+     "published": "109.100 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "TAT",
+     "frequency_hz": 393000,
+     "published": "393.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENMS",
+   "name": "MOSJØEN / Kjærstad",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Mosjøen Information",
+     "frequency_hz": 123405000,
+     "published": "123.405 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Mosjøen Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 127905000,
+     "published": "127.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278700000,
+     "published": "278.700 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 33",
+     "ident": "MS",
+     "frequency_hz": 110700000,
+     "published": "110.700 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "LR",
+     "frequency_hz": 335000,
+     "published": "335.000 KHz"
+    },
+    {
+     "type": "L",
+     "ident": "MS",
+     "frequency_hz": 324000,
+     "published": "324.000 KHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "VFL",
+     "frequency_hz": 113300000,
+     "published": "113.300 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENNA",
+   "name": "LAKSELV / Banak",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Banak Information",
+     "frequency_hz": 136330000,
+     "published": "136.330 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Banak Tower",
+     "frequency_hz": 118905000,
+     "published": "118.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Banak Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Banak Tower",
+     "frequency_hz": 257800000,
+     "published": "257.800 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Banak Approach",
+     "frequency_hz": 118905000,
+     "published": "118.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Banak Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Banak Approach",
+     "frequency_hz": 257800000,
+     "published": "257.800 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 16",
+     "ident": "BK",
+     "frequency_hz": 109350000,
+     "published": "109.350 MHz"
+    },
+    {
+     "type": "LOC RWY 34",
+     "ident": "BA",
+     "frequency_hz": 108300000,
+     "published": "108.300 MHz"
+    },
+    {
+     "type": "GP RWY 34",
+     "ident": null,
+     "frequency_hz": 334100000,
+     "published": "334.100 MHz"
+    },
+    {
+     "type": "VOR/DME",
+     "ident": "BNA",
+     "frequency_hz": 114400000,
+     "published": "114.400 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENNM",
+   "name": "NAMSOS",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Namsos Information",
+     "frequency_hz": 133205000,
+     "published": "133.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Namsos Information",
+     "frequency_hz": 119905000,
+     "published": "119.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Namsos Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "NDB",
+     "ident": "LVK",
+     "frequency_hz": 284500,
+     "published": "284.500 KHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "NMS",
+     "frequency_hz": 329000,
+     "published": "329.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENNO",
+   "name": "NOTODDEN",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Notodden Information",
+     "frequency_hz": 118805000,
+     "published": "118.805 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Notodden Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 124355000,
+     "published": "124.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 120605000,
+     "published": "120.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 134055000,
+     "published": "134.055 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 120605000,
+     "published": "120.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 12",
+     "ident": "NT",
+     "frequency_hz": 110700000,
+     "published": "110.700 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "HE",
+     "frequency_hz": 324000,
+     "published": "324.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENOL",
+   "name": "ØRLAND",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Ørland Information",
+     "frequency_hz": 119330000,
+     "published": "119.330 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Ørland Tower",
+     "frequency_hz": 118705000,
+     "published": "118.705 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Ørland Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Ørland Tower",
+     "frequency_hz": 308850000,
+     "published": "308.850 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Ørland Approach/radar",
+     "frequency_hz": 118255000,
+     "published": "118.255 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Ørland Approach/radar",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Ørland Approach/radar",
+     "frequency_hz": 268200000,
+     "published": "268.200 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Ørland Approach/ Radar",
+     "frequency_hz": 126205000,
+     "published": "126.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Ørland Approach/ Radar",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Ørland Approach/ Radar",
+     "frequency_hz": 278650000,
+     "published": "278.650 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 15",
+     "ident": "OL",
+     "frequency_hz": 109300000,
+     "published": "109.300 MHz"
+    },
+    {
+     "type": "GP RWY 15",
+     "ident": null,
+     "frequency_hz": 332000000,
+     "published": "332.000 MHz"
+    },
+    {
+     "type": "LOC RWY 33",
+     "ident": "ON",
+     "frequency_hz": 108300000,
+     "published": "108.300 MHz"
+    },
+    {
+     "type": "GP RWY 33",
+     "ident": null,
+     "frequency_hz": 334100000,
+     "published": "334.100 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENOV",
+   "name": "ØRSTA-VOLDA / Hovden",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Hovden Information",
+     "frequency_hz": 118905000,
+     "published": "118.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Hovden Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 119355000,
+     "published": "119.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 129330000,
+     "published": "129.330 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Møre Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 06",
+     "ident": "HN",
+     "frequency_hz": 111500000,
+     "published": "111.500 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "BVK",
+     "frequency_hz": 362000,
+     "published": "362.000 KHz"
+    },
+    {
+     "type": "L",
+     "ident": "HN",
+     "frequency_hz": 389000,
+     "published": "389.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENRA",
+   "name": "MO I RANA / Røssvoll",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Røssvoll Information",
+     "frequency_hz": 119955000,
+     "published": "119.955 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Røssvoll Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 127905000,
+     "published": "127.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278700000,
+     "published": "278.700 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "NDB",
+     "ident": "STM",
+     "frequency_hz": 345000,
+     "published": "345.000 KHz"
+    },
+    {
+     "type": "L",
+     "ident": "GR",
+     "frequency_hz": 368000,
+     "published": "368.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENRE",
+   "name": "LANDSØRKJE / Rena",
+   "communication": [
+    {
+     "service": "RADIO",
+     "callsign": "Rena Airport",
+     "frequency_hz": 134810000,
+     "published": "134.810 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": []
+  },
+  {
+   "icao": "ENRM",
+   "name": "RØRVIK / Ryum",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Rørvik Information",
+     "frequency_hz": 132030000,
+     "published": "132.030 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Rørvik Information",
+     "frequency_hz": 119805000,
+     "published": "119.805 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Rørvik Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "VOR/DME",
+     "ident": "RVK",
+     "frequency_hz": 112700000,
+     "published": "112.700 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENRO",
+   "name": "RØROS",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Røros Information",
+     "frequency_hz": 136355000,
+     "published": "136.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Røros Information",
+     "frequency_hz": 120405000,
+     "published": "120.405 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Røros Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 31",
+     "ident": "RO",
+     "frequency_hz": 108700000,
+     "published": "108.700 MHz"
+    },
+    {
+     "type": "GP RWY 31",
+     "ident": null,
+     "frequency_hz": 330500000,
+     "published": "330.500 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "RBU",
+     "frequency_hz": 401000,
+     "published": "401.000 KHz"
+    },
+    {
+     "type": "L",
+     "ident": "RS",
+     "frequency_hz": 336000,
+     "published": "336.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENRS",
+   "name": "RØST",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Røst Information",
+     "frequency_hz": 129905000,
+     "published": "129.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Røst Information",
+     "frequency_hz": 119255000,
+     "published": "119.255 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Røst Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 126455000,
+     "published": "126.455 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278050000,
+     "published": "278.050 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "NDB",
+     "ident": "RST",
+     "frequency_hz": 338000,
+     "published": "338.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENRY",
+   "name": "RYGGE",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Rygge Information",
+     "frequency_hz": 136180000,
+     "published": "136.180 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "CLR",
+     "callsign": "Rygge Delivery",
+     "frequency_hz": 121705000,
+     "published": "121.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Rygge Ground",
+     "frequency_hz": 121705000,
+     "published": "121.705 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Rygge Tower",
+     "frequency_hz": 119505000,
+     "published": "119.505 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Rygge Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Rygge Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Rygge Tower",
+     "frequency_hz": 122100000,
+     "published": "122.100 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Rygge Tower",
+     "frequency_hz": 308850000,
+     "published": "308.850 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 124355000,
+     "published": "124.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 120605000,
+     "published": "120.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 134055000,
+     "published": "134.055 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 120605000,
+     "published": "120.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 30",
+     "ident": "RY",
+     "frequency_hz": 109100000,
+     "published": "109.100 MHz"
+    },
+    {
+     "type": "GP RWY 30",
+     "ident": null,
+     "frequency_hz": 331400000,
+     "published": "331.400 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "RG",
+     "frequency_hz": 381000,
+     "published": "381.000 KHz"
+    },
+    {
+     "type": "L",
+     "ident": "YG",
+     "frequency_hz": 396000,
+     "published": "396.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSB",
+   "name": "SVALBARD / Longyear",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Longyear Information",
+     "frequency_hz": 118100000,
+     "published": "118.100 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Longyear Information",
+     "frequency_hz": 119850000,
+     "published": "119.850 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Longyear Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 09",
+     "ident": "LB",
+     "frequency_hz": 110300000,
+     "published": "110.300 MHz"
+    },
+    {
+     "type": "GP RWY 09",
+     "ident": null,
+     "frequency_hz": 335000000,
+     "published": "335.000 MHz"
+    },
+    {
+     "type": "LOC RWY 27",
+     "ident": "LA",
+     "frequency_hz": 109500000,
+     "published": "109.500 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "LON",
+     "frequency_hz": 350000,
+     "published": "350.000 KHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "ADV",
+     "frequency_hz": 326000,
+     "published": "326.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSD",
+   "name": "SANDANE / Anda",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Anda Information",
+     "frequency_hz": 119805000,
+     "published": "119.805 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Anda Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 26",
+     "ident": "AD",
+     "frequency_hz": 108300000,
+     "published": "108.300 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "STG",
+     "frequency_hz": 369000,
+     "published": "369.000 KHz"
+    },
+    {
+     "type": "L",
+     "ident": "AD",
+     "frequency_hz": 288000,
+     "published": "288.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSG",
+   "name": "SOGNDAL / Haukåsen",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Sogndal Information",
+     "frequency_hz": 131255000,
+     "published": "131.255 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Sogndal Information",
+     "frequency_hz": 119305000,
+     "published": "119.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Sogndal Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 06",
+     "ident": "SGD",
+     "frequency_hz": 108500000,
+     "published": "108.500 MHz"
+    },
+    {
+     "type": "LOC RWY 24",
+     "ident": "SG",
+     "frequency_hz": 108100000,
+     "published": "108.100 MHz"
+    },
+    {
+     "type": "GP RWY 24",
+     "ident": null,
+     "frequency_hz": 334700000,
+     "published": "334.700 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "VNG",
+     "frequency_hz": 404000,
+     "published": "404.000 KHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "KPG",
+     "frequency_hz": 303000,
+     "published": "303.000 KHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "SOG",
+     "frequency_hz": 114200000,
+     "published": "114.200 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSH",
+   "name": "SVOLVÆR / Helle",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Helle Information",
+     "frequency_hz": 129980000,
+     "published": "129.980 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Helle Information",
+     "frequency_hz": 120205000,
+     "published": "120.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Helle Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 126455000,
+     "published": "126.455 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278050000,
+     "published": "278.050 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 36",
+     "ident": "SV",
+     "frequency_hz": 110500000,
+     "published": "110.500 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "HL",
+     "frequency_hz": 258500,
+     "published": "258.500 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSK",
+   "name": "STOKMARKNES / Skagen",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Skagen Information",
+     "frequency_hz": 120455000,
+     "published": "120.455 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Skagen Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 126455000,
+     "published": "126.455 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278050000,
+     "published": "278.050 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "L",
+     "ident": "KG",
+     "frequency_hz": 404000,
+     "published": "404.000 KHz"
+    },
+    {
+     "type": "VOR/DME",
+     "ident": "SKG",
+     "frequency_hz": 112800000,
+     "published": "112.800 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSO",
+   "name": "STORD / Sørstokken",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Sørstokken Information",
+     "frequency_hz": 120205000,
+     "published": "120.205 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Sørstokken Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Flesland Approach",
+     "frequency_hz": 121005000,
+     "published": "121.005 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Flesland Approach",
+     "frequency_hz": 126105000,
+     "published": "126.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Flesland Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 14",
+     "ident": "SRD",
+     "frequency_hz": 110100000,
+     "published": "110.100 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "STD",
+     "frequency_hz": 113400000,
+     "published": "113.400 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSR",
+   "name": "SØRKJOSEN",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Sørkjosen Information",
+     "frequency_hz": 119605000,
+     "published": "119.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Sørkjosen Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 14",
+     "ident": "SR",
+     "frequency_hz": 109300000,
+     "published": "109.300 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "HTK",
+     "frequency_hz": 378000,
+     "published": "378.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENSS",
+   "name": "VARDØ / Svartnes",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Vardø Information",
+     "frequency_hz": 127430000,
+     "published": "127.430 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Vardø Information",
+     "frequency_hz": 122155000,
+     "published": "122.155 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Vardø Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "VOR/DME",
+     "ident": "VRD",
+     "frequency_hz": 114100000,
+     "published": "114.100 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENST",
+   "name": "SANDNESSJØEN / Stokka",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Stokka Information",
+     "frequency_hz": 136455000,
+     "published": "136.455 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Stokka Information",
+     "frequency_hz": 120305000,
+     "published": "120.305 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Stokka Information",
+     "frequency_hz": 121905000,
+     "published": "121.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Stokka Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 127905000,
+     "published": "127.905 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Polaris Control",
+     "frequency_hz": 278700000,
+     "published": "278.700 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 20",
+     "ident": "ST",
+     "frequency_hz": 109900000,
+     "published": "109.900 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "STO",
+     "frequency_hz": 112000000,
+     "published": "112.000 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENTC",
+   "name": "TROMSØ / Langnes",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Tromsø Information",
+     "frequency_hz": 126130000,
+     "published": "126.130 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "CLR",
+     "callsign": "Tromsø Delivery",
+     "frequency_hz": 121855000,
+     "published": "121.855 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Tromsø Tower",
+     "frequency_hz": 118305000,
+     "published": "118.305 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Tromsø Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Tromsø Approach",
+     "frequency_hz": 123755000,
+     "published": "123.755 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Tromsø Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 18",
+     "ident": "TR",
+     "frequency_hz": 109900000,
+     "published": "109.900 MHz"
+    },
+    {
+     "type": "GP RWY 18",
+     "ident": null,
+     "frequency_hz": 333800000,
+     "published": "333.800 MHz"
+    },
+    {
+     "type": "LOC RWY 36",
+     "ident": "TC",
+     "frequency_hz": 110900000,
+     "published": "110.900 MHz"
+    },
+    {
+     "type": "GP RWY 36",
+     "ident": null,
+     "frequency_hz": 330800000,
+     "published": "330.800 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "TRO",
+     "frequency_hz": 113800000,
+     "published": "113.800 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENTO",
+   "name": "SANDEFJORD / Torp",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Torp Information",
+     "frequency_hz": 119080000,
+     "published": "119.080 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Torp Ground",
+     "frequency_hz": 126180000,
+     "published": "126.180 MHz",
+     "hours": "HO OPR HR published via ATIS"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Torp Tower",
+     "frequency_hz": 118655000,
+     "published": "118.655 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Torp Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 124355000,
+     "published": "124.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 120605000,
+     "published": "120.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 134055000,
+     "published": "134.055 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 120605000,
+     "published": "120.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Farris Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 17",
+     "ident": "TRP",
+     "frequency_hz": 108300000,
+     "published": "108.300 MHz"
+    },
+    {
+     "type": "GP RWY 17",
+     "ident": null,
+     "frequency_hz": 334100000,
+     "published": "334.100 MHz"
+    },
+    {
+     "type": "LOC RWY 35",
+     "ident": "SFJ",
+     "frequency_hz": 110950000,
+     "published": "110.950 MHz"
+    },
+    {
+     "type": "GP RWY 35",
+     "ident": null,
+     "frequency_hz": 330650000,
+     "published": "330.650 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "TOR",
+     "frequency_hz": 113850000,
+     "published": "113.850 MHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENVA",
+   "name": "TRONDHEIM / Værnes",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Værnes Information",
+     "frequency_hz": 127555000,
+     "published": "127.555 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Værnes Ground",
+     "frequency_hz": 121605000,
+     "published": "121.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Værnes Tower",
+     "frequency_hz": 119405000,
+     "published": "119.405 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Værnes Tower",
+     "frequency_hz": 133755000,
+     "published": "133.755 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Værnes Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Værnes Tower",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Værnes Tower",
+     "frequency_hz": 278925000,
+     "published": "278.925 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Værnes Approach/radar",
+     "frequency_hz": 118605000,
+     "published": "118.605 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Værnes Approach/radar",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Værnes Approach/radar",
+     "frequency_hz": 243000000,
+     "published": "243.000 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Værnes Approach/radar",
+     "frequency_hz": 240500000,
+     "published": "240.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Værnes Approach/radar",
+     "frequency_hz": 375225000,
+     "published": "375.225 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Værnes Director",
+     "frequency_hz": 119155000,
+     "published": "119.155 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 09",
+     "ident": "TO",
+     "frequency_hz": 110300000,
+     "published": "110.300 MHz"
+    },
+    {
+     "type": "GP RWY 09",
+     "ident": null,
+     "frequency_hz": 335000000,
+     "published": "335.000 MHz"
+    },
+    {
+     "type": "LOC RWY 27",
+     "ident": "TD",
+     "frequency_hz": 109900000,
+     "published": "109.900 MHz"
+    },
+    {
+     "type": "GP RWY 27",
+     "ident": null,
+     "frequency_hz": 333800000,
+     "published": "333.800 MHz"
+    },
+    {
+     "type": "NDB",
+     "ident": "VNS",
+     "frequency_hz": 385000,
+     "published": "385.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENVD",
+   "name": "VADSØ",
+   "communication": [
+    {
+     "service": "AFIS",
+     "callsign": "Vadsø Information",
+     "frequency_hz": 118405000,
+     "published": "118.405 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "AFIS",
+     "callsign": "Vadsø Information",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 120355000,
+     "published": "120.355 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 118105000,
+     "published": "118.105 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Kirkenes Approach",
+     "frequency_hz": 122100000,
+     "published": "122.100 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 07",
+     "ident": "VD",
+     "frequency_hz": 108700000,
+     "published": "108.700 MHz"
+    },
+    {
+     "type": "L",
+     "ident": "VD",
+     "frequency_hz": 342000,
+     "published": "342.000 KHz"
+    }
+   ]
+  },
+  {
+   "icao": "ENZV",
+   "name": "STAVANGER / Sola",
+   "communication": [
+    {
+     "service": "ATIS",
+     "callsign": "Sola Information",
+     "frequency_hz": 126005000,
+     "published": "126.005 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "SMC",
+     "callsign": "Sola Ground",
+     "frequency_hz": 121755000,
+     "published": "121.755 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Sola Tower",
+     "frequency_hz": 118355000,
+     "published": "118.355 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Sola Tower",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "TWR",
+     "callsign": "Sola Tower",
+     "frequency_hz": 279050000,
+     "published": "279.050 MHz",
+     "hours": "H24"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 119605000,
+     "published": "119.605 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 118505000,
+     "published": "118.505 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 121500000,
+     "published": "121.500 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP",
+     "callsign": "Sola Approach",
+     "frequency_hz": 363675000,
+     "published": "363.675 MHz",
+     "hours": "HO"
+    },
+    {
+     "service": "APP (ARR)",
+     "callsign": "Sola Arrival",
+     "frequency_hz": 119405000,
+     "published": "119.405 MHz",
+     "hours": "HO"
+    }
+   ],
+   "navigation_aids": [
+    {
+     "type": "LOC RWY 18",
+     "ident": "ZV",
+     "frequency_hz": 110300000,
+     "published": "110.300 MHz"
+    },
+    {
+     "type": "GP RWY 18",
+     "ident": null,
+     "frequency_hz": 335000000,
+     "published": "335.000 MHz"
+    },
+    {
+     "type": "LOC RWY 36",
+     "ident": "SL",
+     "frequency_hz": 111350000,
+     "published": "111.350 MHz"
+    },
+    {
+     "type": "GP RWY 36",
+     "ident": null,
+     "frequency_hz": 332150000,
+     "published": "332.150 MHz"
+    },
+    {
+     "type": "D VOR/DME",
+     "ident": "ZOL",
+     "frequency_hz": 116850000,
+     "published": "116.850 MHz"
+    }
+   ]
+  }
+ ]
+}

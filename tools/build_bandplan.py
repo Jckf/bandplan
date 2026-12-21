@@ -30,6 +30,7 @@ import sys
 import urllib.request
 from decimal import Decimal
 
+import airports
 import licence_exempt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -302,6 +303,29 @@ def sea_air(nkom, safety):
                    for khz in f["khz"]]
     return {"bands": sorted(bands, key=lambda b: (b["lower_hz"], b["upper_hz"])),
             "frequencies": sorted(points, key=lambda p: p["hz"])}
+
+
+def airport_frequencies(aip):
+    """One entry per frequency of each airport unit or navigation aid. A unit
+    listed under several services on one frequency becomes one entry, and the
+    emergency frequencies every tower guards (121.5 and 243 MHz) are left to
+    the safety frequencies."""
+    out = []
+    for a in aip["airports"]:
+        units = {}   # (frequency, call sign) -> [as printed, services]
+        for c in a["communication"]:
+            if c["frequency_hz"] in (121_500_000, 243_000_000):
+                continue
+            unit = units.setdefault((c["frequency_hz"], c["callsign"]), [c["published"], []])
+            if c["service"] not in unit[1]:
+                unit[1].append(c["service"])
+        rows = [(hz, published, f"{callsign} ({', '.join(services)})" if callsign else ", ".join(services), "voice")
+                for (hz, callsign), (published, services) in units.items()]
+        aids = {(n["frequency_hz"], n["published"], f"{n['type']}{' ' + n['ident'] if n['ident'] else ''}", "navigation")
+                for n in a["navigation_aids"]}
+        for hz, published, what, kind in rows + sorted(aids):
+            out.append({"hz": hz, "published": published, "icao": a["icao"], "airport": a["name"], "what": what, "kind": kind})
+    return sorted(out, key=lambda e: (e["hz"], e["icao"], e["what"]))
 
 
 # --- CEPT European Common Allocation table ---------------------------------
@@ -611,7 +635,7 @@ def outside(plans, open_iv):
     return sorted(out, key=lambda o: (o["lower_hz"], o["upper_hz"], o["publisher"]))
 
 
-def build(nkom, eca, reg, plans, exempt, licences, safety):
+def build(nkom, eca, reg, plans, exempt, licences, safety, aip):
     rules = [(cls, r) for cls in ("full", "limited")
              for r in reg["licence_classes"][cls]["bands"]]
     edges = set()
@@ -667,7 +691,8 @@ def build(nkom, eca, reg, plans, exempt, licences, safety):
                        "Footnote texts are in data/nkom/allocations.json and data/cept/eca.json.",
         "precedence": PRECEDENCE,
         "sources": {"eca": eca["source"], "nkom": nkom["source"], "regulation": reg["source"],
-                    "licence_exempt": exempt["source"], "licences": licences["source"]},
+                    "licence_exempt": exempt["source"], "licences": licences["source"],
+                    "airports": aip["source"]},
         "bands": [{"name": BAND_NAMES[lo], "lower_hz": lo, "upper_hz": hi,
                    "limited": any(cls == "limited" and overlaps(r, lo, hi) for cls, r in rules)}
                   for lo, hi in open_iv],
@@ -680,6 +705,7 @@ def build(nkom, eca, reg, plans, exempt, licences, safety):
         "licence_exempt": {k: exempt[k] for k in ("provisions", "section_conditions", "general")},
         "licences": licence_spans(licences),
         "sea_air": sea_air(nkom, safety),
+        "airports": airport_frequencies(aip),
         "band_plan_outside_regulation": outside(
             [p for p in plans if p["kind"] == "segments"], open_iv),
     }
@@ -697,10 +723,17 @@ def main():
     licences_path = DATA / "nkom" / "licences.json"
     if fetch or not licences_path.exists():
         dump(fetch_licences(), licences_path)
+    if fetch or not airports.OUT.exists():
+        try:
+            dump(airports.fetch(), airports.OUT)
+        except Exception as e:   # Avinor's site turns some automated clients away
+            if not airports.OUT.exists():
+                raise
+            print(f"WARNING: the airport frequencies were not refreshed ({e}); keeping the saved copy", file=sys.stderr)
     nkom, eca = load(nkom_path), load(eca_path)
     reg = load(DATA / "nkom" / "amateur-regulation.json")
     plan = build(nkom, eca, reg, load_plans(), load(licence_exempt.OUT),
-                 load(licences_path), load(DATA / "itu" / "safety-frequencies.json"))
+                 load(licences_path), load(DATA / "itu" / "safety-frequencies.json"), load(airports.OUT))
     dump(plan, DATA / "bandplan.json")
     tx = [s for s in plan["segments"] if s["amateur"] and s["amateur"]["transmit"]]
     print(f"{len(nkom['bands'])} Nkom bands, {len(eca['bands'])} ECA bands -> "
@@ -709,7 +742,8 @@ def main():
           f"{len(plan['band_plan_outside_regulation'])} band plan parts outside the regulation, "
           f"{len(plan['licence_exempt']['provisions'])} licence-exempt provisions, "
           f"{len(plan['licences'])} licensed ranges, "
-          f"{len(plan['sea_air']['bands'])} sea and air bands, {len(plan['sea_air']['frequencies'])} safety frequencies")
+          f"{len(plan['sea_air']['bands'])} sea and air bands, {len(plan['sea_air']['frequencies'])} safety frequencies, "
+          f"{len(plan['airports'])} airport frequencies")
 
 
 if __name__ == "__main__":

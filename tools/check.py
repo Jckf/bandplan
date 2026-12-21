@@ -143,6 +143,15 @@ def check_generated():
     points = {p["hz"]: p for p in sea["frequencies"]}
     for hz, kind in ((156_800_000, "maritime"), (121_500_000, "aviation"), (2_182_000, "maritime"), (518_000, "maritime")):
         check(hz in points and points[hz]["kind"] == kind, f"sea and air: {hz} Hz is missing")
+    fields = plan["airports"]
+    check(len({a["icao"] for a in fields}) >= 40, "airports: fewer than 40 airports have frequencies")
+    for a in fields:
+        where = f"airport {a['icao']} {a['published']}"
+        check(a["airport"] and a["what"] and a["kind"] in ("voice", "navigation"), f"{where}: incomplete")
+        check("<" not in a["airport"] and "<" not in a["what"], f"{where}: markup in the text")
+        # Voice is VHF or military UHF; navigation aids run from NDB at 190 kHz to ILS glide path below 336 MHz.
+        lo, hi = (117_975_000, 400_000_000) if a["kind"] == "voice" else (190_000, 336_000_000)
+        check(lo <= a["hz"] <= hi, f"{where}: outside the range for {a['kind']}")
     # Spot checks against the regulation text, to catch a parser that has drifted.
     known = {"§ 8 (11)": ([[433_050_000, 434_790_000]], "10 mW e.r.p."),
              "§ 8 (14)": ([[862_000_000, 863_000_000]], "25 mW e.r.p."),

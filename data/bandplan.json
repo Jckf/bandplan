@@ -88,6 +88,14 @@
    "api": "https://frekvens.nkom.no/frekvensportalen_service/rest/rightofuseinfos",
    "retrieved": "2026-12-22",
    "note": "Not every licence in Norway: Nkom lists the spectrum licences and a selection of others."
+  },
+  "airports": {
+   "publisher": "Avinor",
+   "title": "AIP Norge, AD 2: ATS communication facilities (2.18) and radio navigation and landing aids (2.19)",
+   "url": "https://aim-prod.avinor.no/no/AIP/",
+   "edition": "2026-11-26",
+   "retrieved": "2026-12-22",
+   "note": "Voice frequencies are 8.33 kHz channel names as printed, not exact carrier frequencies."
   }
  },
  "bands": [
@@ -53762,6 +53770,3040 @@
    }
   ]
  },
+ "airports": [
+  {
+   "hz": 258500,
+   "published": "258.500 KHz",
+   "icao": "ENSH",
+   "airport": "SVOLVÆR / Helle",
+   "what": "L HL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 284500,
+   "published": "284.500 KHz",
+   "icao": "ENNM",
+   "airport": "NAMSOS",
+   "what": "NDB LVK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 288000,
+   "published": "288.000 KHz",
+   "icao": "ENSD",
+   "airport": "SANDANE / Anda",
+   "what": "L AD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 303000,
+   "published": "303.000 KHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "NDB KPG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 308500,
+   "published": "308.500 KHz",
+   "icao": "ENHV",
+   "airport": "HONNINGSVÅG / Valan",
+   "what": "NDB HLN",
+   "kind": "navigation"
+  },
+  {
+   "hz": 324000,
+   "published": "324.000 KHz",
+   "icao": "ENMS",
+   "airport": "MOSJØEN / Kjærstad",
+   "what": "L MS",
+   "kind": "navigation"
+  },
+  {
+   "hz": 324000,
+   "published": "324.000 KHz",
+   "icao": "ENNO",
+   "airport": "NOTODDEN",
+   "what": "L HE",
+   "kind": "navigation"
+  },
+  {
+   "hz": 326000,
+   "published": "326.000 KHz",
+   "icao": "ENSB",
+   "airport": "SVALBARD / Longyear",
+   "what": "NDB ADV",
+   "kind": "navigation"
+  },
+  {
+   "hz": 329000,
+   "published": "329.000 KHz",
+   "icao": "ENNM",
+   "airport": "NAMSOS",
+   "what": "NDB NMS",
+   "kind": "navigation"
+  },
+  {
+   "hz": 335000,
+   "published": "335.000 KHz",
+   "icao": "ENMS",
+   "airport": "MOSJØEN / Kjærstad",
+   "what": "L LR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 336000,
+   "published": "336.000 KHz",
+   "icao": "ENRO",
+   "airport": "RØROS",
+   "what": "L RS",
+   "kind": "navigation"
+  },
+  {
+   "hz": 338000,
+   "published": "338.000 KHz",
+   "icao": "ENRS",
+   "airport": "RØST",
+   "what": "NDB RST",
+   "kind": "navigation"
+  },
+  {
+   "hz": 342000,
+   "published": "342.000 KHz",
+   "icao": "ENVD",
+   "airport": "VADSØ",
+   "what": "L VD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 345000,
+   "published": "345.000 KHz",
+   "icao": "ENRA",
+   "airport": "MO I RANA / Røssvoll",
+   "what": "NDB STM",
+   "kind": "navigation"
+  },
+  {
+   "hz": 348000,
+   "published": "348.000 KHz",
+   "icao": "ENBS",
+   "airport": "BÅTSFJORD",
+   "what": "L BX",
+   "kind": "navigation"
+  },
+  {
+   "hz": 348000,
+   "published": "348.000 KHz",
+   "icao": "ENLK",
+   "airport": "LEKNES",
+   "what": "NDB SAD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 350000,
+   "published": "350.000 KHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "NDB TIL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 350000,
+   "published": "350.000 KHz",
+   "icao": "ENSB",
+   "airport": "SVALBARD / Longyear",
+   "what": "NDB LON",
+   "kind": "navigation"
+  },
+  {
+   "hz": 353000,
+   "published": "353.000 KHz",
+   "icao": "ENMH",
+   "airport": "MEHAMN",
+   "what": "L MH",
+   "kind": "navigation"
+  },
+  {
+   "hz": 362000,
+   "published": "362.000 KHz",
+   "icao": "ENOV",
+   "airport": "ØRSTA-VOLDA / Hovden",
+   "what": "NDB BVK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 368000,
+   "published": "368.000 KHz",
+   "icao": "ENRA",
+   "airport": "MO I RANA / Røssvoll",
+   "what": "L GR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 369000,
+   "published": "369.000 KHz",
+   "icao": "ENSD",
+   "airport": "SANDANE / Anda",
+   "what": "NDB STG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 374000,
+   "published": "374.000 KHz",
+   "icao": "ENBL",
+   "airport": "FØRDE / Bringeland",
+   "what": "L BL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 378000,
+   "published": "378.000 KHz",
+   "icao": "ENSR",
+   "airport": "SØRKJOSEN",
+   "what": "NDB HTK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 381000,
+   "published": "381.000 KHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "L RG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 385000,
+   "published": "385.000 KHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "NDB VNS",
+   "kind": "navigation"
+  },
+  {
+   "hz": 386000,
+   "published": "386.000 KHz",
+   "icao": "ENHK",
+   "airport": "HASVIK",
+   "what": "L HK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 389000,
+   "published": "389.000 KHz",
+   "icao": "ENOV",
+   "airport": "ØRSTA-VOLDA / Hovden",
+   "what": "L HN",
+   "kind": "navigation"
+  },
+  {
+   "hz": 393000,
+   "published": "393.000 KHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "NDB TAT",
+   "kind": "navigation"
+  },
+  {
+   "hz": 396000,
+   "published": "396.000 KHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "L YG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 399000,
+   "published": "399.000 KHz",
+   "icao": "ENBV",
+   "airport": "BERLEVÅG",
+   "what": "L BV",
+   "kind": "navigation"
+  },
+  {
+   "hz": 401000,
+   "published": "401.000 KHz",
+   "icao": "ENRO",
+   "airport": "RØROS",
+   "what": "NDB RBU",
+   "kind": "navigation"
+  },
+  {
+   "hz": 404000,
+   "published": "404.000 KHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "NDB VNG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 404000,
+   "published": "404.000 KHz",
+   "icao": "ENSK",
+   "airport": "STOKMARKNES / Skagen",
+   "what": "L KG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 414000,
+   "published": "414.000 KHz",
+   "icao": "ENAS",
+   "airport": "NY-ÅLESUND / Hamnerabben",
+   "what": "NDB NYA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 414000,
+   "published": "414.000 KHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "NDB SJA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108100000,
+   "published": "108.100 MHz",
+   "icao": "ENHV",
+   "airport": "HONNINGSVÅG / Valan",
+   "what": "LOC RWY 26 HV",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108100000,
+   "published": "108.100 MHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "LOC RWY 24 SG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108300000,
+   "published": "108.300 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "LOC RWY 34 BA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108300000,
+   "published": "108.300 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "LOC RWY 33 ON",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108300000,
+   "published": "108.300 MHz",
+   "icao": "ENSD",
+   "airport": "SANDANE / Anda",
+   "what": "LOC RWY 26 AD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108300000,
+   "published": "108.300 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "LOC RWY 17 TRP",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108500000,
+   "published": "108.500 MHz",
+   "icao": "ENLK",
+   "airport": "LEKNES",
+   "what": "LOC RWY 02 LK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108500000,
+   "published": "108.500 MHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "LOC RWY 06 SGD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108700000,
+   "published": "108.700 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "LOC RWY 25 BD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108700000,
+   "published": "108.700 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "LOC RWY 28 BF",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108700000,
+   "published": "108.700 MHz",
+   "icao": "ENRO",
+   "airport": "RØROS",
+   "what": "LOC RWY 31 RO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108700000,
+   "published": "108.700 MHz",
+   "icao": "ENVD",
+   "airport": "VADSØ",
+   "what": "LOC RWY 07 VD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108900000,
+   "published": "108.900 MHz",
+   "icao": "ENAT",
+   "airport": "ALTA",
+   "what": "LOC RWY 11 AT",
+   "kind": "navigation"
+  },
+  {
+   "hz": 108900000,
+   "published": "108.900 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "LOC RWY 17 EV",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109100000,
+   "published": "109.100 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "LOC RWY 13 HD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109100000,
+   "published": "109.100 MHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "LOC RWY 25 ME",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109100000,
+   "published": "109.100 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "LOC RWY 30 RY",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109300000,
+   "published": "109.300 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "LOC RWY 15 OL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109300000,
+   "published": "109.300 MHz",
+   "icao": "ENSR",
+   "airport": "SØRKJOSEN",
+   "what": "LOC RWY 14 SR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109350000,
+   "published": "109.350 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "LOC RWY 14 AN",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109350000,
+   "published": "109.350 MHz",
+   "icao": "ENBL",
+   "airport": "FØRDE / Bringeland",
+   "what": "LOC RWY 25 FD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109350000,
+   "published": "109.350 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "LOC RWY 16 BK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109500000,
+   "published": "109.500 MHz",
+   "icao": "ENMH",
+   "airport": "MEHAMN",
+   "what": "LOC RWY 17 MH",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109500000,
+   "published": "109.500 MHz",
+   "icao": "ENSB",
+   "airport": "SVALBARD / Longyear",
+   "what": "LOC RWY 27 LA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109750000,
+   "published": "109.750 MHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "LOC RWY 07 ML",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109900000,
+   "published": "109.900 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "LOC RWY 17 BR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109900000,
+   "published": "109.900 MHz",
+   "icao": "ENST",
+   "airport": "SANDNESSJØEN / Stokka",
+   "what": "LOC RWY 20 ST",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109900000,
+   "published": "109.900 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "LOC RWY 18 TR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 109900000,
+   "published": "109.900 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "LOC RWY 27 TD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110100000,
+   "published": "110.100 MHz",
+   "icao": "ENKB",
+   "airport": "KRISTIANSUND / Kvernberget",
+   "what": "LOC RWY 07 KB",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110100000,
+   "published": "110.100 MHz",
+   "icao": "ENSO",
+   "airport": "STORD / Sørstokken",
+   "what": "LOC RWY 14 SRD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110300000,
+   "published": "110.300 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "LOC RWY 07 BO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110300000,
+   "published": "110.300 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "LOC RWY 10 DU",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110300000,
+   "published": "110.300 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "LOC RWY 01L OBW",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110300000,
+   "published": "110.300 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "LOC RWY 23 KR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110300000,
+   "published": "110.300 MHz",
+   "icao": "ENSB",
+   "airport": "SVALBARD / Longyear",
+   "what": "LOC RWY 09 LB",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110300000,
+   "published": "110.300 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "LOC RWY 09 TO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110300000,
+   "published": "110.300 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "LOC RWY 18 ZV",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110350000,
+   "published": "110.350 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "LOC RWY 03 CN",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110500000,
+   "published": "110.500 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "LOC RWY 35 BG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110500000,
+   "published": "110.500 MHz",
+   "icao": "ENSH",
+   "airport": "SVOLVÆR / Helle",
+   "what": "LOC RWY 36 SV",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110550000,
+   "published": "110.550 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "LOC RWY 19L GME",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110700000,
+   "published": "110.700 MHz",
+   "icao": "ENBL",
+   "airport": "FØRDE / Bringeland",
+   "what": "LOC RWY 07 BL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110700000,
+   "published": "110.700 MHz",
+   "icao": "ENHF",
+   "airport": "HAMMERFEST",
+   "what": "LOC RWY 22 HF",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110700000,
+   "published": "110.700 MHz",
+   "icao": "ENMS",
+   "airport": "MOSJØEN / Kjærstad",
+   "what": "LOC RWY 33 MS",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110700000,
+   "published": "110.700 MHz",
+   "icao": "ENNO",
+   "airport": "NOTODDEN",
+   "what": "LOC RWY 12 NT",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110900000,
+   "published": "110.900 MHz",
+   "icao": "ENBV",
+   "airport": "BERLEVÅG",
+   "what": "LOC RWY 24 BV",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110900000,
+   "published": "110.900 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "LOC RWY 21 KJ",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110900000,
+   "published": "110.900 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "LOC RWY 36 TC",
+   "kind": "navigation"
+  },
+  {
+   "hz": 110950000,
+   "published": "110.950 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "LOC RWY 35 SFJ",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111100000,
+   "published": "111.100 MHz",
+   "icao": "ENBS",
+   "airport": "BÅTSFJORD",
+   "what": "LOC RWY 21 BT",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111300000,
+   "published": "111.300 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "LOC RWY 19R GSW",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111350000,
+   "published": "111.350 MHz",
+   "icao": "ENHF",
+   "airport": "HAMMERFEST",
+   "what": "LOC RWY 04 HA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111350000,
+   "published": "111.350 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "LOC RWY 36 SL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111500000,
+   "published": "111.500 MHz",
+   "icao": "ENHK",
+   "airport": "HASVIK",
+   "what": "LOC RWY 29 VK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111500000,
+   "published": "111.500 MHz",
+   "icao": "ENOV",
+   "airport": "ØRSTA-VOLDA / Hovden",
+   "what": "LOC RWY 06 HN",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111950000,
+   "published": "111.950 MHz",
+   "icao": "ENAL",
+   "airport": "ÅLESUND / Vigra",
+   "what": "LOC RWY 24 VGR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 111950000,
+   "published": "111.950 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "LOC RWY 01R ONE",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112000000,
+   "published": "112.000 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "VOR/DME KIK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112000000,
+   "published": "112.000 MHz",
+   "icao": "ENST",
+   "airport": "SANDNESSJØEN / Stokka",
+   "what": "D VOR/DME STO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112100000,
+   "published": "112.100 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "D VOR/DME SVA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112200000,
+   "published": "112.200 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "VOR/DME AND",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112300000,
+   "published": "112.300 MHz",
+   "icao": "ENFL",
+   "airport": "FLORØ",
+   "what": "D VOR/DME FLO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112400000,
+   "published": "112.400 MHz",
+   "icao": "ENHF",
+   "airport": "HAMMERFEST",
+   "what": "D VOR/DME HMF",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112700000,
+   "published": "112.700 MHz",
+   "icao": "ENRM",
+   "airport": "RØRVIK / Ryum",
+   "what": "VOR/DME RVK",
+   "kind": "navigation"
+  },
+  {
+   "hz": 112800000,
+   "published": "112.800 MHz",
+   "icao": "ENSK",
+   "airport": "STOKMARKNES / Skagen",
+   "what": "VOR/DME SKG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 113300000,
+   "published": "113.300 MHz",
+   "icao": "ENMS",
+   "airport": "MOSJØEN / Kjærstad",
+   "what": "D VOR/DME VFL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 113400000,
+   "published": "113.400 MHz",
+   "icao": "ENSO",
+   "airport": "STORD / Sørstokken",
+   "what": "D VOR/DME STD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 113800000,
+   "published": "113.800 MHz",
+   "icao": "ENKB",
+   "airport": "KRISTIANSUND / Kvernberget",
+   "what": "D VOR/DME KVB",
+   "kind": "navigation"
+  },
+  {
+   "hz": 113800000,
+   "published": "113.800 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "D VOR/DME TRO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 113850000,
+   "published": "113.850 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "D VOR/DME TOR",
+   "kind": "navigation"
+  },
+  {
+   "hz": 114100000,
+   "published": "114.100 MHz",
+   "icao": "ENSS",
+   "airport": "VARDØ / Svartnes",
+   "what": "VOR/DME VRD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 114200000,
+   "published": "114.200 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "D VOR/DME BDF",
+   "kind": "navigation"
+  },
+  {
+   "hz": 114200000,
+   "published": "114.200 MHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "D VOR/DME SOG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 114400000,
+   "published": "114.400 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "D VOR/DME MES",
+   "kind": "navigation"
+  },
+  {
+   "hz": 114400000,
+   "published": "114.400 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "VOR/DME BNA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 114850000,
+   "published": "114.850 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "D VOR/DME VOO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 115150000,
+   "published": "115.150 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "D VOR/DME KRM",
+   "kind": "navigation"
+  },
+  {
+   "hz": 115300000,
+   "published": "115.300 MHz",
+   "icao": "ENBN",
+   "airport": "BRØNNØYSUND / Brønnøy",
+   "what": "D VOR/DME BNN",
+   "kind": "navigation"
+  },
+  {
+   "hz": 115550000,
+   "published": "115.550 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "D VOR/DME FLS",
+   "kind": "navigation"
+  },
+  {
+   "hz": 115800000,
+   "published": "115.800 MHz",
+   "icao": "ENAL",
+   "airport": "ÅLESUND / Vigra",
+   "what": "D VOR/DME VIG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 116850000,
+   "published": "116.850 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "D VOR/DME ZOL",
+   "kind": "navigation"
+  },
+  {
+   "hz": 117350000,
+   "published": "117.350 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "D VOR/DME EVD",
+   "kind": "navigation"
+  },
+  {
+   "hz": 117400000,
+   "published": "117.400 MHz",
+   "icao": "ENAT",
+   "airport": "ALTA",
+   "what": "D VOR/DME ATA",
+   "kind": "navigation"
+  },
+  {
+   "hz": 117550000,
+   "published": "117.550 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "D VOR/DME BDO",
+   "kind": "navigation"
+  },
+  {
+   "hz": 117700000,
+   "published": "117.700 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "D VOR/DME SIG",
+   "kind": "navigation"
+  },
+  {
+   "hz": 118005000,
+   "published": "118.005 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118030000,
+   "published": "118.030 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "Kirkenes Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118100000,
+   "published": "118.100 MHz",
+   "icao": "ENSB",
+   "airport": "SVALBARD / Longyear",
+   "what": "Longyear Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENAL",
+   "airport": "ÅLESUND / Vigra",
+   "what": "Vigra Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "Bodø Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "Kjevik Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "Kjevik Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "Kirkenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "Kirkenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118105000,
+   "published": "118.105 MHz",
+   "icao": "ENVD",
+   "airport": "VADSØ",
+   "what": "Kirkenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118180000,
+   "published": "118.180 MHz",
+   "icao": "ENAT",
+   "airport": "ALTA",
+   "what": "Alta Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118180000,
+   "published": "118.180 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "Karmøy Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118205000,
+   "published": "118.205 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "Andøya Tower (TWR, APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118255000,
+   "published": "118.255 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "Ørland Approach/radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118305000,
+   "published": "118.305 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118305000,
+   "published": "118.305 MHz",
+   "icao": "ENKB",
+   "airport": "KRISTIANSUND / Kvernberget",
+   "what": "Kvernberget Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118305000,
+   "published": "118.305 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "Tromsø Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118355000,
+   "published": "118.355 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118405000,
+   "published": "118.405 MHz",
+   "icao": "ENVD",
+   "airport": "VADSØ",
+   "what": "Vadsø Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118455000,
+   "published": "118.455 MHz",
+   "icao": "ENBL",
+   "airport": "FØRDE / Bringeland",
+   "what": "Bringeland Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118480000,
+   "published": "118.480 MHz",
+   "icao": "ENEG",
+   "airport": "HØNEFOSS / Eggemoen",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118480000,
+   "published": "118.480 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118480000,
+   "published": "118.480 MHz",
+   "icao": "ENKJ",
+   "airport": "LILLESTRØM / Kjeller",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118505000,
+   "published": "118.505 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "Sola Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118505000,
+   "published": "118.505 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118605000,
+   "published": "118.605 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Approach/radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118655000,
+   "published": "118.655 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "Torp Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118705000,
+   "published": "118.705 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "Andøya Tower (TWR, APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118705000,
+   "published": "118.705 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118705000,
+   "published": "118.705 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "Ørland Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118805000,
+   "published": "118.805 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Approach/ Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118805000,
+   "published": "118.805 MHz",
+   "icao": "ENNO",
+   "airport": "NOTODDEN",
+   "what": "Notodden Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118855000,
+   "published": "118.855 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "Flesland Director (APP (ARR))",
+   "kind": "voice"
+  },
+  {
+   "hz": 118905000,
+   "published": "118.905 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "Banak Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118905000,
+   "published": "118.905 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "Banak Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 118905000,
+   "published": "118.905 MHz",
+   "icao": "ENOV",
+   "airport": "ØRSTA-VOLDA / Hovden",
+   "what": "Hovden Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119080000,
+   "published": "119.080 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "Torp Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119105000,
+   "published": "119.105 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "Flesland Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119105000,
+   "published": "119.105 MHz",
+   "icao": "ENKJ",
+   "airport": "LILLESTRØM / Kjeller",
+   "what": "Kjeller Traffic (RADIO)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119155000,
+   "published": "119.155 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Director (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119205000,
+   "published": "119.205 MHz",
+   "icao": "ENFL",
+   "airport": "FLORØ",
+   "what": "Florø Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119255000,
+   "published": "119.255 MHz",
+   "icao": "ENRS",
+   "airport": "RØST",
+   "what": "Røst Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119305000,
+   "published": "119.305 MHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "Sogndal Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119330000,
+   "published": "119.330 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "Ørland Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119355000,
+   "published": "119.355 MHz",
+   "icao": "ENAL",
+   "airport": "ÅLESUND / Vigra",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119355000,
+   "published": "119.355 MHz",
+   "icao": "ENKB",
+   "airport": "KRISTIANSUND / Kvernberget",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119355000,
+   "published": "119.355 MHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119355000,
+   "published": "119.355 MHz",
+   "icao": "ENOV",
+   "airport": "ØRSTA-VOLDA / Hovden",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119405000,
+   "published": "119.405 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "Sola Arrival (APP (ARR))",
+   "kind": "voice"
+  },
+  {
+   "hz": 119405000,
+   "published": "119.405 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119405000,
+   "published": "119.405 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Arrival (APP (ARR))",
+   "kind": "voice"
+  },
+  {
+   "hz": 119505000,
+   "published": "119.505 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Rygge Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119605000,
+   "published": "119.605 MHz",
+   "icao": "ENBN",
+   "airport": "BRØNNØYSUND / Brønnøy",
+   "what": "Brønnøy Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119605000,
+   "published": "119.605 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "Sola Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119605000,
+   "published": "119.605 MHz",
+   "icao": "ENSR",
+   "airport": "SØRKJOSEN",
+   "what": "Sørkjosen Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119605000,
+   "published": "119.605 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119705000,
+   "published": "119.705 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "Bodø Approach / Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119805000,
+   "published": "119.805 MHz",
+   "icao": "ENHV",
+   "airport": "HONNINGSVÅG / Valan",
+   "what": "Valan Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119805000,
+   "published": "119.805 MHz",
+   "icao": "ENRM",
+   "airport": "RØRVIK / Ryum",
+   "what": "Rørvik Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119805000,
+   "published": "119.805 MHz",
+   "icao": "ENSD",
+   "airport": "SANDANE / Anda",
+   "what": "Anda Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119850000,
+   "published": "119.850 MHz",
+   "icao": "ENSB",
+   "airport": "SVALBARD / Longyear",
+   "what": "Longyear Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119905000,
+   "published": "119.905 MHz",
+   "icao": "ENHK",
+   "airport": "HASVIK",
+   "what": "Hasvik Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119905000,
+   "published": "119.905 MHz",
+   "icao": "ENNM",
+   "airport": "NAMSOS",
+   "what": "Namsos Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119955000,
+   "published": "119.955 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "Kjevik Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119955000,
+   "published": "119.955 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "Kjevik Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119955000,
+   "published": "119.955 MHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "Molde Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119955000,
+   "published": "119.955 MHz",
+   "icao": "ENRA",
+   "airport": "MO I RANA / Røssvoll",
+   "what": "Røssvoll Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119980000,
+   "published": "119.980 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Director (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 119980000,
+   "published": "119.980 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Final (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120105000,
+   "published": "120.105 MHz",
+   "icao": "ENBV",
+   "airport": "BERLEVÅG",
+   "what": "Berlevåg Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120105000,
+   "published": "120.105 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120105000,
+   "published": "120.105 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120105000,
+   "published": "120.105 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120205000,
+   "published": "120.205 MHz",
+   "icao": "ENSH",
+   "airport": "SVOLVÆR / Helle",
+   "what": "Helle Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120205000,
+   "published": "120.205 MHz",
+   "icao": "ENSO",
+   "airport": "STORD / Sørstokken",
+   "what": "Sørstokken Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120305000,
+   "published": "120.305 MHz",
+   "icao": "ENST",
+   "airport": "SANDNESSJØEN / Stokka",
+   "what": "Stokka Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120355000,
+   "published": "120.355 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "Kirkenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120355000,
+   "published": "120.355 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "Kirkenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120355000,
+   "published": "120.355 MHz",
+   "icao": "ENVD",
+   "airport": "VADSØ",
+   "what": "Kirkenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120405000,
+   "published": "120.405 MHz",
+   "icao": "ENAT",
+   "airport": "ALTA",
+   "what": "Alta Tower (TWR, APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120405000,
+   "published": "120.405 MHz",
+   "icao": "ENRO",
+   "airport": "RØROS",
+   "what": "Røros Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120455000,
+   "published": "120.455 MHz",
+   "icao": "ENEG",
+   "airport": "HØNEFOSS / Eggemoen",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120455000,
+   "published": "120.455 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120455000,
+   "published": "120.455 MHz",
+   "icao": "ENKJ",
+   "airport": "LILLESTRØM / Kjeller",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120455000,
+   "published": "120.455 MHz",
+   "icao": "ENSK",
+   "airport": "STOKMARKNES / Skagen",
+   "what": "Skagen Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120505000,
+   "published": "120.505 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "Karmøy Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120505000,
+   "published": "120.505 MHz",
+   "icao": "ENLK",
+   "airport": "LEKNES",
+   "what": "Leknes Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120605000,
+   "published": "120.605 MHz",
+   "icao": "ENNO",
+   "airport": "NOTODDEN",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120605000,
+   "published": "120.605 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 120605000,
+   "published": "120.605 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121005000,
+   "published": "121.005 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "Flesland Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121005000,
+   "published": "121.005 MHz",
+   "icao": "ENHF",
+   "airport": "HAMMERFEST",
+   "what": "Hammerfest Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121005000,
+   "published": "121.005 MHz",
+   "icao": "ENSO",
+   "airport": "STORD / Sørstokken",
+   "what": "Flesland Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121205000,
+   "published": "121.205 MHz",
+   "icao": "ENMH",
+   "airport": "MEHAMN",
+   "what": "Mehamn Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121605000,
+   "published": "121.605 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121605000,
+   "published": "121.605 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121680000,
+   "published": "121.680 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Delivery (CLR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121705000,
+   "published": "121.705 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Rygge Delivery (CLR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121705000,
+   "published": "121.705 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Rygge Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121730000,
+   "published": "121.730 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121755000,
+   "published": "121.755 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121855000,
+   "published": "121.855 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121855000,
+   "published": "121.855 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "Tromsø Delivery (CLR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121905000,
+   "published": "121.905 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "Flesland Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121905000,
+   "published": "121.905 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121905000,
+   "published": "121.905 MHz",
+   "icao": "ENST",
+   "airport": "SANDNESSJØEN / Stokka",
+   "what": "Stokka Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 121930000,
+   "published": "121.930 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Delivery (CLR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122100000,
+   "published": "122.100 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "Andøya Tower (TWR, APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122100000,
+   "published": "122.100 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Delivery (CLR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122100000,
+   "published": "122.100 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "Kirkenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122100000,
+   "published": "122.100 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "Kirkenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122100000,
+   "published": "122.100 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Rygge Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122100000,
+   "published": "122.100 MHz",
+   "icao": "ENVD",
+   "airport": "VADSØ",
+   "what": "Kirkenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122155000,
+   "published": "122.155 MHz",
+   "icao": "ENSS",
+   "airport": "VARDØ / Svartnes",
+   "what": "Vardø Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 122705000,
+   "published": "122.705 MHz",
+   "icao": "ENEG",
+   "airport": "HØNEFOSS / Eggemoen",
+   "what": "Eggemoen Trafikk (RADIO)",
+   "kind": "voice"
+  },
+  {
+   "hz": 123330000,
+   "published": "123.330 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 123405000,
+   "published": "123.405 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "Flesland Delivery (CLR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 123405000,
+   "published": "123.405 MHz",
+   "icao": "ENBS",
+   "airport": "BÅTSFJORD",
+   "what": "Båtsfjord Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 123405000,
+   "published": "123.405 MHz",
+   "icao": "ENMS",
+   "airport": "MOSJØEN / Kjærstad",
+   "what": "Mosjøen Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 123755000,
+   "published": "123.755 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "Tromsø Approach (APP (ARR))",
+   "kind": "voice"
+  },
+  {
+   "hz": 123900000,
+   "published": "123.900 MHz",
+   "icao": "ENAS",
+   "airport": "NY-ÅLESUND / Hamnerabben",
+   "what": "Ny-Ålesund Information (AFIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 123905000,
+   "published": "123.905 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "Bodø Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 124005000,
+   "published": "124.005 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "Bodø Approach / Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 124355000,
+   "published": "124.355 MHz",
+   "icao": "ENNO",
+   "airport": "NOTODDEN",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 124355000,
+   "published": "124.355 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 124355000,
+   "published": "124.355 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 124480000,
+   "published": "124.480 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "Kjevik Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 124630000,
+   "published": "124.630 MHz",
+   "icao": "ENFL",
+   "airport": "FLORØ",
+   "what": "Florø Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 125255000,
+   "published": "125.255 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "Flesland Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 125855000,
+   "published": "125.855 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Approach/ Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126005000,
+   "published": "126.005 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126030000,
+   "published": "126.030 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126105000,
+   "published": "126.105 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "Flesland Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126105000,
+   "published": "126.105 MHz",
+   "icao": "ENSO",
+   "airport": "STORD / Sørstokken",
+   "what": "Flesland Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126130000,
+   "published": "126.130 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Arrival Information (ATIS (ARR))",
+   "kind": "voice"
+  },
+  {
+   "hz": 126130000,
+   "published": "126.130 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "Tromsø Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126180000,
+   "published": "126.180 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "Torp Ground (SMC)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126205000,
+   "published": "126.205 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "Ørland Approach/ Radar (APP (ARR))",
+   "kind": "voice"
+  },
+  {
+   "hz": 126455000,
+   "published": "126.455 MHz",
+   "icao": "ENLK",
+   "airport": "LEKNES",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126455000,
+   "published": "126.455 MHz",
+   "icao": "ENRS",
+   "airport": "RØST",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126455000,
+   "published": "126.455 MHz",
+   "icao": "ENSH",
+   "airport": "SVOLVÆR / Helle",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126455000,
+   "published": "126.455 MHz",
+   "icao": "ENSK",
+   "airport": "STOKMARKNES / Skagen",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126705000,
+   "published": "126.705 MHz",
+   "icao": "ENHF",
+   "airport": "HAMMERFEST",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 126705000,
+   "published": "126.705 MHz",
+   "icao": "ENHK",
+   "airport": "HASVIK",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 127155000,
+   "published": "127.155 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Departure Information (ATIS (DEP))",
+   "kind": "voice"
+  },
+  {
+   "hz": 127430000,
+   "published": "127.430 MHz",
+   "icao": "ENSS",
+   "airport": "VARDØ / Svartnes",
+   "what": "Vardø Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 127555000,
+   "published": "127.555 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 127905000,
+   "published": "127.905 MHz",
+   "icao": "ENBN",
+   "airport": "BRØNNØYSUND / Brønnøy",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 127905000,
+   "published": "127.905 MHz",
+   "icao": "ENMS",
+   "airport": "MOSJØEN / Kjærstad",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 127905000,
+   "published": "127.905 MHz",
+   "icao": "ENRA",
+   "airport": "MO I RANA / Røssvoll",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 127905000,
+   "published": "127.905 MHz",
+   "icao": "ENST",
+   "airport": "SANDNESSJØEN / Stokka",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 128655000,
+   "published": "128.655 MHz",
+   "icao": "ENAL",
+   "airport": "ÅLESUND / Vigra",
+   "what": "Vigra Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 128905000,
+   "published": "128.905 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Final (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129305000,
+   "published": "129.305 MHz",
+   "icao": "ENEG",
+   "airport": "HØNEFOSS / Eggemoen",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129305000,
+   "published": "129.305 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129305000,
+   "published": "129.305 MHz",
+   "icao": "ENKJ",
+   "airport": "LILLESTRØM / Kjeller",
+   "what": "Oslo Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129330000,
+   "published": "129.330 MHz",
+   "icao": "ENAL",
+   "airport": "ÅLESUND / Vigra",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129330000,
+   "published": "129.330 MHz",
+   "icao": "ENKB",
+   "airport": "KRISTIANSUND / Kvernberget",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129330000,
+   "published": "129.330 MHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129330000,
+   "published": "129.330 MHz",
+   "icao": "ENOV",
+   "airport": "ØRSTA-VOLDA / Hovden",
+   "what": "Møre Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129730000,
+   "published": "129.730 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129755000,
+   "published": "129.755 MHz",
+   "icao": "ENLK",
+   "airport": "LEKNES",
+   "what": "Leknes Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129905000,
+   "published": "129.905 MHz",
+   "icao": "ENGK",
+   "airport": "ARENDAL / Gullknapp",
+   "what": "Gullknapp Traffic (RADIO)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129905000,
+   "published": "129.905 MHz",
+   "icao": "ENRS",
+   "airport": "RØST",
+   "what": "Røst Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 129980000,
+   "published": "129.980 MHz",
+   "icao": "ENSH",
+   "airport": "SVOLVÆR / Helle",
+   "what": "Helle Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 130080000,
+   "published": "130.080 MHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "Molde Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 131155000,
+   "published": "131.155 MHz",
+   "icao": "ENBL",
+   "airport": "FØRDE / Bringeland",
+   "what": "Bringeland Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 131255000,
+   "published": "131.255 MHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "Sogndal Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 132030000,
+   "published": "132.030 MHz",
+   "icao": "ENRM",
+   "airport": "RØRVIK / Ryum",
+   "what": "Rørvik Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 132155000,
+   "published": "132.155 MHz",
+   "icao": "ENMH",
+   "airport": "MEHAMN",
+   "what": "Mehamn Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 132305000,
+   "published": "132.305 MHz",
+   "icao": "ENHK",
+   "airport": "HASVIK",
+   "what": "Hasvik Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 132680000,
+   "published": "132.680 MHz",
+   "icao": "ENBV",
+   "airport": "BERLEVÅG",
+   "what": "Berlevåg Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 133205000,
+   "published": "133.205 MHz",
+   "icao": "ENNM",
+   "airport": "NAMSOS",
+   "what": "Namsos Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 133755000,
+   "published": "133.755 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 134055000,
+   "published": "134.055 MHz",
+   "icao": "ENNO",
+   "airport": "NOTODDEN",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 134055000,
+   "published": "134.055 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 134055000,
+   "published": "134.055 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "Farris Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 134810000,
+   "published": "134.810 MHz",
+   "icao": "ENRE",
+   "airport": "LANDSØRKJE / Rena",
+   "what": "Rena Airport (RADIO)",
+   "kind": "voice"
+  },
+  {
+   "hz": 135080000,
+   "published": "135.080 MHz",
+   "icao": "ENKB",
+   "airport": "KRISTIANSUND / Kvernberget",
+   "what": "Kvernberget Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 135905000,
+   "published": "135.905 MHz",
+   "icao": "ENBN",
+   "airport": "BRØNNØYSUND / Brønnøy",
+   "what": "Brønnøy Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 136105000,
+   "published": "136.105 MHz",
+   "icao": "ENHF",
+   "airport": "HAMMERFEST",
+   "what": "Hammerfest Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 136130000,
+   "published": "136.130 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "Andøya Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 136180000,
+   "published": "136.180 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Rygge Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 136330000,
+   "published": "136.330 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "Banak Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 136355000,
+   "published": "136.355 MHz",
+   "icao": "ENRO",
+   "airport": "RØROS",
+   "what": "Røros Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 136405000,
+   "published": "136.405 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Director (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 136455000,
+   "published": "136.455 MHz",
+   "icao": "ENST",
+   "airport": "SANDNESSJØEN / Stokka",
+   "what": "Stokka Information (ATIS)",
+   "kind": "voice"
+  },
+  {
+   "hz": 240500000,
+   "published": "240.500 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Approach/radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 257800000,
+   "published": "257.800 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "Andøya Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 257800000,
+   "published": "257.800 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Delivery (CLR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 257800000,
+   "published": "257.800 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 257800000,
+   "published": "257.800 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "Gardermoen Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 257800000,
+   "published": "257.800 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "Banak Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 257800000,
+   "published": "257.800 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "Banak Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 259025000,
+   "published": "259.025 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "Bodø Approach / Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 268200000,
+   "published": "268.200 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "Ørland Approach/radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 275300000,
+   "published": "275.300 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Approach/ Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 277300000,
+   "published": "277.300 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "Bodø Approach / Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278050000,
+   "published": "278.050 MHz",
+   "icao": "ENLK",
+   "airport": "LEKNES",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278050000,
+   "published": "278.050 MHz",
+   "icao": "ENRS",
+   "airport": "RØST",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278050000,
+   "published": "278.050 MHz",
+   "icao": "ENSH",
+   "airport": "SVOLVÆR / Helle",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278050000,
+   "published": "278.050 MHz",
+   "icao": "ENSK",
+   "airport": "STOKMARKNES / Skagen",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278650000,
+   "published": "278.650 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "Ørland Approach/ Radar (APP (ARR))",
+   "kind": "voice"
+  },
+  {
+   "hz": 278700000,
+   "published": "278.700 MHz",
+   "icao": "ENBN",
+   "airport": "BRØNNØYSUND / Brønnøy",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278700000,
+   "published": "278.700 MHz",
+   "icao": "ENMS",
+   "airport": "MOSJØEN / Kjærstad",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278700000,
+   "published": "278.700 MHz",
+   "icao": "ENRA",
+   "airport": "MO I RANA / Røssvoll",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278700000,
+   "published": "278.700 MHz",
+   "icao": "ENST",
+   "airport": "SANDNESSJØEN / Stokka",
+   "what": "Polaris Control (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 278925000,
+   "published": "278.925 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 279050000,
+   "published": "279.050 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 280700000,
+   "published": "280.700 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 308775000,
+   "published": "308.775 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 308850000,
+   "published": "308.850 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "Ørland Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 308850000,
+   "published": "308.850 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "Rygge Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 329300000,
+   "published": "329.300 MHz",
+   "icao": "ENAT",
+   "airport": "ALTA",
+   "what": "GP RWY 11",
+   "kind": "navigation"
+  },
+  {
+   "hz": 329300000,
+   "published": "329.300 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "GP RWY 17",
+   "kind": "navigation"
+  },
+  {
+   "hz": 329450000,
+   "published": "329.450 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "GP RWY 19L",
+   "kind": "navigation"
+  },
+  {
+   "hz": 329600000,
+   "published": "329.600 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "GP RWY 35",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330500000,
+   "published": "330.500 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "GP RWY 25",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330500000,
+   "published": "330.500 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "GP RWY 28",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330500000,
+   "published": "330.500 MHz",
+   "icao": "ENRO",
+   "airport": "RØROS",
+   "what": "GP RWY 31",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330650000,
+   "published": "330.650 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "GP RWY 35",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330800000,
+   "published": "330.800 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "GP RWY 21",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330800000,
+   "published": "330.800 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "GP RWY 36",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330950000,
+   "published": "330.950 MHz",
+   "icao": "ENAL",
+   "airport": "ÅLESUND / Vigra",
+   "what": "GP RWY 24",
+   "kind": "navigation"
+  },
+  {
+   "hz": 330950000,
+   "published": "330.950 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "GP RWY 01R",
+   "kind": "navigation"
+  },
+  {
+   "hz": 331400000,
+   "published": "331.400 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "GP RWY 13",
+   "kind": "navigation"
+  },
+  {
+   "hz": 331400000,
+   "published": "331.400 MHz",
+   "icao": "ENRY",
+   "airport": "RYGGE",
+   "what": "GP RWY 30",
+   "kind": "navigation"
+  },
+  {
+   "hz": 332000000,
+   "published": "332.000 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "GP RWY 15",
+   "kind": "navigation"
+  },
+  {
+   "hz": 332150000,
+   "published": "332.150 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "GP RWY 36",
+   "kind": "navigation"
+  },
+  {
+   "hz": 332300000,
+   "published": "332.300 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "GP RWY 19R",
+   "kind": "navigation"
+  },
+  {
+   "hz": 333050000,
+   "published": "333.050 MHz",
+   "icao": "ENML",
+   "airport": "MOLDE / Årø",
+   "what": "GP RWY 07",
+   "kind": "navigation"
+  },
+  {
+   "hz": 333800000,
+   "published": "333.800 MHz",
+   "icao": "ENBR",
+   "airport": "BERGEN / Flesland",
+   "what": "GP RWY 17",
+   "kind": "navigation"
+  },
+  {
+   "hz": 333800000,
+   "published": "333.800 MHz",
+   "icao": "ENTC",
+   "airport": "TROMSØ / Langnes",
+   "what": "GP RWY 18",
+   "kind": "navigation"
+  },
+  {
+   "hz": 333800000,
+   "published": "333.800 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "GP RWY 27",
+   "kind": "navigation"
+  },
+  {
+   "hz": 334100000,
+   "published": "334.100 MHz",
+   "icao": "ENNA",
+   "airport": "LAKSELV / Banak",
+   "what": "GP RWY 34",
+   "kind": "navigation"
+  },
+  {
+   "hz": 334100000,
+   "published": "334.100 MHz",
+   "icao": "ENOL",
+   "airport": "ØRLAND",
+   "what": "GP RWY 33",
+   "kind": "navigation"
+  },
+  {
+   "hz": 334100000,
+   "published": "334.100 MHz",
+   "icao": "ENTO",
+   "airport": "SANDEFJORD / Torp",
+   "what": "GP RWY 17",
+   "kind": "navigation"
+  },
+  {
+   "hz": 334400000,
+   "published": "334.400 MHz",
+   "icao": "ENKB",
+   "airport": "KRISTIANSUND / Kvernberget",
+   "what": "GP RWY 07",
+   "kind": "navigation"
+  },
+  {
+   "hz": 334700000,
+   "published": "334.700 MHz",
+   "icao": "ENSG",
+   "airport": "SOGNDAL / Haukåsen",
+   "what": "GP RWY 24",
+   "kind": "navigation"
+  },
+  {
+   "hz": 334850000,
+   "published": "334.850 MHz",
+   "icao": "ENCN",
+   "airport": "KRISTIANSAND / Kjevik",
+   "what": "GP RWY 03",
+   "kind": "navigation"
+  },
+  {
+   "hz": 335000000,
+   "published": "335.000 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "GP RWY 07",
+   "kind": "navigation"
+  },
+  {
+   "hz": 335000000,
+   "published": "335.000 MHz",
+   "icao": "ENGM",
+   "airport": "OSLO / Gardermoen",
+   "what": "GP RWY 01L",
+   "kind": "navigation"
+  },
+  {
+   "hz": 335000000,
+   "published": "335.000 MHz",
+   "icao": "ENKR",
+   "airport": "KIRKENES / Høybuktmoen",
+   "what": "GP RWY 23",
+   "kind": "navigation"
+  },
+  {
+   "hz": 335000000,
+   "published": "335.000 MHz",
+   "icao": "ENSB",
+   "airport": "SVALBARD / Longyear",
+   "what": "GP RWY 09",
+   "kind": "navigation"
+  },
+  {
+   "hz": 335000000,
+   "published": "335.000 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "GP RWY 09",
+   "kind": "navigation"
+  },
+  {
+   "hz": 335000000,
+   "published": "335.000 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "GP RWY 18",
+   "kind": "navigation"
+  },
+  {
+   "hz": 363675000,
+   "published": "363.675 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "Andøya Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 363675000,
+   "published": "363.675 MHz",
+   "icao": "ENHD",
+   "airport": "HAUGESUND / Karmøy",
+   "what": "Sola Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 363675000,
+   "published": "363.675 MHz",
+   "icao": "ENZV",
+   "airport": "STAVANGER / Sola",
+   "what": "Sola Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 369250000,
+   "published": "369.250 MHz",
+   "icao": "ENAN",
+   "airport": "ANDØYA / Andenes",
+   "what": "Andøya Tower (TWR, APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 369325000,
+   "published": "369.325 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Approach (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 369325000,
+   "published": "369.325 MHz",
+   "icao": "ENEV",
+   "airport": "HARSTAD / NARVIK / Evenes",
+   "what": "Evenes Tower (TWR)",
+   "kind": "voice"
+  },
+  {
+   "hz": 375225000,
+   "published": "375.225 MHz",
+   "icao": "ENVA",
+   "airport": "TRONDHEIM / Værnes",
+   "what": "Værnes Approach/radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 396850000,
+   "published": "396.850 MHz",
+   "icao": "ENKJ",
+   "airport": "LILLESTRØM / Kjeller",
+   "what": "Kjeller Traffic (RADIO)",
+   "kind": "voice"
+  },
+  {
+   "hz": 397375000,
+   "published": "397.375 MHz",
+   "icao": "ENDU",
+   "airport": "BARDUFOSS",
+   "what": "Bardufoss Approach/ Radar (APP)",
+   "kind": "voice"
+  },
+  {
+   "hz": 398650000,
+   "published": "398.650 MHz",
+   "icao": "ENBO",
+   "airport": "BODØ",
+   "what": "Bodø Tower (TWR)",
+   "kind": "voice"
+  }
+ ],
  "band_plan_outside_regulation": [
   {
    "publisher": "IARU Region 1",
