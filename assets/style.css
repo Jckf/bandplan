@@ -71,7 +71,18 @@ button, input { font: inherit; color: inherit; }
   gap: 1.5rem 2.5rem;
   align-items: end;
   padding: 1.5rem clamp(1rem, 4vw, 3rem) 1.25rem;
+  position: relative;
 }
+
+/* Light, system or dark: small, in the top right corner of the page. */
+.theme { position: absolute; top: 0.5rem; right: clamp(1rem, 4vw, 3rem); display: flex; border: 0; margin: 0; padding: 0; }
+.theme input { position: absolute; opacity: 0; }
+.theme span { display: grid; place-items: center; width: 2rem; height: 1.65rem; border: 1px solid var(--edge); border-left-width: 0; color: var(--ink-soft); cursor: pointer; }
+.theme label:first-of-type span { border-left-width: 1px; border-radius: 4px 0 0 4px; }
+.theme label:last-of-type span { border-radius: 0 4px 4px 0; }
+.theme span:hover { color: var(--ink); }
+.theme input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.theme input:focus-visible + span { outline: 3px solid var(--needle); outline-offset: 2px; }
 
 .brand h1 {
   margin: 0;
