@@ -191,6 +191,119 @@ def fetch_nkom():
     }
 
 
+# --- Nkom frequency licences -----------------------------------------------
+
+def fetch_licences():
+    """The licences Nkom lists in Frekvensportalen. The entries Nkom files under
+    its own name stand for the two regulations, which are transcribed separately."""
+    raw = json.loads(download(NKOM_API + "rightofuseinfos"))
+    out = []
+    for r in raw:
+        if r["company"].startswith("Nkom-"):
+            continue
+        if r["duplex"]:
+            ranges = {"uplink_hz": [r["uplinkLowerFrequency"], r["uplinkHigherFrequency"]],
+                      "downlink_hz": [r["downlinkLowerFrequency"], r["downlinkHigherFrequency"]]}
+        else:
+            ranges = {"simplex_hz": [r["lowerFrequency"], r["higherFrequency"]]}
+        out.append({
+            "licence": r["rightofuseinfono"], "holder": clean(r["company"]),
+            "application": r["application"], **ranges,
+            "national": bool(r["nationalcoverage"]), "area": clean(r["localcoverage"]) or None,
+            "expires": r["expiry"][:10], "comment": clean(r["shortComments"]) or None,
+        })
+    out.sort(key=lambda e: (min(v[0] for k, v in e.items() if k.endswith("_hz")), e["holder"], e["licence"]))
+    return {
+        "source": {
+            "publisher": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+            "title": "Frekvensportalen – tillatelser",
+            "url": "https://frekvens.nkom.no/#/spektrum",
+            "api": NKOM_API + "rightofuseinfos",
+            "retrieved": datetime.date.today().isoformat(),
+            "note": "Not every licence in Norway: Nkom lists the spectrum licences and a selection of others.",
+        },
+        "licences": out,
+    }
+
+
+# What the licence is used for, as shown on the page: [Norwegian text, colour group].
+LICENCE_USES = {
+    "PMR": ("Landmobil radio (PMR)", "mobile"), "PMR/PAMR": ("Landmobil radio (PMR)", "mobile"),
+    "Land Mobile": ("Landmobil radio", "mobile"), "TETRA": ("TETRA-nett", "mobile"),
+    "MFCN": ("Mobilnett", "mobile"), "Digital cellular": ("Mobilnett", "mobile"),
+    "GSM-R": ("GSM-R, jernbanens mobilnett", "mobile"),
+    "PPDR": ("Nød- og beredskapssamband", "mobile"),
+    "Fixed": ("Radiolinje", "fixed"), "T-DAB": ("DAB-radio", "broadcasting"),
+    "DVB-T": ("Digitalt bakkenett for TV", "broadcasting"),
+    "PMSE": ("Trådløs produksjon (PMSE)", "broadcasting"),
+    "AIS": ("AIS, automatisk identifikasjon av skip", "maritime"),
+    "Maritime communications": ("Maritim kommunikasjon", "maritime"),
+    "AES": ("Jordstasjon på luftfartøy", "satellite"),
+    "Radiolocation (civil)": ("Radar", "radiolocation"),
+    "Telemetry/Telecommand (civil)": ("Telemetri og fjernstyring", "other"),
+}
+
+# Uses in Nkom's allocation table that belong to sea and air: [Norwegian text, kind].
+SEA_AIR_USES = {
+    "Maritime communications": ("Maritim kommunikasjon", "maritime"),
+    "DSC": ("Digitalt selektivt anrop (DSC)", "maritime"),
+    "NAVTEX": ("Navtex", "maritime"), "AIS": ("AIS, automatisk identifikasjon av skip", "maritime"),
+    "EPIRBs": ("Nødpeilesendere for sjø og luft", "maritime"), "Maritime radar": ("Skipsradar", "maritime"),
+    "Beacons (maritime)": ("Radiofyr for sjøfart", "maritime"),
+    "On-board communications": ("Samband om bord på skip", "maritime"),
+    "Aeronautical communications": ("Flyradio", "aviation"),
+    "Aeronautical navigation": ("Flynavigasjon", "aviation"),
+    "Beacons (aeronautical)": ("Radiofyr for luftfart (NDB)", "aviation"),
+    "ILS": ("Instrumentlandingssystem (ILS)", "aviation"), "VOR": ("VOR-fyr", "aviation"),
+    "GBAS": ("Bakkebasert satellittstøtte for landing (GBAS)", "aviation"),
+    "MLS": ("Mikrobølgelandingssystem (MLS)", "aviation"),
+    "Altimeters": ("Radiohøydemålere", "aviation"),
+    "Aeronautical telemetry": ("Telemetri for luftfart", "aviation"),
+    "Airborne doppler navigation aids": ("Dopplernavigasjon i fly", "aviation"),
+}
+
+
+def licence_spans(licences):
+    """One entry per frequency range of each licence."""
+    out = []
+    for e in licences["licences"]:
+        use, group = LICENCE_USES.get(e["application"], (e["application"], "other"))
+        for key, direction in (("simplex_hz", None), ("uplink_hz", "up"), ("downlink_hz", "down")):
+            if key not in e:
+                continue
+            lo, hi = e[key]
+            if not 0 < lo < hi:
+                raise SystemExit(f"licence {e['licence']} of {e['holder']}: bad range {lo}-{hi}")
+            out.append({"lower_hz": lo, "upper_hz": hi, "holder": e["holder"], "use": use, "group": group,
+                        "direction": direction, "national": e["national"], "area": e["area"],
+                        "expires": e["expires"], "comment": e["comment"]})
+    return sorted(out, key=lambda x: (x["lower_hz"], x["upper_hz"], x["holder"]))
+
+
+def sea_air(nkom, safety):
+    """Bands Nkom marks for maritime or aeronautical use, and the single
+    frequencies the ITU footnotes name for distress, safety and navigation."""
+    spans = {}
+    for b in nkom["bands"]:
+        for a in b["applications"]:
+            if a["application"] in SEA_AIR_USES:
+                spans.setdefault(a["application"], []).append([a["lower_hz"], a["upper_hz"]])
+    bands = [{"lower_hz": lo, "upper_hz": hi, "use": SEA_AIR_USES[app][0], "kind": SEA_AIR_USES[app][1]}
+             for app, iv in spans.items() for lo, hi in merge_intervals(iv)]
+    points = []
+    for f in safety["frequencies"]:
+        text = nkom["footnotes"].get(f["footnote"], "")
+        for khz in f["khz"]:
+            # The footnotes give a frequency in kHz or in MHz; it must stand there as a whole number.
+            shown = "|".join(re.escape(t) for t in (f"{khz:g} kHz", f"{khz / 1000:g} MHz"))
+            if not re.search(rf"(?<![\d.])(?:{shown})", text):
+                raise SystemExit(f"{khz} kHz is not in ITU footnote {f['footnote']} as Nkom publishes it")
+        points += [{"hz": int(round(khz * 1000)), "use": f["label"], "kind": f["kind"], "footnote": f["footnote"]}
+                   for khz in f["khz"]]
+    return {"bands": sorted(bands, key=lambda b: (b["lower_hz"], b["upper_hz"])),
+            "frequencies": sorted(points, key=lambda p: p["hz"])}
+
+
 # --- CEPT European Common Allocation table ---------------------------------
 
 UNITS = {"Hz": 1, "kHz": 10**3, "MHz": 10**6, "GHz": 10**9}
@@ -498,7 +611,7 @@ def outside(plans, open_iv):
     return sorted(out, key=lambda o: (o["lower_hz"], o["upper_hz"], o["publisher"]))
 
 
-def build(nkom, eca, reg, plans, exempt):
+def build(nkom, eca, reg, plans, exempt, licences, safety):
     rules = [(cls, r) for cls in ("full", "limited")
              for r in reg["licence_classes"][cls]["bands"]]
     edges = set()
@@ -554,7 +667,7 @@ def build(nkom, eca, reg, plans, exempt):
                        "Footnote texts are in data/nkom/allocations.json and data/cept/eca.json.",
         "precedence": PRECEDENCE,
         "sources": {"eca": eca["source"], "nkom": nkom["source"], "regulation": reg["source"],
-                    "licence_exempt": exempt["source"]},
+                    "licence_exempt": exempt["source"], "licences": licences["source"]},
         "bands": [{"name": BAND_NAMES[lo], "lower_hz": lo, "upper_hz": hi,
                    "limited": any(cls == "limited" and overlaps(r, lo, hi) for cls, r in rules)}
                   for lo, hi in open_iv],
@@ -565,6 +678,8 @@ def build(nkom, eca, reg, plans, exempt):
                              "place": "Ny-Ålesund", "radius_km": 20,
                              "sources": ["FOR-2026-03-23-465 § 2", "FOR-2012-01-19-77 § 1"]}],
         "licence_exempt": {k: exempt[k] for k in ("provisions", "section_conditions", "general")},
+        "licences": licence_spans(licences),
+        "sea_air": sea_air(nkom, safety),
         "band_plan_outside_regulation": outside(
             [p for p in plans if p["kind"] == "segments"], open_iv),
     }
@@ -579,16 +694,22 @@ def main():
         dump(fetch_eca(), eca_path)
     if fetch or not licence_exempt.OUT.exists():
         dump(licence_exempt.fetch(), licence_exempt.OUT)
+    licences_path = DATA / "nkom" / "licences.json"
+    if fetch or not licences_path.exists():
+        dump(fetch_licences(), licences_path)
     nkom, eca = load(nkom_path), load(eca_path)
     reg = load(DATA / "nkom" / "amateur-regulation.json")
-    plan = build(nkom, eca, reg, load_plans(), load(licence_exempt.OUT))
+    plan = build(nkom, eca, reg, load_plans(), load(licence_exempt.OUT),
+                 load(licences_path), load(DATA / "itu" / "safety-frequencies.json"))
     dump(plan, DATA / "bandplan.json")
     tx = [s for s in plan["segments"] if s["amateur"] and s["amateur"]["transmit"]]
     print(f"{len(nkom['bands'])} Nkom bands, {len(eca['bands'])} ECA bands -> "
           f"{len(plan['segments'])} segments, {len(tx)} open for amateur transmission, "
           f"{sum(1 for s in tx if s['amateur']['band_plan'])} with a band plan, "
           f"{len(plan['band_plan_outside_regulation'])} band plan parts outside the regulation, "
-          f"{len(plan['licence_exempt']['provisions'])} licence-exempt provisions")
+          f"{len(plan['licence_exempt']['provisions'])} licence-exempt provisions, "
+          f"{len(plan['licences'])} licensed ranges, "
+          f"{len(plan['sea_air']['bands'])} sea and air bands, {len(plan['sea_air']['frequencies'])} safety frequencies")
 
 
 if __name__ == "__main__":

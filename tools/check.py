@@ -126,6 +126,23 @@ def check_generated():
             check_range(where, lo, hi)
         for c in p["channels"]:
             check(isinstance(c, int) and 0 < c <= MAX_HZ, f"{where}: channel {c}")
+    licences, sea = plan["licences"], plan["sea_air"]
+    check(len(licences) >= 300, f"licences: only {len(licences)} ranges")
+    for l in licences:
+        where = f"licence of {l['holder']} at {l['lower_hz']}"
+        check_range(where, l["lower_hz"], l["upper_hz"])
+        check(l["holder"] and l["use"] and len(l["expires"]) == 10, f"{where}: incomplete")
+        check(l["direction"] in (None, "up", "down"), f"{where}: direction {l['direction']!r}")
+    # Nødnett and the railway's GSM-R are long-standing licences; if they vanish the source has changed shape.
+    held = {(l["holder"], l["lower_hz"], l["upper_hz"], l["direction"]) for l in licences}
+    check(any(h[1:] == (380_000_000, 385_000_000, "up") and "DSB" in h[0] for h in held), "licences: Nødnett 380–385 MHz is missing")
+    check(any(h[1:] == (921_000_000, 925_000_000, "down") and "BANE NOR" in h[0] for h in held), "licences: GSM-R 921–925 MHz is missing")
+    for b in sea["bands"]:
+        check_range(f"sea and air band {b['use']}", b["lower_hz"], b["upper_hz"])
+        check(b["kind"] in ("maritime", "aviation"), f"sea and air band {b['use']}: kind {b['kind']!r}")
+    points = {p["hz"]: p for p in sea["frequencies"]}
+    for hz, kind in ((156_800_000, "maritime"), (121_500_000, "aviation"), (2_182_000, "maritime"), (518_000, "maritime")):
+        check(hz in points and points[hz]["kind"] == kind, f"sea and air: {hz} Hz is missing")
     # Spot checks against the regulation text, to catch a parser that has drifted.
     known = {"§ 8 (11)": ([[433_050_000, 434_790_000]], "10 mW e.r.p."),
              "§ 8 (14)": ([[862_000_000, 863_000_000]], "25 mW e.r.p."),

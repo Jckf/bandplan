@@ -1,0 +1,21 @@
+{
+ "source": {
+  "title": "Distress, safety and navigation frequencies for sea and air named in the ITU Radio Regulations, Article 5 footnotes",
+  "note": "Written by hand from the footnote texts that Nkom publishes with its allocation table (data/nkom/allocations.json). tools/build_bandplan.py checks that every frequency below still stands in the footnote it refers to. Channel numbers for maritime VHF follow Appendix 18."
+ },
+ "frequencies": [
+  {"kind": "maritime", "khz": [490], "label": "Navtex, nasjonalt språk", "footnote": "5.82"},
+  {"kind": "maritime", "khz": [518], "label": "Navtex, internasjonalt", "footnote": "5.79A"},
+  {"kind": "maritime", "khz": [2182], "label": "Nød og anrop, radiotelefoni", "footnote": "5.108"},
+  {"kind": "maritime", "khz": [2187.5, 4207.5, 6312, 8414.5, 12577, 16804.5], "label": "Nødfrekvens for digitalt selektivt anrop (DSC)", "footnote": "5.109"},
+  {"kind": "maritime", "khz": [2174.5, 4177.5, 6268, 8376.5, 12520, 16695], "label": "Nødfrekvens for telex over radio (NBDP)", "footnote": "5.110"},
+  {"kind": "maritime", "khz": [4210, 6314, 8416.5, 12579, 16806.5, 19680.5, 22376, 26100.5], "label": "Maritim sikkerhetsinformasjon (MSI)", "footnote": "5.132"},
+  {"kind": "maritime", "khz": [156525], "label": "Maritim VHF kanal 70: nød, sikkerhet og anrop med DSC", "footnote": "5.226"},
+  {"kind": "maritime", "khz": [156800], "label": "Maritim VHF kanal 16: nød, sikkerhet og anrop", "footnote": "5.226"},
+  {"kind": "aviation", "khz": [3023, 5680], "label": "Søk og redning, fly og skip", "footnote": "5.115"},
+  {"kind": "aviation", "khz": [75000], "label": "Merkefyr for innflyging", "footnote": "5.180"},
+  {"kind": "aviation", "khz": [121500], "label": "Nødfrekvens for luftfart", "footnote": "5.200"},
+  {"kind": "aviation", "khz": [123100], "label": "Hjelpefrekvens for søk og redning", "footnote": "5.200"},
+  {"kind": "aviation", "khz": [243000], "label": "Redningsutstyr og overlevelsesfartøy", "footnote": "5.256"}
+ ]
+}

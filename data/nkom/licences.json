@@ -1,0 +1,6107 @@
+{
+ "source": {
+  "publisher": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+  "title": "Frekvensportalen – tillatelser",
+  "url": "https://frekvens.nkom.no/#/spektrum",
+  "api": "https://frekvens.nkom.no/frekvensportalen_service/rest/rightofuseinfos",
+  "retrieved": "2026-12-22",
+  "note": "Not every licence in Norway: Nkom lists the spectrum licences and a selection of others."
+ },
+ "licences": [
+  {
+   "licence": "1003892",
+   "holder": "LAST MILE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    138037500,
+    138062500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    138612500,
+    138637500
+   ],
+   "downlink_hz": [
+    143112500,
+    143137500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    138687500,
+    138712500
+   ],
+   "downlink_hz": [
+    143187500,
+    143212500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004482",
+   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "application": "PMR",
+   "simplex_hz": [
+    138737500,
+    138762500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004482",
+   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "application": "PMR",
+   "simplex_hz": [
+    138837500,
+    138862500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    138912500,
+    138937500
+   ],
+   "downlink_hz": [
+    143412500,
+    143437500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    138962500,
+    138987500
+   ],
+   "downlink_hz": [
+    143462500,
+    143487500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    138987500,
+    139012500
+   ],
+   "downlink_hz": [
+    143487500,
+    143512500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139012500,
+    139037500
+   ],
+   "downlink_hz": [
+    143512500,
+    143537500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139037500,
+    139062500
+   ],
+   "downlink_hz": [
+    143537500,
+    143562500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139062500,
+    139087500
+   ],
+   "downlink_hz": [
+    143562500,
+    143587500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139112500,
+    139137500
+   ],
+   "downlink_hz": [
+    143612500,
+    143637500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139162500,
+    139187500
+   ],
+   "downlink_hz": [
+    143662500,
+    143687500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139187500,
+    139212500
+   ],
+   "downlink_hz": [
+    143687500,
+    143712500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139212500,
+    139237500
+   ],
+   "downlink_hz": [
+    143712500,
+    143737500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139237500,
+    139262500
+   ],
+   "downlink_hz": [
+    143737500,
+    143762500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139262500,
+    139287500
+   ],
+   "downlink_hz": [
+    143762500,
+    143787500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139287500,
+    139312500
+   ],
+   "downlink_hz": [
+    143787500,
+    143812500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139312500,
+    139337500
+   ],
+   "downlink_hz": [
+    143812500,
+    143837500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139337500,
+    139362500
+   ],
+   "downlink_hz": [
+    143837500,
+    143862500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    139362500,
+    139387500
+   ],
+   "downlink_hz": [
+    143862500,
+    143887500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004482",
+   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "application": "PMR",
+   "simplex_hz": [
+    139387500,
+    139412500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003892",
+   "holder": "LAST MILE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    142537500,
+    142562500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004482",
+   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "application": "PMR",
+   "simplex_hz": [
+    143237500,
+    143262500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004482",
+   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "application": "PMR",
+   "simplex_hz": [
+    143337500,
+    143362500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004482",
+   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "application": "PMR",
+   "simplex_hz": [
+    143887500,
+    143912500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004138",
+   "holder": "NORTROLL AS",
+   "application": "PMR",
+   "uplink_hz": [
+    146487500,
+    146512500
+   ],
+   "downlink_hz": [
+    150987500,
+    151012500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003710",
+   "holder": "RUTER AS",
+   "application": "PMR",
+   "simplex_hz": [
+    154712500,
+    154737500
+   ],
+   "national": false,
+   "area": "Region 1",
+   "expires": "2026-12-30",
+   "comment": "Oslo, Akershus, Østfold, Vestfold, Buskerud og Telemark."
+  },
+  {
+   "licence": "15664",
+   "holder": "MARITIME ROBOTICS AS",
+   "application": "Telemetry/Telecommand (civil)",
+   "simplex_hz": [
+    155887500,
+    155912500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2025-12-30",
+   "comment": "Bruk av luftbåren sender er tillatt opptil 3000 ft AGL."
+  },
+  {
+   "licence": "1003823",
+   "holder": "TELENOR NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    157437500,
+    157537500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "13463",
+   "holder": "NORGES RØDE KORS",
+   "application": "PMR",
+   "simplex_hz": [
+    157762500,
+    157787500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2099-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003823",
+   "holder": "TELENOR NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    157787500,
+    157837500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003823",
+   "holder": "TELENOR NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    157887500,
+    157987500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15290",
+   "holder": "STATNETT SF",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    158637500,
+    158662500
+   ],
+   "downlink_hz": [
+    166637500,
+    166662500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004881",
+   "holder": "MOWI ASA",
+   "application": "PMR",
+   "uplink_hz": [
+    159793750,
+    159881250
+   ],
+   "downlink_hz": [
+    167793750,
+    167881250
+   ],
+   "national": false,
+   "area": "Region 2, 3, 5 og 6",
+   "expires": "2030-12-30",
+   "comment": "Tillatelsen skal kun benyttes langs kysten (fiskeoppdrett)"
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    159937500,
+    159950000
+   ],
+   "downlink_hz": [
+    167937500,
+    167950000
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    159950000,
+    159962500
+   ],
+   "downlink_hz": [
+    167950000,
+    167962500
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    159962500,
+    159975000
+   ],
+   "downlink_hz": [
+    167962500,
+    167975000
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    159975000,
+    159987500
+   ],
+   "downlink_hz": [
+    167975000,
+    167987500
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    159987500,
+    160000000
+   ],
+   "downlink_hz": [
+    167987500,
+    168000000
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    160000000,
+    160012500
+   ],
+   "downlink_hz": [
+    168000000,
+    168012500
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    160012500,
+    160025000
+   ],
+   "downlink_hz": [
+    168012500,
+    168025000
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004879",
+   "holder": "LERØY MIDT AS",
+   "application": "PMR",
+   "uplink_hz": [
+    160025000,
+    160037500
+   ],
+   "downlink_hz": [
+    168025000,
+    168037500
+   ],
+   "national": false,
+   "area": "Møre og Romsdal og Trøndelag",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "13463",
+   "holder": "NORGES RØDE KORS",
+   "application": "PMR",
+   "uplink_hz": [
+    160537500,
+    160562500
+   ],
+   "downlink_hz": [
+    168537500,
+    168562500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2099-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15290",
+   "holder": "STATNETT SF",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    161237500,
+    161262500
+   ],
+   "downlink_hz": [
+    169237500,
+    169262500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": null
+  },
+  {
+   "licence": "13463",
+   "holder": "NORGES RØDE KORS",
+   "application": "PMR",
+   "simplex_hz": [
+    161287500,
+    161312500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2099-12-30",
+   "comment": null
+  },
+  {
+   "licence": "13463",
+   "holder": "NORGES RØDE KORS",
+   "application": "PMR",
+   "simplex_hz": [
+    161337500,
+    161362500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2099-12-30",
+   "comment": null
+  },
+  {
+   "licence": "13463",
+   "holder": "NORGES RØDE KORS",
+   "application": "PMR",
+   "uplink_hz": [
+    161437500,
+    161462500
+   ],
+   "downlink_hz": [
+    169437500,
+    169462500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2099-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005211",
+   "holder": "KYSTVERKET",
+   "application": "AIS",
+   "simplex_hz": [
+    161962500,
+    161987500
+   ],
+   "national": false,
+   "area": "Fastland & Svalbard ut til 12 nm + offshore inst.",
+   "expires": "2026-12-30",
+   "comment": "Tillatelsen gjelder for de indre farvann og ut til 12 nautiske mil fra grunnlinjen (sjøterritoriet). Tillatelsen gjelder også for sendere for virtuelle AtoNs på norsk fastland. Videre gjelder tillatelsen for anlegg og innretninger av enhver art med tilknytning til petroleumsvirksomhet på kontinentalsokkelen eller for utnyttelse av fornybare energiressurser til havs innenfor havenergilovens virkeområde."
+  },
+  {
+   "licence": "1005211",
+   "holder": "KYSTVERKET",
+   "application": "AIS",
+   "simplex_hz": [
+    162012500,
+    162037500
+   ],
+   "national": false,
+   "area": "Fastland & Svalbard ut til 12 nm + offshore inst.",
+   "expires": "2026-12-30",
+   "comment": "Tillatelsen gjelder for de indre farvann og ut til 12 nautiske mil fra grunnlinjen (sjøterritoriet). Tillatelsen gjelder også for sendere for virtuelle AtoNs på norsk fastland. Videre gjelder tillatelsen for anlegg og innretninger av enhver art med tilknytning til petroleumsvirksomhet på kontinentalsokkelen eller for utnyttelse av fornybare energiressurser til havs innenfor havenergilovens virkeområde."
+  },
+  {
+   "licence": "1003823",
+   "holder": "TELENOR NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    162037500,
+    162137500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004136",
+   "holder": "MESTA AS",
+   "application": "PMR",
+   "simplex_hz": [
+    162162500,
+    162187500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004963",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR",
+   "simplex_hz": [
+    162212500,
+    162237500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2031-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004963",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR",
+   "simplex_hz": [
+    162262500,
+    162287500
+   ],
+   "national": false,
+   "area": "Fastlands Norge untatt Sør-Varanger",
+   "expires": "2031-12-30",
+   "comment": "Ikke tillatt brukt i Sør-Varanger kommune."
+  },
+  {
+   "licence": "1004963",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR",
+   "simplex_hz": [
+    162312500,
+    162337500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2031-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003823",
+   "holder": "TELENOR NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    162387500,
+    162437500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004735",
+   "holder": "VEIDEKKE ENTREPRENØR AS",
+   "application": "PMR",
+   "simplex_hz": [
+    168762500,
+    168787500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004735",
+   "holder": "VEIDEKKE ENTREPRENØR AS",
+   "application": "PMR",
+   "simplex_hz": [
+    168812500,
+    168837500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003613",
+   "holder": "ROMSDALS BUDSTIKKE AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    174160000,
+    175696000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 24",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 24, kanal 5A, Romsdal"
+  },
+  {
+   "licence": "1005413",
+   "holder": "HELGELANDSRADIOENE AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    182880000,
+    184416000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 30",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 30, kanal 6B, Helgeland"
+  },
+  {
+   "licence": "1003655",
+   "holder": "RADIO BØ SA",
+   "application": "T-DAB",
+   "simplex_hz": [
+    182880000,
+    184416000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 33",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 33, kanal 12C, Lofoten og Vesterålen"
+  },
+  {
+   "licence": "1005490",
+   "holder": "SAMKRING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    182880000,
+    184416000
+   ],
+   "national": false,
+   "area": "DAB lokalregion 37",
+   "expires": "2031-12-30",
+   "comment": "DAB lokalregion 37, kanal 6B, Øst-Finnmark"
+  },
+  {
+   "licence": "1003616",
+   "holder": "RADIO 3 BODØ AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    184592000,
+    186128000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 31",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 31, kanal 6C, Salten"
+  },
+  {
+   "licence": "1003611",
+   "holder": "HAUGALAND KRAFT FIBER AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    188160000,
+    189696000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 17",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 17, kanal 7A, Haugaland"
+  },
+  {
+   "licence": "1003650",
+   "holder": "HUTCHINSON AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    189872000,
+    191408000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 8",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 8, kanal 7B, Kongsberg, Drammen og Eiker"
+  },
+  {
+   "licence": "1003653",
+   "holder": "NEA RADIO AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    196880000,
+    198416000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 28",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 28, kanal 8B, Inn-Trøndelag"
+  },
+  {
+   "licence": "1003601",
+   "holder": "P4 RADIO HELE NORGE AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    196880000,
+    198416000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 1",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 1, kanal 8B, Østfold"
+  },
+  {
+   "licence": "1003610",
+   "holder": "JÆRRADIOGRUPPEN AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    209168000,
+    210704000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 16",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 16, kanal 10A, Ryfylke"
+  },
+  {
+   "licence": "1003604",
+   "holder": "LOKALRADIOENE I INNLANDET AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    209168000,
+    210704000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 5",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 5, kanal 10A, Østerdalen"
+  },
+  {
+   "licence": "1004859",
+   "holder": "A-MEDIA AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    216160000,
+    217696000
+   ],
+   "national": false,
+   "area": "Nasjonal uten øst Finnmark",
+   "expires": "2031-12-30",
+   "comment": "Hver sender må godkjennes før den kan tas i bruk."
+  },
+  {
+   "licence": "1003605",
+   "holder": "LOKALRADIOENE I INNLANDET AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    217872000,
+    219408000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 6",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 6, kanal 11B, Valdres og Gudbrandsdal"
+  },
+  {
+   "licence": "1003654",
+   "holder": "RADIO BØ SA",
+   "application": "T-DAB",
+   "simplex_hz": [
+    217872000,
+    219408000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 32",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 32, kanal 11B, Ofoten"
+  },
+  {
+   "licence": "1003618",
+   "holder": "RADIO TROMSØ AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    217872000,
+    219408000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 35",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 35, kanal 11B, Nord-Troms"
+  },
+  {
+   "licence": "1003651",
+   "holder": "RADIOLINK TELEMARK AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    217872000,
+    219408000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 12",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 12, kanal 11B, Vest-Telemark"
+  },
+  {
+   "licence": "1005366",
+   "holder": "FJORDINGEN AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    219584000,
+    221120000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 22",
+   "expires": "2031-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003619",
+   "holder": "HAUGALAND KRAFT FIBER AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    219584000,
+    221120000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 18",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 18, kanal 11C, Sunnhordaland"
+  },
+  {
+   "licence": "1003609",
+   "holder": "JÆRRADIOGRUPPEN AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    219584000,
+    221120000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 15",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 15, kanal 11C, Jæren og Dalane"
+  },
+  {
+   "licence": "1003614",
+   "holder": "NEA RADIO AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    219584000,
+    221120000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 26",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 26, kanal 11C, Sør-Trøndelag"
+  },
+  {
+   "licence": "1003620",
+   "holder": "A-MEDIA AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    221296000,
+    222832000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 19",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 19, kanal 11D, Nordhordaland"
+  },
+  {
+   "licence": "1005584",
+   "holder": "HUTCHINSON AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    221296000,
+    222832000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 14",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 14, kanal 11D, Vest-Agder"
+  },
+  {
+   "licence": "1003612",
+   "holder": "JÆRRADIOGRUPPEN AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    221296000,
+    222832000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 23",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 23, kanal 11D, Sunnmøre"
+  },
+  {
+   "licence": "1003656",
+   "holder": "NORDAVIS AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    221296000,
+    222832000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 36",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 36, kanal 11D, Vest-Finnmark"
+  },
+  {
+   "licence": "1003617",
+   "holder": "RADIO BARDUFOSS AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    221296000,
+    222832000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 34",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 34, kanal 11D, Harstad"
+  },
+  {
+   "licence": "1003875",
+   "holder": "RADIO METRO AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    221296000,
+    222832000
+   ],
+   "national": false,
+   "area": "DAB lokalregion 9",
+   "expires": "2031-12-30",
+   "comment": "DAB lokalregion 9, kanal 11D, Ringerike, Hallingdal, Numedal"
+  },
+  {
+   "licence": "1003696",
+   "holder": "RISSA RADIO SA",
+   "application": "T-DAB",
+   "simplex_hz": [
+    221296000,
+    222832000
+   ],
+   "national": false,
+   "area": "DAB lokalregion 27",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 27, kanal 11D, Fosen"
+  },
+  {
+   "licence": "1004859",
+   "holder": "A-MEDIA AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    223168000,
+    224704000
+   ],
+   "national": false,
+   "area": "Nasjonal kun Øst Finnmark",
+   "expires": "2031-12-30",
+   "comment": "Hver sender må godkjennes før den kan tas i bruk"
+  },
+  {
+   "licence": "1003649",
+   "holder": "HUTCHINSON AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    223168000,
+    224704000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 7",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 7, kanal 12A,Hadeland og Toten"
+  },
+  {
+   "licence": "1003652",
+   "holder": "MEDIEHUSET KSU 24/7 AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    223168000,
+    224704000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 25",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 25, kanal 12A, Nordmøre"
+  },
+  {
+   "licence": "1003872",
+   "holder": "RADIO SUNNHORDLAND AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    223168000,
+    224704000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 20",
+   "expires": "2031-12-30",
+   "comment": "DAB Lokalregion 20, kanal 12A, Hardanger"
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    224880000,
+    226416000
+   ],
+   "national": false,
+   "area": "DAB region 1",
+   "expires": "2031-12-30",
+   "comment": "DAB region 1,kanal 12B, Finnmark"
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    224880000,
+    226416000
+   ],
+   "national": false,
+   "area": "DAB region 4",
+   "expires": "2031-12-30",
+   "comment": "DAB region 4, kanal 12B, Sogn & Fjordane, Hordaland"
+  },
+  {
+   "licence": "1003513",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    224880000,
+    226416000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2031-12-30",
+   "comment": "Hver sender må godkjennes før det kan tas i bruk"
+  },
+  {
+   "licence": "1004846",
+   "holder": "GRØNN KRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    226592000,
+    228128000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 21",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 21, kanal 12C, Sogn"
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    226592000,
+    228128000
+   ],
+   "national": false,
+   "area": "DAB region 8",
+   "expires": "2031-12-30",
+   "comment": "DAB region 8, kanal 12C, Oslo, Akershus, Østfold"
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    226592000,
+    228128000
+   ],
+   "national": false,
+   "area": "DAB region 3",
+   "expires": "2031-12-30",
+   "comment": "DAB region 3, kanal 12C, Nord-Trøndelag, Sør-Trøndelag, Møre & Romsdal"
+  },
+  {
+   "licence": "1001923",
+   "holder": "TELENOR NORGE AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    228304000,
+    229840000
+   ],
+   "national": true,
+   "area": "Riksblokk 1",
+   "expires": "2031-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    230016000,
+    231552000
+   ],
+   "national": false,
+   "area": "DAB region 6",
+   "expires": "2031-12-30",
+   "comment": "DAB region 6, kanal 13A, Buskerud, Telemark, Vestfold"
+  },
+  {
+   "licence": "1003602",
+   "holder": "HUTCHINSON AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    231728000,
+    233264000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 3",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 3, kanal 13B, Akershus."
+  },
+  {
+   "licence": "1003606",
+   "holder": "JÆRRADIOGRUPPEN AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    233440000,
+    234976000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 10",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 10, kanal 13C, Vestfold"
+  },
+  {
+   "licence": "1003603",
+   "holder": "LOKALRADIOENE I INNLANDET AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    233440000,
+    234976000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 4",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 4, kanal 13C, Solør Hedmarken"
+  },
+  {
+   "licence": "1003718",
+   "holder": "BORDING MEDIA",
+   "application": "T-DAB",
+   "simplex_hz": [
+    235008000,
+    236544000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 13",
+   "expires": "2031-12-30",
+   "comment": "DAB Lokalregion 13, kanal 13D, Aust-Agder"
+  },
+  {
+   "licence": "1004746",
+   "holder": "KULTURBØRSEN AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    235008000,
+    236544000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 2",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 2, kanal 7B, Oslo, Asker og Bærum GOL: Dette er ikke kanal 7B"
+  },
+  {
+   "licence": "1003607",
+   "holder": "JÆRRADIOGRUPPEN AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    236720000,
+    238256000
+   ],
+   "national": false,
+   "area": "DAB Lokalregion 11",
+   "expires": "2031-12-30",
+   "comment": "Lokalregion 11, kanal 11E, Grenland og Drangedal"
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    236720000,
+    238256000
+   ],
+   "national": false,
+   "area": "DAB region 7",
+   "expires": "2031-12-30",
+   "comment": "DAB region 7, kanal 13E, Oppland, Hedmark"
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    236720000,
+    238256000
+   ],
+   "national": false,
+   "area": "DAB region 2",
+   "expires": "2031-12-30",
+   "comment": "DAB region 2, kanal 13E, Nordland, Troms"
+  },
+  {
+   "licence": "1001703",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "T-DAB",
+   "simplex_hz": [
+    238432000,
+    239968000
+   ],
+   "national": false,
+   "area": "DAB region 5",
+   "expires": "2031-12-30",
+   "comment": "DAB region 5, kanal 13F, Vest-Agder, Rogaland"
+  },
+  {
+   "licence": "1001702",
+   "holder": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+   "application": "PPDR",
+   "uplink_hz": [
+    380000000,
+    385000000
+   ],
+   "downlink_hz": [
+    390000000,
+    395000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2036-09-14",
+   "comment": "Norsk landterritorium med unntak av Jan Mayen og norske biland."
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    406306250,
+    406381250
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    406675000,
+    406700000
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "13463",
+   "holder": "NORGES RØDE KORS",
+   "application": "PMR",
+   "uplink_hz": [
+    417975000,
+    418000000
+   ],
+   "downlink_hz": [
+    407975000,
+    408000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2099-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003998",
+   "holder": "TROMSØ BRANN OG REDNING KF",
+   "application": "TETRA",
+   "simplex_hz": [
+    408200000,
+    408225000
+   ],
+   "national": false,
+   "area": "Troms fylke",
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "14796",
+   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "application": "PPDR",
+   "uplink_hz": [
+    419075000,
+    419100000
+   ],
+   "downlink_hz": [
+    409075000,
+    409100000
+   ],
+   "national": false,
+   "area": "Norge, Svalbard og sjøterritorium",
+   "expires": "2027-12-30",
+   "comment": "Norsk landterritorium inkludert Svalbard, sjøterritoriet og åpent hav. Tillatelsen gjelder ikke Jan Mayen, bilandene og Antarktis. På grensenemellom Norge og naboland skal feltstyrken ikke overstige 20 dBµV/m."
+  },
+  {
+   "licence": "14796",
+   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "application": "PPDR",
+   "uplink_hz": [
+    419100000,
+    419125000
+   ],
+   "downlink_hz": [
+    409100000,
+    409125000
+   ],
+   "national": false,
+   "area": "Norge, Svalbard og sjøterritorium",
+   "expires": "2027-12-30",
+   "comment": "Norsk landterritorium inkludert Svalbard, sjøterritoriet og åpent hav. Tillatelsen gjelder ikke Jan Mayen, bilandene og Antarktis. På grensenemellom Norge og naboland skal feltstyrken ikke overstige 20 dBµV/m."
+  },
+  {
+   "licence": "14796",
+   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "application": "PPDR",
+   "uplink_hz": [
+    419125000,
+    419150000
+   ],
+   "downlink_hz": [
+    409125000,
+    409150000
+   ],
+   "national": false,
+   "area": "Norge, Svalbard og sjøterritorium",
+   "expires": "2027-12-30",
+   "comment": "Norsk landterritorium inkludert Svalbard, sjøterritoriet og åpent hav. Tillatelsen gjelder ikke Jan Mayen, bilandene og Antarktis. På grensenemellom Norge og naboland skal feltstyrken ikke overstige 20 dBµV/m."
+  },
+  {
+   "licence": "14796",
+   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "application": "PPDR",
+   "uplink_hz": [
+    419150000,
+    419175000
+   ],
+   "downlink_hz": [
+    409150000,
+    409175000
+   ],
+   "national": false,
+   "area": "Norge, Svalbard og sjøterritorium",
+   "expires": "2027-12-30",
+   "comment": "Norsk landterritorium inkludert Svalbard, sjøterritoriet og åpent hav. Tillatelsen gjelder ikke Jan Mayen, bilandene og Antarktis. På grensenemellom Norge og naboland skal feltstyrken ikke overstige 20 dBµV/m."
+  },
+  {
+   "licence": "1004136",
+   "holder": "MESTA AS",
+   "application": "PMR",
+   "uplink_hz": [
+    419225000,
+    419250000
+   ],
+   "downlink_hz": [
+    409225000,
+    409250000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003876",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409275000,
+    409300000
+   ],
+   "downlink_hz": [
+    419275000,
+    419300000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003876",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409300000,
+    409325000
+   ],
+   "downlink_hz": [
+    419300000,
+    419325000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003876",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409325000,
+    409350000
+   ],
+   "downlink_hz": [
+    419325000,
+    419350000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15493",
+   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "application": "PMR",
+   "uplink_hz": [
+    409668750,
+    409681250
+   ],
+   "downlink_hz": [
+    419668750,
+    419681250
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2025-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409681250,
+    409693750
+   ],
+   "downlink_hz": [
+    419681250,
+    419693750
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409681250,
+    409693750
+   ],
+   "downlink_hz": [
+    419681250,
+    419693750
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409693750,
+    409706250
+   ],
+   "downlink_hz": [
+    419693750,
+    419706250
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409693750,
+    409706250
+   ],
+   "downlink_hz": [
+    419693750,
+    419706250
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409706250,
+    409718750
+   ],
+   "downlink_hz": [
+    419706250,
+    419718750
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409706250,
+    409718750
+   ],
+   "downlink_hz": [
+    419706250,
+    419718750
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409718750,
+    409731250
+   ],
+   "downlink_hz": [
+    419718750,
+    419731250
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409718750,
+    409731250
+   ],
+   "downlink_hz": [
+    419718750,
+    419731250
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409731250,
+    409743750
+   ],
+   "downlink_hz": [
+    419731250,
+    419743750
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409731250,
+    409743750
+   ],
+   "downlink_hz": [
+    419731250,
+    419743750
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409743750,
+    409756250
+   ],
+   "downlink_hz": [
+    419743750,
+    419756250
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409756250,
+    409768750
+   ],
+   "downlink_hz": [
+    419756250,
+    419768750
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409756250,
+    409768750
+   ],
+   "downlink_hz": [
+    419756250,
+    419768750
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409768750,
+    409781250
+   ],
+   "downlink_hz": [
+    419768750,
+    419781250
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409781250,
+    409793750
+   ],
+   "downlink_hz": [
+    419781250,
+    419793750
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409793750,
+    409806250
+   ],
+   "downlink_hz": [
+    419793750,
+    419806250
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409806250,
+    409818750
+   ],
+   "downlink_hz": [
+    419806250,
+    419818750
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409818750,
+    409831250
+   ],
+   "downlink_hz": [
+    419818750,
+    419831250
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409831250,
+    409843750
+   ],
+   "downlink_hz": [
+    419831250,
+    419843750
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409843750,
+    409856250
+   ],
+   "downlink_hz": [
+    419843750,
+    419856250
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003747",
+   "holder": "LKAB NORGE AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409856250,
+    409868750
+   ],
+   "downlink_hz": [
+    419856250,
+    419868750
+   ],
+   "national": false,
+   "area": "Narvik (sentrum-havn)",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005183",
+   "holder": "STANGELAND MASKIN AS",
+   "application": "PMR/PAMR",
+   "uplink_hz": [
+    409868750,
+    409881250
+   ],
+   "downlink_hz": [
+    419868750,
+    419881250
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2031-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15493",
+   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "application": "PMR",
+   "uplink_hz": [
+    409881250,
+    409893750
+   ],
+   "downlink_hz": [
+    419881250,
+    419893750
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2025-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15493",
+   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "application": "PMR",
+   "uplink_hz": [
+    409906250,
+    409918750
+   ],
+   "downlink_hz": [
+    419906250,
+    419918750
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2025-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15493",
+   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "application": "PMR",
+   "uplink_hz": [
+    409931250,
+    409943750
+   ],
+   "downlink_hz": [
+    419931250,
+    419943750
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2025-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15493",
+   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "application": "PMR",
+   "uplink_hz": [
+    409956250,
+    409968750
+   ],
+   "downlink_hz": [
+    419956250,
+    419968750
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2025-12-30",
+   "comment": null
+  },
+  {
+   "licence": "15493",
+   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "application": "PMR",
+   "uplink_hz": [
+    409981250,
+    409993750
+   ],
+   "downlink_hz": [
+    419981250,
+    419993750
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2025-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1002932",
+   "holder": "LAST MILE AS",
+   "application": "Land Mobile",
+   "uplink_hz": [
+    420050000,
+    420275000
+   ],
+   "downlink_hz": [
+    410050000,
+    410275000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003636",
+   "holder": "LAST MILE AS",
+   "application": "Land Mobile",
+   "uplink_hz": [
+    420275000,
+    420425000
+   ],
+   "downlink_hz": [
+    410275000,
+    410425000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2027-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003840",
+   "holder": "SATEL NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    410425000,
+    410500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    411000000,
+    411025000
+   ],
+   "downlink_hz": [
+    421000000,
+    421025000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    411025000,
+    411050000
+   ],
+   "downlink_hz": [
+    421025000,
+    421050000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    411500000,
+    411525000
+   ],
+   "downlink_hz": [
+    421500000,
+    421525000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    411625000,
+    411650000
+   ],
+   "downlink_hz": [
+    421625000,
+    421650000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    411750000,
+    411775000
+   ],
+   "downlink_hz": [
+    421750000,
+    421775000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    411875000,
+    411900000
+   ],
+   "downlink_hz": [
+    421875000,
+    421900000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    412000000,
+    412025000
+   ],
+   "downlink_hz": [
+    422000000,
+    422025000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005280",
+   "holder": "AVINOR AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    412125000,
+    412150000
+   ],
+   "downlink_hz": [
+    422125000,
+    422150000
+   ],
+   "national": false,
+   "area": "Gardermoen flyplass",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003770",
+   "holder": "TC CONNECT AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    412625000,
+    414125000
+   ],
+   "downlink_hz": [
+    422625000,
+    424125000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2031-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414125000,
+    414150000
+   ],
+   "downlink_hz": [
+    424125000,
+    424150000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414200000,
+    414225000
+   ],
+   "downlink_hz": [
+    424200000,
+    424225000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414300000,
+    414325000
+   ],
+   "downlink_hz": [
+    424300000,
+    424325000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414375000,
+    414400000
+   ],
+   "downlink_hz": [
+    424375000,
+    424400000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414450000,
+    414475000
+   ],
+   "downlink_hz": [
+    424450000,
+    424475000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414500000,
+    414525000
+   ],
+   "downlink_hz": [
+    424500000,
+    424525000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414575000,
+    414600000
+   ],
+   "downlink_hz": [
+    424575000,
+    424600000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414650000,
+    414675000
+   ],
+   "downlink_hz": [
+    424650000,
+    424675000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414725000,
+    414750000
+   ],
+   "downlink_hz": [
+    424725000,
+    424750000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414800000,
+    414825000
+   ],
+   "downlink_hz": [
+    424800000,
+    424825000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414850000,
+    414875000
+   ],
+   "downlink_hz": [
+    424850000,
+    424875000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414900000,
+    414925000
+   ],
+   "downlink_hz": [
+    424900000,
+    424925000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1005440",
+   "holder": "BYBANEN AS",
+   "application": "TETRA",
+   "uplink_hz": [
+    414950000,
+    414975000
+   ],
+   "downlink_hz": [
+    424950000,
+    424975000
+   ],
+   "national": false,
+   "area": "Bergen",
+   "expires": "2032-12-30",
+   "comment": "Feltstyrken ved avstand 30 km fra traseen til Bybanen skal ikke overskride 20 dB (µV/m)."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415000000,
+    415025000
+   ],
+   "downlink_hz": [
+    425000000,
+    425025000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415050000,
+    415075000
+   ],
+   "downlink_hz": [
+    425050000,
+    425075000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415100000,
+    415125000
+   ],
+   "downlink_hz": [
+    425100000,
+    425125000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415150000,
+    415175000
+   ],
+   "downlink_hz": [
+    425150000,
+    425175000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415200000,
+    415225000
+   ],
+   "downlink_hz": [
+    425200000,
+    425225000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415250000,
+    415275000
+   ],
+   "downlink_hz": [
+    425250000,
+    425275000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415300000,
+    415325000
+   ],
+   "downlink_hz": [
+    425300000,
+    425325000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "uplink_hz": [
+    415350000,
+    415375000
+   ],
+   "downlink_hz": [
+    425350000,
+    425375000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "simplex_hz": [
+    416375000,
+    416400000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "simplex_hz": [
+    416450000,
+    416475000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "15446",
+   "holder": "TOLLETATEN",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    416500000,
+    416525000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004974",
+   "holder": "NORSK OLJEVERNFORENING FOR OPERATØRSELSKAP",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    416525000,
+    416550000
+   ],
+   "national": false,
+   "area": "Norsk kontinentalsokkel",
+   "expires": "2030-12-30",
+   "comment": "Tillatelsen omfatter ikke havområdene rundt Svalbard, Jan Mayen, Bilandene og Antarktis. På grensenmellom Norge og naboland skal feltstyrken ikke overstige 20 dBµV/m. Bruken er koordinert med Storbritannia for norsk sektor i Nordsjøen. Også tillatt brukt langs kysten i fastlands Norge."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "simplex_hz": [
+    416625000,
+    416650000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "simplex_hz": [
+    416825000,
+    416850000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "1004564",
+   "holder": "A/S Norske Shell",
+   "application": "PMR",
+   "simplex_hz": [
+    416900000,
+    416925000
+   ],
+   "national": false,
+   "area": "Ormen Lange landanlegg, Aukra",
+   "expires": "2029-12-30",
+   "comment": "Frekvensene kan benyttes ved Ormen Lange landanlegg i Aukra kommune. Feltstyrken på grensen av en sirkel med radius 35 km fra det geografiske punktet 62°51'N, 6°57'Ø på Ormen Lange landanlegg skal ikke overstige 20 dB µV/m."
+  },
+  {
+   "licence": "15446",
+   "holder": "TOLLETATEN",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    416950000,
+    416975000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003742",
+   "holder": "EQUINOR ASA",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    419400000,
+    419425000
+   ],
+   "national": false,
+   "area": "Melkøya",
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003876",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    419475000,
+    419500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003876",
+   "holder": "STATENS VEGVESEN",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    419500000,
+    419525000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003840",
+   "holder": "SATEL NORGE AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    420425000,
+    420500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2026-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420500000,
+    420525000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420525000,
+    420550000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420550000,
+    420575000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420575000,
+    420600000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420600000,
+    420625000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420625000,
+    420650000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420650000,
+    420675000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420675000,
+    420700000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420700000,
+    420725000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420725000,
+    420750000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420750000,
+    420775000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    420775000,
+    420800000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004136",
+   "holder": "MESTA AS",
+   "application": "PMR",
+   "simplex_hz": [
+    426650000,
+    426675000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004136",
+   "holder": "MESTA AS",
+   "application": "PMR",
+   "simplex_hz": [
+    426675000,
+    426700000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    427062500,
+    427075000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    427075000,
+    427087500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    427087500,
+    427100000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    427100000,
+    427112500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005183",
+   "holder": "STANGELAND MASKIN AS",
+   "application": "PMR/PAMR",
+   "simplex_hz": [
+    427112500,
+    427125000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2031-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    427500000,
+    427750000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    428750000,
+    429000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    429000000,
+    429250000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    429250000,
+    429500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    429600000,
+    429850000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    429925000,
+    430175000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    430500000,
+    430750000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    430750000,
+    431000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    431500000,
+    431750000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "simplex_hz": [
+    431750000,
+    432000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443212500,
+    443237500
+   ],
+   "downlink_hz": [
+    448212500,
+    448237500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443262500,
+    443287500
+   ],
+   "downlink_hz": [
+    448262500,
+    448287500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443287500,
+    443312500
+   ],
+   "downlink_hz": [
+    448287500,
+    448312500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443312500,
+    443337500
+   ],
+   "downlink_hz": [
+    448312500,
+    448337500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443387500,
+    443412500
+   ],
+   "downlink_hz": [
+    448387500,
+    448412500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443462500,
+    443487500
+   ],
+   "downlink_hz": [
+    448462500,
+    448487500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443512500,
+    443537500
+   ],
+   "downlink_hz": [
+    448512500,
+    448537500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443562500,
+    443587500
+   ],
+   "downlink_hz": [
+    448562500,
+    448587500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443612500,
+    443637500
+   ],
+   "downlink_hz": [
+    448612500,
+    448637500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443662500,
+    443687500
+   ],
+   "downlink_hz": [
+    448662500,
+    448687500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    443837500,
+    443862500
+   ],
+   "downlink_hz": [
+    448837500,
+    448862500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005387",
+   "holder": "IMPLENIA NORGE AS",
+   "application": "PMR",
+   "uplink_hz": [
+    444450000,
+    444462500
+   ],
+   "downlink_hz": [
+    449450000,
+    449462500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005387",
+   "holder": "IMPLENIA NORGE AS",
+   "application": "PMR",
+   "uplink_hz": [
+    444462500,
+    444475000
+   ],
+   "downlink_hz": [
+    449462500,
+    449475000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005387",
+   "holder": "IMPLENIA NORGE AS",
+   "application": "PMR",
+   "uplink_hz": [
+    444475000,
+    444487500
+   ],
+   "downlink_hz": [
+    449475000,
+    449487500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    445275000,
+    445287500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    445287500,
+    445300000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    445300000,
+    445312500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005281",
+   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "application": "PMR",
+   "simplex_hz": [
+    445312500,
+    445325000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005387",
+   "holder": "IMPLENIA NORGE AS",
+   "application": "PMR",
+   "simplex_hz": [
+    445987500,
+    446000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    450487500,
+    450512500
+   ],
+   "downlink_hz": [
+    460487500,
+    460512500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    450587500,
+    450612500
+   ],
+   "downlink_hz": [
+    460587500,
+    460612500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    450887500,
+    450912500
+   ],
+   "downlink_hz": [
+    460887500,
+    460912500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451087500,
+    451112500
+   ],
+   "downlink_hz": [
+    461087500,
+    461112500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451187500,
+    451212500
+   ],
+   "downlink_hz": [
+    461187500,
+    461212500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451212500,
+    451237500
+   ],
+   "downlink_hz": [
+    461212500,
+    461237500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451237500,
+    451262500
+   ],
+   "downlink_hz": [
+    461237500,
+    461262500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451262500,
+    451287500
+   ],
+   "downlink_hz": [
+    461262500,
+    461287500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451287500,
+    451312500
+   ],
+   "downlink_hz": [
+    461287500,
+    461312500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451312500,
+    451337500
+   ],
+   "downlink_hz": [
+    461312500,
+    461337500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451337500,
+    451362500
+   ],
+   "downlink_hz": [
+    461337500,
+    461362500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    451437500,
+    451462500
+   ],
+   "downlink_hz": [
+    461437500,
+    461462500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    452062500,
+    452087500
+   ],
+   "downlink_hz": [
+    462062500,
+    462087500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    452212500,
+    452237500
+   ],
+   "downlink_hz": [
+    462212500,
+    462237500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004135",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMR",
+   "uplink_hz": [
+    452337500,
+    452362500
+   ],
+   "downlink_hz": [
+    462337500,
+    462362500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004143",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "Digital cellular",
+   "uplink_hz": [
+    452500000,
+    457500000
+   ],
+   "downlink_hz": [
+    462500000,
+    467500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2039-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004925",
+   "holder": "CARGONET AS",
+   "application": "PMR",
+   "uplink_hz": [
+    458062500,
+    458075000
+   ],
+   "downlink_hz": [
+    468062500,
+    468075000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004925",
+   "holder": "CARGONET AS",
+   "application": "PMR",
+   "uplink_hz": [
+    458075000,
+    458087500
+   ],
+   "downlink_hz": [
+    468075000,
+    468087500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004925",
+   "holder": "CARGONET AS",
+   "application": "PMR",
+   "uplink_hz": [
+    458087500,
+    458100000
+   ],
+   "downlink_hz": [
+    468087500,
+    468100000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004925",
+   "holder": "CARGONET AS",
+   "application": "PMR",
+   "uplink_hz": [
+    458100000,
+    458112500
+   ],
+   "downlink_hz": [
+    468100000,
+    468112500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004134",
+   "holder": "SIKRINGSRADIOEN AS",
+   "application": "PMR",
+   "uplink_hz": [
+    458137500,
+    458162500
+   ],
+   "downlink_hz": [
+    468137500,
+    468162500
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2029-12-30",
+   "comment": "Også tillatt brukt som simpleks"
+  },
+  {
+   "licence": "1004130",
+   "holder": "NORGES TELEVISJON AS",
+   "application": "DVB-T",
+   "simplex_hz": [
+    470000000,
+    694000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004146",
+   "holder": "EQUINOR ENERGY AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    703000000,
+    713000000
+   ],
+   "downlink_hz": [
+    758000000,
+    768000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2039-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004015",
+   "holder": "IRISTEL NORWAY AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    703000000,
+    713000000
+   ],
+   "downlink_hz": [
+    758000000,
+    768000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2038-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004160",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    703000000,
+    713000000
+   ],
+   "downlink_hz": [
+    758000000,
+    768000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2039-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004016",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    713000000,
+    733000000
+   ],
+   "downlink_hz": [
+    768000000,
+    788000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2038-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004161",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    713000000,
+    723000000
+   ],
+   "downlink_hz": [
+    768000000,
+    778000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2039-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004147",
+   "holder": "TAMPNET AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    718000000,
+    733000000
+   ],
+   "downlink_hz": [
+    773000000,
+    788000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2039-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004162",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    723000000,
+    733000000
+   ],
+   "downlink_hz": [
+    778000000,
+    788000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2039-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003193",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    832000000,
+    842000000
+   ],
+   "downlink_hz": [
+    791000000,
+    801000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003316",
+   "holder": "TAMPNET AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    832000000,
+    852000000
+   ],
+   "downlink_hz": [
+    791000000,
+    811000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003899",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    832000000,
+    842000000
+   ],
+   "downlink_hz": [
+    791000000,
+    801000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003268",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    842000000,
+    862000000
+   ],
+   "downlink_hz": [
+    801000000,
+    821000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003196",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    842000000,
+    852000000
+   ],
+   "downlink_hz": [
+    801000000,
+    811000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003315",
+   "holder": "TELENOR MARITIME AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    852000000,
+    862000000
+   ],
+   "downlink_hz": [
+    811000000,
+    821000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003200",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    852000000,
+    862000000
+   ],
+   "downlink_hz": [
+    811000000,
+    821000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003386",
+   "holder": "BANE NOR SF",
+   "application": "GSM-R",
+   "uplink_hz": [
+    876000000,
+    880000000
+   ],
+   "downlink_hz": [
+    921000000,
+    925000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004122",
+   "holder": "EQUINOR ENERGY AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    880000000,
+    900000000
+   ],
+   "downlink_hz": [
+    925000000,
+    945000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003194",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    880000000,
+    885100000
+   ],
+   "downlink_hz": [
+    925000000,
+    930100000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004495",
+   "holder": "MegaFon PJSC",
+   "application": "MFCN",
+   "uplink_hz": [
+    880000000,
+    885000000
+   ],
+   "downlink_hz": [
+    925000000,
+    930000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003897",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    885000000,
+    900000000
+   ],
+   "downlink_hz": [
+    930000000,
+    945000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003828",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    885100000,
+    900000000
+   ],
+   "downlink_hz": [
+    930100000,
+    945000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004832",
+   "holder": "TELENOR MARITIME AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    900000000,
+    905000000
+   ],
+   "downlink_hz": [
+    945000000,
+    950000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003827",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    900000000,
+    915000000
+   ],
+   "downlink_hz": [
+    945000000,
+    960000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003898",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    900000000,
+    915000000
+   ],
+   "downlink_hz": [
+    945000000,
+    960000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004121",
+   "holder": "TELENOR MARITIME AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    905000000,
+    915000000
+   ],
+   "downlink_hz": [
+    950000000,
+    960000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004998",
+   "holder": "OSLO KOMMUNE VANN- OG AVLØPSETATEN",
+   "application": "Land Mobile",
+   "simplex_hz": [
+    1380000000,
+    1400000000
+   ],
+   "national": false,
+   "area": "Oslo kommune og Nordmarka",
+   "expires": "2025-12-30",
+   "comment": "Til bruk i vann- og avløpstunneller i Oslo kummune og i Nordmarka."
+  },
+  {
+   "licence": "1003368",
+   "holder": "MJOLNIR TELECOM AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1710000000,
+    1715000000
+   ],
+   "downlink_hz": [
+    1805000000,
+    1810000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003047",
+   "holder": "TAMPNET AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1710000000,
+    1730000000
+   ],
+   "downlink_hz": [
+    1805000000,
+    1825000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003576",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1710000000,
+    1715000000
+   ],
+   "downlink_hz": [
+    1805000000,
+    1810000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003577",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1715000000,
+    1725000000
+   ],
+   "downlink_hz": [
+    1810000000,
+    1820000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003202",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1725000000,
+    1735000000
+   ],
+   "downlink_hz": [
+    1820000000,
+    1830000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003048",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1730000000,
+    1750000000
+   ],
+   "downlink_hz": [
+    1825000000,
+    1845000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003203",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1735000000,
+    1745000000
+   ],
+   "downlink_hz": [
+    1830000000,
+    1840000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003199",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1745000000,
+    1755000000
+   ],
+   "downlink_hz": [
+    1840000000,
+    1850000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003049",
+   "holder": "EQUINOR ENERGY AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1750000000,
+    1770000000
+   ],
+   "downlink_hz": [
+    1845000000,
+    1865000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003198",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1755000000,
+    1765000000
+   ],
+   "downlink_hz": [
+    1850000000,
+    1860000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003195",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1765000000,
+    1785000000
+   ],
+   "downlink_hz": [
+    1860000000,
+    1880000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003143",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1765000000,
+    1785000000
+   ],
+   "downlink_hz": [
+    1860000000,
+    1880000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003396",
+   "holder": "TELENOR MARITIME AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1770000000,
+    1785000000
+   ],
+   "downlink_hz": [
+    1865000000,
+    1880000000
+   ],
+   "national": false,
+   "area": "Offshore",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004335",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1920000000,
+    1940000000
+   ],
+   "downlink_hz": [
+    2110000000,
+    2130000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003089",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1920300000,
+    1940100000
+   ],
+   "downlink_hz": [
+    2110300000,
+    2130100000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004336",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1940000000,
+    1960000000
+   ],
+   "downlink_hz": [
+    2130000000,
+    2150000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003073",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1940100000,
+    1959900000
+   ],
+   "downlink_hz": [
+    2130100000,
+    2149900000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004578",
+   "holder": "TELENOR MARITIME AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1945000000,
+    1950000000
+   ],
+   "downlink_hz": [
+    2135000000,
+    2140000000
+   ],
+   "national": false,
+   "area": "Utvalgte plattformer på norsk kontinentalsokkel",
+   "expires": "2033-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003074",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1959900000,
+    1979700000
+   ],
+   "downlink_hz": [
+    2149900000,
+    2169700000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004163",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    1960000000,
+    1980000000
+   ],
+   "downlink_hz": [
+    2150000000,
+    2170000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2032-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003762",
+   "holder": "INMARSAT VENTURES LIMITED",
+   "application": "AES",
+   "simplex_hz": [
+    1980000000,
+    1995000000
+   ],
+   "national": false,
+   "area": "Norsk luftrom sør for 67ºN over 1000 m",
+   "expires": "2032-12-30",
+   "comment": "Tillatelsen gjelder i Norsk luftrom sør for 67ºN i luftrom ved en høyde på minst 1000 meter over bakkenivå."
+  },
+  {
+   "licence": "1004061",
+   "holder": "SCHIBSTED PRODUCTS & TECHNOLOGY AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2030000000,
+    2040000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004061",
+   "holder": "SCHIBSTED PRODUCTS & TECHNOLOGY AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2040000000,
+    2050000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004004",
+   "holder": "TV 2 AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2040000000,
+    2050000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004063",
+   "holder": "NEP NORWAY AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2050000000,
+    2060000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004004",
+   "holder": "TV 2 AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2050000000,
+    2060000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004063",
+   "holder": "NEP NORWAY AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2060000000,
+    2070000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004004",
+   "holder": "TV 2 AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2060000000,
+    2070000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004003",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2070000000,
+    2080000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE"
+  },
+  {
+   "licence": "1004003",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2080000000,
+    2090000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE"
+  },
+  {
+   "licence": "1004003",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2090000000,
+    2100000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE"
+  },
+  {
+   "licence": "1004063",
+   "holder": "NEP NORWAY AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2200000000,
+    2210000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004063",
+   "holder": "NEP NORWAY AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2210000000,
+    2220000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004004",
+   "holder": "TV 2 AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2230000000,
+    2240000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004004",
+   "holder": "TV 2 AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2240000000,
+    2250000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004004",
+   "holder": "TV 2 AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2250000000,
+    2260000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE - Delt bruk"
+  },
+  {
+   "licence": "1004003",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2260000000,
+    2270000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE"
+  },
+  {
+   "licence": "1004003",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2270000000,
+    2280000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE"
+  },
+  {
+   "licence": "1004003",
+   "holder": "NORSK RIKSKRINGKASTING AS",
+   "application": "PMSE",
+   "simplex_hz": [
+    2280000000,
+    2290000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2028-12-30",
+   "comment": "Video PMSE"
+  },
+  {
+   "licence": "1005168",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    2500000000,
+    2530000000
+   ],
+   "downlink_hz": [
+    2620000000,
+    2650000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2042-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1002769",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    2520000000,
+    2540000000
+   ],
+   "downlink_hz": [
+    2640000000,
+    2660000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2023-12-30",
+   "comment": "Svalbard med unntak av det geografiske området innenfor en radius av 20 km fra Ny-Ålesund"
+  },
+  {
+   "licence": "1005169",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "uplink_hz": [
+    2530000000,
+    2570000000
+   ],
+   "downlink_hz": [
+    2650000000,
+    2690000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2042-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005170",
+   "holder": "ALTIBOX AS",
+   "application": "MFCN",
+   "simplex_hz": [
+    2570000000,
+    2620000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2042-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005171",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "MFCN",
+   "simplex_hz": [
+    3400000000,
+    3480000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2042-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005172",
+   "holder": "ALTIBOX AS",
+   "application": "MFCN",
+   "simplex_hz": [
+    3480000000,
+    3580000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2042-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005173",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "simplex_hz": [
+    3580000000,
+    3700000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2042-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004583",
+   "holder": "TELENOR NORGE AS",
+   "application": "MFCN",
+   "simplex_hz": [
+    3600000000,
+    3700000000
+   ],
+   "national": false,
+   "area": "Svalbard",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005174",
+   "holder": "TELIA NORGE AS",
+   "application": "MFCN",
+   "simplex_hz": [
+    3700000000,
+    3800000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2042-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004876",
+   "holder": "KONGSBERG MARITIME AS",
+   "application": "Maritime communications",
+   "simplex_hz": [
+    5510000000,
+    5610000000
+   ],
+   "national": false,
+   "area": "Om bord på norske skip",
+   "expires": "2030-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1005560",
+   "holder": "KYSTVERKET",
+   "application": "Maritime communications",
+   "simplex_hz": [
+    5852000000,
+    5872000000
+   ],
+   "national": false,
+   "area": "Land, skip og luftfartøy på Svalbard",
+   "expires": "2024-12-30",
+   "comment": "Faste sendepunkter på land, skip og luftfartøy som opereres av Kystverket. Eksklusjonssone rundt Ny-Ålesund."
+  },
+  {
+   "licence": "1004754",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    10354000000,
+    10410000000
+   ],
+   "downlink_hz": [
+    10004000000,
+    10060000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av en sirkel med radius på 30 km rundt senterpunkt i Vardø 31°12' E 70°37'N, Svalbard, Jan Mayen og bilandene"
+  },
+  {
+   "licence": "1004844",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    10410000000,
+    10500000000
+   ],
+   "downlink_hz": [
+    10060000000,
+    10150000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av en sirkel med radius på 30 km rundt senterpunkt i Vardø 31°12' E 70°37'N, Svalbard, Jan Mayen og bilandene"
+  },
+  {
+   "licence": "1004843",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    10500000000,
+    10588000000
+   ],
+   "downlink_hz": [
+    10150000000,
+    10238000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av en sirkel med radius på 30 km rundt senterpunkt i Vardø 31°12' E 70°37'N, Svalbard, Jan Mayen og bilandene"
+  },
+  {
+   "licence": "1004816",
+   "holder": "ITEAM 1 AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    10588000000,
+    10616000000
+   ],
+   "downlink_hz": [
+    10238000000,
+    10266000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av en sirkel med radius på 30 km rundt senterpunkt i Vardø 31°12' E 70°37'N, Svalbard, Jan Mayen og bilandene"
+  },
+  {
+   "licence": "1004757",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    10644000000,
+    10672000000
+   ],
+   "downlink_hz": [
+    10294000000,
+    10322000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av en sirkel med radius på 30 km rundt senterpunkt i Vardø 31°12' E 70°37'N, Svalbard, Jan Mayen og bilandene"
+  },
+  {
+   "licence": "1004849",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    13017000000,
+    13059000000
+   ],
+   "downlink_hz": [
+    12751000000,
+    12793000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1004849",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    13157000000,
+    13241000000
+   ],
+   "downlink_hz": [
+    12891000000,
+    12975000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003305",
+   "holder": "NORCE NORWEGIAN RESEARCH CENTRE AS",
+   "application": "Radiolocation (civil)",
+   "simplex_hz": [
+    17100000000,
+    17300000000
+   ],
+   "national": false,
+   "area": "Fastlands-Norge og Svalbard",
+   "expires": "2024-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003306",
+   "holder": "STIFTELSEN NORGES GEOTEKNISKE INSTITUTT",
+   "application": "Radiolocation (civil)",
+   "simplex_hz": [
+    17100000000,
+    17300000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004854",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    18716870000,
+    19122500000
+   ],
+   "downlink_hz": [
+    17706870000,
+    18112500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2044-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003861",
+   "holder": "BANE NOR SF",
+   "application": "Fixed",
+   "uplink_hz": [
+    19658750000,
+    19686250000
+   ],
+   "downlink_hz": [
+    18648750000,
+    18676250000
+   ],
+   "national": false,
+   "area": "Norsk fastland unntatt Troms og Finnmark.",
+   "expires": "2044-12-30",
+   "comment": "Bakkebaser bruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Troms og Finnmark, Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003912",
+   "holder": "BANE NOR SF",
+   "application": "Fixed",
+   "uplink_hz": [
+    23016000000,
+    23044000000
+   ],
+   "downlink_hz": [
+    22008000000,
+    22036000000
+   ],
+   "national": false,
+   "area": "Fastland med unntak av Troms, Finnmark, Svalbard",
+   "expires": "2038-12-30",
+   "comment": "Norsk landterritorium med unntak av Troms, Finnmark, Svalbard, Jan Mayen og norske biland."
+  },
+  {
+   "licence": "1003159",
+   "holder": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+   "application": "Fixed",
+   "uplink_hz": [
+    23044000000,
+    23072000000
+   ],
+   "downlink_hz": [
+    22036000000,
+    22064000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Direktetildelt Norsk landterritorium med unntak av Svalbard, Jan Mayen og norske biland."
+  },
+  {
+   "licence": "1004845",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    23072000000,
+    23212000000
+   ],
+   "downlink_hz": [
+    22064000000,
+    22204000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1004856",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    23212000000,
+    23296000000
+   ],
+   "downlink_hz": [
+    22204000000,
+    22288000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1004848",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    23296000000,
+    23380000000
+   ],
+   "downlink_hz": [
+    22288000000,
+    22372000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1004758",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    23520000000,
+    23541000000
+   ],
+   "downlink_hz": [
+    22512000000,
+    22533000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003003",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    23541000000,
+    23569000000
+   ],
+   "downlink_hz": [
+    22533000000,
+    22561000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1004848",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    23569000000,
+    23597000000
+   ],
+   "downlink_hz": [
+    22561000000,
+    22589000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1002657",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    25599000000,
+    25683000000
+   ],
+   "downlink_hz": [
+    24591000000,
+    24675000000
+   ],
+   "national": false,
+   "area": "Regional",
+   "expires": "2024-12-30",
+   "comment": "Regional terrestriell bruk i fylkene Oslo, Akershus, Buskerud, Hedmark, Oppland, Sør-Trøndelag, Nord-Trøndelag, Nordland, Troms og Finnmark. Norsk landterritorium avgrenses på grunnlinjen."
+  },
+  {
+   "licence": "1002466",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    25767000000,
+    25851000000
+   ],
+   "downlink_hz": [
+    24759000000,
+    24843000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1000873",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    26117000000,
+    26173000000
+   ],
+   "downlink_hz": [
+    25109000000,
+    25165000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2023-06-29",
+   "comment": null
+  },
+  {
+   "licence": "1000874",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    26173000000,
+    26229000000
+   ],
+   "downlink_hz": [
+    25165000000,
+    25221000000
+   ],
+   "national": false,
+   "area": "Region 1-5",
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1000874",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    26229000000,
+    26285000000
+   ],
+   "downlink_hz": [
+    25221000000,
+    25277000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1000902",
+   "holder": "STATNETT SF",
+   "application": "Fixed",
+   "uplink_hz": [
+    26397000000,
+    26453000000
+   ],
+   "downlink_hz": [
+    25389000000,
+    25445000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2023-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1003004",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    29004500000,
+    29060500000
+   ],
+   "downlink_hz": [
+    27996500000,
+    28052500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1003004",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    29060500000,
+    29116500000
+   ],
+   "downlink_hz": [
+    28052500000,
+    28108500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1003006",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    29116500000,
+    29172500000
+   ],
+   "downlink_hz": [
+    28108500000,
+    28164500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1003006",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    29172500000,
+    29228500000
+   ],
+   "downlink_hz": [
+    28164500000,
+    28220500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1004853",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    29340500000,
+    29452500000
+   ],
+   "downlink_hz": [
+    28332500000,
+    28444500000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003005",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    32851000000,
+    32907000000
+   ],
+   "downlink_hz": [
+    32039000000,
+    32095000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1003005",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    32907000000,
+    32963000000
+   ],
+   "downlink_hz": [
+    32095000000,
+    32151000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1003005",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    32963000000,
+    33019000000
+   ],
+   "downlink_hz": [
+    32151000000,
+    32207000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis. Norsk landterritorium avgrenses ved grunnlinjen."
+  },
+  {
+   "licence": "1004857",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    33019000000,
+    33355000000
+   ],
+   "downlink_hz": [
+    32207000000,
+    32543000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1004851",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    38318000000,
+    38430000000
+   ],
+   "downlink_hz": [
+    37058000000,
+    37170000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Tillatelsen gjelder bakkebasert frekvensbruk på norsk fastland, de indre farvann1 og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1002732",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    38430000000,
+    38486000000
+   ],
+   "downlink_hz": [
+    37170000000,
+    37226000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis."
+  },
+  {
+   "licence": "1004755",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    38654000000,
+    38766000000
+   ],
+   "downlink_hz": [
+    37394000000,
+    37506000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1004753",
+   "holder": "ICE COMMUNICATION NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    38990000000,
+    39102000000
+   ],
+   "downlink_hz": [
+    37730000000,
+    37842000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": null
+  },
+  {
+   "licence": "1002731",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    39102000000,
+    39158000000
+   ],
+   "downlink_hz": [
+    37842000000,
+    37898000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1002731",
+   "holder": "GLOBALCONNECT AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    39158000000,
+    39214000000
+   ],
+   "downlink_hz": [
+    37898000000,
+    37954000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2024-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003012",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    39214000000,
+    39270000000
+   ],
+   "downlink_hz": [
+    37954000000,
+    38010000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003012",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    39270000000,
+    39326000000
+   ],
+   "downlink_hz": [
+    38010000000,
+    38066000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003012",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    39326000000,
+    39382000000
+   ],
+   "downlink_hz": [
+    38066000000,
+    38122000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003012",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    39382000000,
+    39438000000
+   ],
+   "downlink_hz": [
+    38122000000,
+    38178000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2037-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003132",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    42050000000,
+    42106000000
+   ],
+   "downlink_hz": [
+    40550000000,
+    40606000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003132",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    42106000000,
+    42162000000
+   ],
+   "downlink_hz": [
+    40606000000,
+    40662000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003132",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    42162000000,
+    42218000000
+   ],
+   "downlink_hz": [
+    40662000000,
+    40718000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003132",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    42218000000,
+    42274000000
+   ],
+   "downlink_hz": [
+    40718000000,
+    40774000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003132",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    42274000000,
+    42330000000
+   ],
+   "downlink_hz": [
+    40774000000,
+    40830000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003132",
+   "holder": "TELENOR NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    42330000000,
+    42386000000
+   ],
+   "downlink_hz": [
+    40830000000,
+    40886000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Norsk landterritorium med unntak av Svalbard, Jan Mayen, Bilandene og Antarktis.Norsk landterritorium avgrenses ved grunnlinjen"
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43002000000,
+    43058000000
+   ],
+   "downlink_hz": [
+    41502000000,
+    41558000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43058000000,
+    43114000000
+   ],
+   "downlink_hz": [
+    41558000000,
+    41614000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43114000000,
+    43170000000
+   ],
+   "downlink_hz": [
+    41614000000,
+    41670000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43170000000,
+    43226000000
+   ],
+   "downlink_hz": [
+    41670000000,
+    41726000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43226000000,
+    43282000000
+   ],
+   "downlink_hz": [
+    41726000000,
+    41782000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43282000000,
+    43338000000
+   ],
+   "downlink_hz": [
+    41782000000,
+    41838000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43338000000,
+    43394000000
+   ],
+   "downlink_hz": [
+    41838000000,
+    41894000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  },
+  {
+   "licence": "1003760",
+   "holder": "TELIA NORGE AS",
+   "application": "Fixed",
+   "uplink_hz": [
+    43394000000,
+    43450000000
+   ],
+   "downlink_hz": [
+    41894000000,
+    41950000000
+   ],
+   "national": true,
+   "area": null,
+   "expires": "2038-12-30",
+   "comment": "Bakkebasert frekvensbruk på norsk fastland, de indre farvann og ut til 12 nautiske mil fra grunnlinjen, med unntak av Svalbard, Jan Mayen og bilandene."
+  }
+ ]
+}
