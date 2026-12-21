@@ -26,7 +26,7 @@ export const PLAN_GROUPS = {
   beacon: ["Radiofyr", "#b08ce0"],
   satellite: ["Satellittsamband", "#7fa6f8"],
   tv: ["Amatør-TV", "#d7a3c4"],
-  guard: ["Vernekanal", "#c7ced1"],
+  guard: ["Vernebånd", "#c7ced1"],
   other: ["Annet", "#9aa7a0"],
 };
 
@@ -36,7 +36,7 @@ export const LANES = [
   { key: "norway", label: "Nkom", what: "tildeling i Norge etter Nkoms frekvensplan", h: 44 },
   { key: "regulation", label: "Amatør", what: "der radioamatører kan sende etter forskrift om radioamatørvirksomhet", h: 34 },
   { key: "plan", label: "Båndplan", what: "anbefalt bruk av amatørbåndene, fra NRRL og IARU", h: 40 },
-  { key: "exempt", label: "Fribruk", what: "der alle kan bruke godkjent utstyr uten egen tillatelse, etter fribruksforskriften", h: 30 },
+  { key: "exempt", label: "Fribruk", what: "der alle kan bruke utstyr som oppfyller kravene, uten egen tillatelse, etter fribruksforskriften", h: 30 },
 ];
 
 export const STATUS = {

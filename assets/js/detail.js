@@ -133,7 +133,7 @@ function exemptBlock(lo, hi = lo) {
   const sorted = [...groups].sort((a, b) => a[0].localeCompare(b[0], "nb"));
   const uwb = masks.length ? `<p class="src">I tillegg tillater ${esc(listAnd([...new Set(masks.map((m) => m.section))]))} ultrabredbåndsutstyr (UWB) med svært lav effekt over store deler av spekteret.</p>` : "";
   return `<section class="block"><h2>Uten egen tillatelse</h2>
-    ${found.length ? `<p>${point ? "På denne frekvensen" : "I dette området"} kan hvem som helst bruke godkjent utstyr til formålene under, uten lisens. Klikk på en linje for å se vilkårene.</p>
+    ${found.length ? `<p>${point ? "På denne frekvensen" : "I dette området"} kan hvem som helst bruke utstyr som oppfyller kravene, til formålene under, uten lisens. Klikk på en linje for å se vilkårene.</p>
       ${sorted.slice(0, EXEMPT_MAX).map(([title, list]) => groupHtml(title, list, point ? 0 : lo, point ? Infinity : hi)).join("")}
       ${sorted.length > EXEMPT_MAX ? `<p class="src">Viser ${EXEMPT_MAX} av ${sorted.length} formål. Velg et smalere område for å se resten.</p>` : ""}` : ""}
     ${uwb}
@@ -174,10 +174,10 @@ function renderFrequency(ui, verdict, body) {
     why = `${STATUS[now.status][0]} status, inntil ${num(now.max_power_w)} ${powerUnit(now)} med ${LICENCE[ui.licence]}.`;
     if (reserved && reserved.class === "beacon") {
       answer = "Tillatt, men satt av til radiofyr"; cls = "warn";
-      why += " Båndplanen holder dette området fritt for radiofyr, så unngå å sende her.";
+      why += " Båndplanen setter av dette området til radiofyr, så unngå å sende her.";
     } else if (reserved) {
-      answer = "Tillatt, men satt av som vernekanal"; cls = "warn";
-      why += " Båndplanen holder dette området fritt, så unngå å sende her.";
+      answer = "Tillatt, men satt av som vernebånd"; cls = "warn";
+      why += " Båndplanen holder dette området ledig, så unngå å sende her.";
     } else {
       answer = "Du kan sende her"; cls = "yes";
       if (plan.length && plan[0].class === "satellite") why += " Båndplanen setter av området til satellittsamband.";
