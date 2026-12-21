@@ -62,7 +62,9 @@ self.addEventListener("fetch", (event) => {
   const key = request.mode !== "navigate" ? request : url.pathname.endsWith("regler.html") ? "regler.html" : "./";
   event.respondWith(caches.open(CACHE).then(async (cache) => {
     const cached = await cache.match(key);
-    const fresh = fetch(request).then((response) => {
+    // no-cache: ask the server every time. Otherwise the browser's own cache can
+    // answer, and a stale copy would be saved again as if it were fresh.
+    const fresh = fetch(request, { cache: "no-cache" }).then((response) => {
       if (response.ok) {
         if (cached && stamp(cached) && stamp(response) && stamp(cached) !== stamp(response)) announceUpdate();
         cache.put(key, response.clone());
