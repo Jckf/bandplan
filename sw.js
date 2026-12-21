@@ -14,6 +14,7 @@ const SHELL = [
   "assets/style.css",
   "assets/favicon.svg",
   "assets/icons/icon-192.png",
+  "assets/js/theme.js",
   "assets/js/main.js",
   "assets/js/format.js",
   "assets/js/model.js",

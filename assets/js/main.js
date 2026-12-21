@@ -122,17 +122,7 @@ document.querySelectorAll('input[name="drag"]').forEach((r) => {
 });
 strip.setDragMode(ui.dragMode);
 
-// Light or dark. The choice is set before first paint by the script in index.html.
-function setTheme(theme, remember) {
-  document.documentElement.dataset.theme = theme;
-  document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#06141a" : "#0f2a33";
-  if (remember) { try { localStorage.setItem("theme", theme); } catch (e) { /* private mode */ } }
-  strip.retheme();
-}
-document.querySelectorAll('input[name="theme"]').forEach((r) => {
-  r.checked = r.value === document.documentElement.dataset.theme;
-  r.addEventListener("change", () => setTheme(r.value, true));
-});
+document.addEventListener("themechange", () => strip.retheme());
 
 // One switch per lane. The choice is remembered.
 function renderLanePicker() {

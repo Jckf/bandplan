@@ -63,7 +63,7 @@ button, input { font: inherit; color: inherit; }
 
 .top {
   display: grid;
-  grid-template-columns: 1fr auto auto auto;
+  grid-template-columns: 1fr auto auto;
   gap: 1.5rem 2.5rem;
   align-items: end;
   padding: 1.5rem clamp(1rem, 4vw, 3rem) 1.25rem;
@@ -345,6 +345,7 @@ ul.plain li { margin: 0.2rem 0; }
 .footnotes dt { font-weight: 600; margin-top: 0.6rem; }
 .footnotes dd { margin: 0; max-width: 75ch; font-size: 0.9375rem; }
 
+.linkbtn { padding: 0; border: 0; background: none; color: inherit; text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
 .rules { padding: 0 clamp(1rem, 4vw, 3rem) 2.5rem; }
 .rules > p { max-width: 70ch; color: var(--ink-soft); }
 .rules dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem 2.5rem; margin: 1rem 0 0; }

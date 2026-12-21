@@ -9,14 +9,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem("theme"); } catch (e) {}
-      if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      document.documentElement.dataset.theme = t;
-    })();
-  </script>
+  <script src="assets/js/theme.js"></script>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -37,11 +30,6 @@
       <legend>Lisens</legend>
       <label><input type="radio" name="licence" value="full" checked><span>Full</span></label>
       <label><input type="radio" name="licence" value="limited"><span>Begrenset</span></label>
-    </fieldset>
-    <fieldset class="switch">
-      <legend>Utseende</legend>
-      <label><input type="radio" name="theme" value="light"><span>Lyst</span></label>
-      <label><input type="radio" name="theme" value="dark"><span>Mørkt</span></label>
     </fieldset>
   </header>
 
@@ -104,6 +92,7 @@
     <p>Forskriftene er det som gjelder. Båndplanene er veiledende, og siden kan inneholde feil. Kontroller mot kildene før du sender.</p>
     <p>Kilder: <a href="https://lovdata.no/dokument/SF/forskrift/2026-03-23-465">forskrift om radioamatørvirksomhet</a> (Lovdata), <a href="https://lovdata.no/dokument/SF/forskrift/2012-01-19-77">fribruksforskriften</a> (Lovdata), <a href="https://frekvens.nkom.no/#/main">Nkoms frekvensportal</a>, <a href="https://efis.cept.org/sitecontent.jsp?sitecontent=ecatable">CEPTs europeiske frekvenstabell</a>, <a href="https://nrrl.no/tema/bandplaner/">NRRLs båndplaner</a> og <a href="https://www.iaru-r1.org/reference/band-plans/">IARU Region 1</a>.</p>
     <p id="data-age"></p>
+    <p><button type="button" class="linkbtn" id="theme-toggle"></button></p>
   </footer>
 
   <script type="module" src="assets/js/main.js"></script>
