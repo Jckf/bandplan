@@ -1,18 +1,20 @@
 // Colours and Norwegian labels for the groups drawn in the spectrum.
 // The groups themselves are assigned in tools/build_bandplan.py.
 
+// Every colour here carries dark text (--on-colour) at 4.5:1 or better and stands
+// out from the lane behind it at 3:1 or better. Check both when changing one.
 export const SERVICE_GROUPS = {
   amateur: ["Amatør", "#f5a800"],
   mobile: ["Mobil", "#4fa3c7"],
-  fixed: ["Fast tjeneste (faste radiolinjer)", "#6c7fd1"],
-  broadcasting: ["Kringkasting", "#d9655b"],
-  maritime: ["Maritim", "#2f8f83"],
+  fixed: ["Fast tjeneste (faste radiolinjer)", "#8d9ce6"],
+  broadcasting: ["Kringkasting", "#e9887e"],
+  maritime: ["Maritim", "#45b3a3"],
   aeronautical: ["Luftfart", "#8fb7e8"],
   radionavigation: ["Radionavigasjon", "#b7c96b"],
-  radiolocation: ["Radiolokalisering", "#a67bc5"],
+  radiolocation: ["Radiolokalisering", "#bd97d9"],
   satellite: ["Satellitt", "#d48fb5"],
-  science: ["Romforskning og jordutforskning", "#7c8c99"],
-  astronomy: ["Radioastronomi", "#5e6a75"],
+  science: ["Romforskning og jordutforskning", "#b9c6cf"],
+  astronomy: ["Radioastronomi", "#8a98a8"],
   other: ["Annet", "#9aa7a0"],
 };
 
