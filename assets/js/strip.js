@@ -49,7 +49,7 @@ export function createStrip(canvas, tip, ui, on) {
     v.tops = v.lanes.map((_, i) => v.headH + v.lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
     v.axisTop = v.lanes.reduce((y, l) => y + l.h + LANE_GAP, v.headH);
     // Narrow screens have the band shortcuts above the spectrum, so one row of names is enough there.
-    v.bandRows = narrowScreen.matches ? 1 : 2;
+    v.bandRows = narrowScreen.matches ? 1 : 3;
     canvas.style.height = `${v.axisTop + AXIS_H + v.bandRows * BANDS_H + TAG_H}px`;
   }
   layout();
