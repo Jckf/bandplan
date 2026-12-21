@@ -9,13 +9,12 @@ const LOG_MAX = Math.log10(3e12);
 const MIN_SPAN = 2e-5;
 const LANE_GAP = 6;
 const AXIS_H = 34;
-const AXIS_TOP = LANES.reduce((y, l) => y + l.h + LANE_GAP, 0);
-const LANE_TOPS = LANES.map((_, i) => LANES.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
+const TAG_H = 24;   // room under the scale for the tag of the selected frequency
 const UI_FONT = "Barlow, sans-serif";
 const SCALE_FONT = "'Barlow Condensed', Barlow, sans-serif";
 
 /**
- * ui: { sel, range, licence, dragMode } owned by the caller.
+ * ui: { sel, range, licence, dragMode, lanes } owned by the caller. lanes is a Set of lane keys to show.
  * on: { freq(hz), range(lo, hi, bandName?) } called when the user picks something.
  */
 export function createStrip(canvas, tip, ui, on) {
@@ -27,6 +26,16 @@ export function createStrip(canvas, tip, ui, on) {
     lane: cssVar("--lane"), text: cssVar("--dial-text"), line: cssVar("--dial-line") });
   readColours();
   let W = 0, H = 0, a = LOG_MIN, b = LOG_MAX, hover = null, hatch = null, gutter = 64;
+  let lanes = [], tops = [], axisTop = 0;
+
+  // Which lanes are shown decides where each one sits and how tall the canvas is.
+  function layout() {
+    lanes = LANES.filter((l) => ui.lanes.has(l.key));
+    tops = lanes.map((_, i) => lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
+    axisTop = lanes.reduce((y, l) => y + l.h + LANE_GAP, 0);
+    canvas.style.height = `${axisTop + AXIS_H + TAG_H}px`;
+  }
+  layout();
 
   const xOf = (hz) => ((Math.log10(hz) - a) / (b - a)) * W;
   const hzAt = (x) => Math.pow(10, a + (x / W) * (b - a));
@@ -201,9 +210,9 @@ export function createStrip(canvas, tip, ui, on) {
     if (!W) return;
     g.clearRect(0, 0, W, H);
     g.font = `600 13px ${SCALE_FONT}`;
-    gutter = Math.max(...LANES.map((l) => g.measureText(l.label).width)) + 16;
-    LANES.forEach((lane, i) => {
-      const y = LANE_TOPS[i];
+    gutter = Math.max(0, ...lanes.map((l) => g.measureText(l.label).width)) + 16;
+    lanes.forEach((lane, i) => {
+      const y = tops[i];
       g.fillStyle = colour.lane;
       g.fillRect(0, y, W, lane.h);
       if (!model.segs.length) return;
@@ -212,14 +221,14 @@ export function createStrip(canvas, tip, ui, on) {
       else if (lane.key === "exempt") drawExempt(y, lane.h);
       else drawAllocations(lane.key, y, lane.h);
     });
-    drawScale(AXIS_TOP);
+    drawScale(axisTop);
     g.font = `600 13px ${SCALE_FONT}`;
     g.textBaseline = "middle"; g.textAlign = "left";
-    LANES.forEach((lane, i) => {
+    lanes.forEach((lane, i) => {
       g.fillStyle = "rgba(15,42,51,0.88)";
-      g.fillRect(0, LANE_TOPS[i], g.measureText(lane.label).width + 12, 17);
+      g.fillRect(0, tops[i], g.measureText(lane.label).width + 12, 17);
       g.fillStyle = colour.text;
-      g.fillText(lane.label, 6, LANE_TOPS[i] + 9);
+      g.fillText(lane.label, 6, tops[i] + 9);
     });
     paint();
   }
@@ -240,17 +249,17 @@ export function createStrip(canvas, tip, ui, on) {
     if (hover != null) {
       const x = xOf(hover);
       ctx.strokeStyle = "rgba(223,232,234,0.6)"; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, AXIS_TOP + 8); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, axisTop + 8); ctx.stroke();
     }
     if (ui.range) {
       const x0 = clamp(xOf(ui.range.lo), -2, W + 2), x1 = clamp(xOf(ui.range.hi), -2, W + 2);
       if (x1 > 0 && x0 < W) {
         ctx.fillStyle = "rgba(224,36,94,0.22)";
-        ctx.fillRect(x0, 0, x1 - x0, AXIS_TOP + 8);
+        ctx.fillRect(x0, 0, x1 - x0, axisTop + 8);
         ctx.strokeStyle = colour.needle; ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.moveTo(x0, 0); ctx.lineTo(x0, AXIS_TOP + 8);
-        ctx.moveTo(x1, 0); ctx.lineTo(x1, AXIS_TOP + 8);
+        ctx.moveTo(x0, 0); ctx.lineTo(x0, axisTop + 8);
+        ctx.moveTo(x1, 0); ctx.lineTo(x1, axisTop + 8);
         ctx.stroke();
         tag(fmtRange(ui.range.lo, ui.range.hi), (x0 + x1) / 2);
       }
@@ -259,7 +268,7 @@ export function createStrip(canvas, tip, ui, on) {
       const x = xOf(ui.sel);
       if (x >= 0 && x <= W) {
         ctx.strokeStyle = colour.needle; ctx.lineWidth = 2;
-        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, AXIS_TOP + 8); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, axisTop + 8); ctx.stroke();
         tag(fmtFreq(ui.sel), x);
       }
     }
@@ -315,7 +324,7 @@ export function createStrip(canvas, tip, ui, on) {
 
   function describe(x, y) {
     const hz = hzAt(x), seg = findSeg(hz);
-    const lane = LANES[LANE_TOPS.findIndex((t, i) => y >= t && y < t + LANES[i].h)];
+    const lane = lanes[tops.findIndex((t, i) => y >= t && y < t + lanes[i].h)];
     const lines = [];
     if (!lane) return [fmtFreq(snap(hz)), lines];
     if (lane.key === "regulation") {
@@ -364,7 +373,7 @@ export function createStrip(canvas, tip, ui, on) {
     moved = false;
     hideTip();
     if (pointers.size === 1) {
-      const mode = e.offsetY < AXIS_TOP && ui.dragMode === "select" ? "select" : "pan";
+      const mode = e.offsetY < axisTop && ui.dragMode === "select" ? "select" : "pan";
       drag = { x: e.offsetX, a, b, mode, hz: hzAt(e.offsetX) };
       saved = { sel: ui.sel, range: ui.range };
     } else if (pointers.size === 2) {
@@ -405,7 +414,7 @@ export function createStrip(canvas, tip, ui, on) {
       }
     }
     if (e.pointerType === "mouse" && !pointers.size) {
-      canvas.style.cursor = e.offsetY >= AXIS_TOP || ui.dragMode === "pan" ? "grab" : "";
+      canvas.style.cursor = e.offsetY >= axisTop || ui.dragMode === "pan" ? "grab" : "";
       hover = hzAt(e.offsetX);
       paint();
       showTip(e.offsetX, e.offsetY);
@@ -479,6 +488,7 @@ export function createStrip(canvas, tip, ui, on) {
   return {
     refresh: renderBase,   // after data, licence or drag mode changes
     retheme() { readColours(); renderBase(); },
+    setLanes() { layout(); resize(); },   // after ui.lanes changes
     paint,                 // after the selection changes
     showRange,
     showAll: () => setView(LOG_MIN, LOG_MAX),

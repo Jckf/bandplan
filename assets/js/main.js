@@ -9,10 +9,20 @@ import { renderDetail, renderError } from "./detail.js";
 
 const $ = (id) => document.getElementById(id);
 
+const DEFAULT_LANES = ["norway", "regulation", "plan"];
+
+function savedLanes() {
+  let saved = null;
+  try { saved = localStorage.getItem("lanes"); } catch (e) { /* private mode */ }
+  const keys = saved == null ? DEFAULT_LANES : saved.split(",").filter((k) => LANES.some((l) => l.key === k));
+  return new Set(keys);
+}
+
 const ui = {
   sel: null,       // selected frequency in Hz
   range: null,     // or a selected range { lo, hi }
   licence: "full",
+  lanes: savedLanes(),   // which lanes the spectrum shows
   dragMode: window.matchMedia("(pointer: coarse)").matches ? "pan" : "select",
 };
 
@@ -124,6 +134,17 @@ document.querySelectorAll('input[name="theme"]').forEach((r) => {
   r.addEventListener("change", () => setTheme(r.value, true));
 });
 
+// One switch per lane. The choice is remembered.
+function renderLanePicker() {
+  $("lanes").insertAdjacentHTML("beforeend", LANES.map((l) =>
+    `<label title="${l.what}"><input type="checkbox" value="${l.key}"${ui.lanes.has(l.key) ? " checked" : ""}><span>${l.label}</span></label>`).join(""));
+  $("lanes").addEventListener("change", (e) => {
+    if (e.target.checked) ui.lanes.add(e.target.value); else ui.lanes.delete(e.target.value);
+    try { localStorage.setItem("lanes", [...ui.lanes].join(",")); } catch (err) { /* private mode */ }
+    strip.setLanes();
+  });
+}
+
 $("bands").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (b) selectBand(model.bands[+b.dataset.i]);
@@ -140,6 +161,7 @@ window.addEventListener("hashchange", fromHash);
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
+renderLanePicker();
 renderLegend();
 renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
 load("data/bandplan.json").then(() => {
