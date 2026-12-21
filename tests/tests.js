@@ -1,5 +1,5 @@
-// Checks of the logic that decides what the page says. Open tests/index.html
-// from a local web server. The result is also left in window.testResults.
+// Checks of the logic that decides what the page says, and of the page itself
+// in a frame. Open tests/index.html from a local web server. The result is also left in window.testResults.
 
 import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals } from "../assets/js/model.js";
 import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
@@ -91,6 +91,56 @@ check("ITU names do not overlap", MARKERS.find((m) => m.key === "itu").levels, 1
 check("waveguide bands need two levels", MARKERS.find((m) => m.key === "waveguide").levels, 2);
 check("every allocation level has a lane", ["itu_region1", "eca", "norway"].every((k) => LANES.some((l) => l.key === k)), true);
 check("27 amateur bands", model.bands.length, 27);
+
+// The page itself, in a frame: what the checks above cannot see, such as text
+// drawn on the canvas, styles that went missing and controls that stopped working.
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+async function until(test, ms = 5000) {
+  for (let t = 0; t < ms && !test(); t += 50) await sleep(50);
+  return !!test();
+}
+const frame = document.createElement("iframe");
+frame.title = "The page under test";
+frame.style.cssText = "display:block;width:1400px;height:800px;border:1px solid #ccc;margin-top:2rem";
+const theme = localStorage.getItem("theme");
+frame.src = "../index.html#2m";
+document.body.append(frame);
+await new Promise((resolve) => frame.addEventListener("load", resolve));
+const win = frame.contentWindow, doc = win.document;
+const $ = (sel) => doc.querySelector(sel);
+const drawn = new Set();
+const fillText = win.CanvasRenderingContext2D.prototype.fillText;
+win.CanvasRenderingContext2D.prototype.fillText = function (text, ...rest) { drawn.add(String(text)); return fillText.call(this, text, ...rest); };
+
+check("page: answers for the band in the address", await until(() => $("#verdict .answer")) && $("#verdict .answer").textContent, "Du kan sende i hele området");
+await sleep(700);   // the animated zoom
+win.dispatchEvent(new win.Event("resize"));
+doc.dispatchEvent(new win.Event("themechange"));   // redraws the canvas
+check("page: power and status on the Amatør lane", drawn.has("300 W, primær"), true);
+check("page: band name under the scale", drawn.has("2 m"), true);
+check("page: no code or broken values in canvas text", [...drawn].filter((t) => /\bv\.\w|undefined|NaN|\[object/.test(t)), []);
+check("page: plan wording is Norwegian", [...drawn].filter((t) => /all modes?|narrow band/i.test(t)), []);
+check("page: tooltip floats over the spectrum", win.getComputedStyle($("#tip")).position, "absolute");
+check("page: reload button is styled as a link", win.getComputedStyle($("#reload")).textDecorationLine, "underline");
+check("page: 27 band shortcuts reachable", [doc.querySelectorAll("#bands button").length, win.getComputedStyle($("#bands")).display !== "none"], [27, true]);
+
+$("#theme input[value=dark]").click();
+check("page: dark appearance", doc.documentElement.dataset.theme, "dark");
+$("#theme input[value=light]").click();
+check("page: light appearance", doc.documentElement.dataset.theme, "light");
+if (theme) localStorage.setItem("theme", theme); else localStorage.removeItem("theme");
+
+$("#view-toggle").click();
+check("page: side panel opens with a row per lane and name source", [$("#panel").hidden, doc.querySelectorAll("#panel .pick input").length], [false, LANES.length + MARKERS.length]);
+doc.dispatchEvent(new win.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+check("page: Escape closes the side panel", [$("#panel").hidden, $("main").inert], [true, false]);
+
+// Two quick presses on + zoom two steps, also while the first is still animating.
+const span = () => { const m = $("#strip").getAttribute("aria-label").match(/viser ([\d,]+) MHz til ([\d,]+) MHz/); return m ? parseFloat(m[2].replace(",", ".")) - parseFloat(m[1].replace(",", ".")) : NaN; };
+const before = span();
+$("#zoom-in").click(); $("#zoom-in").click();
+await sleep(900);
+check("page: two quick zoom steps", Math.round((before / span()) * 10) / 10, 4);
 
 const failed = results.filter((r) => !r.ok);
 document.getElementById("summary").textContent = failed.length ? `${failed.length} of ${results.length} failed` : `All ${results.length} passed`;
