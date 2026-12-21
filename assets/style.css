@@ -430,7 +430,9 @@ ul.plain li { margin: 0.2rem 0; }
 }
 
 @media (min-width: 861px) {
-  .bands { display: none; }
+  /* Wide screens have the band names under the scale. The shortcuts stay for
+     keyboards and screen readers, and show while one of them has the focus. */
+  .bands:not(:focus-within) { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
