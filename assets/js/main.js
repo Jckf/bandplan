@@ -199,7 +199,14 @@ window.addEventListener("popstate", fromAddress);
 
 // The service worker serves the saved copy first and fetches a fresh one
 // behind it. When the fresh one differs it says so, and we offer a reload.
-if ("serviceWorker" in navigator) {
+// Not on a local preview: there the saved copy would lag one reload behind the
+// files being edited, so any worker and its cache are removed instead. Add
+// ?sw to the address to try the worker locally.
+const local = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) && !new URLSearchParams(location.search).has("sw");
+if ("serviceWorker" in navigator && local) {
+  navigator.serviceWorker.getRegistrations().then((all) => all.forEach((r) => r.unregister())).catch(() => {});
+  if ("caches" in window) caches.keys().then((keys) => keys.forEach((k) => caches.delete(k))).catch(() => {});
+} else if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
   navigator.serviceWorker.addEventListener("message", (e) => {
     if (e.data && e.data.type === "updated") $("update").hidden = false;
