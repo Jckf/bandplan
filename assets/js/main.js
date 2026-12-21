@@ -1,0 +1,150 @@
+// Page wiring: lookup box, licence and drag-mode switches, band shortcuts,
+// legend, footer and the address bar.
+
+import { num, fmtDate } from "./format.js";
+import { model, load, parseQuery, segFor, rulesAt, bandAt, bandHash } from "./model.js";
+import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR } from "./palette.js";
+import { createStrip } from "./strip.js";
+import { renderDetail, renderError } from "./detail.js";
+
+const $ = (id) => document.getElementById(id);
+
+const ui = {
+  sel: null,       // selected frequency in Hz
+  range: null,     // or a selected range { lo, hi }
+  licence: "full",
+  dragMode: window.matchMedia("(pointer: coarse)").matches ? "pan" : "select",
+};
+
+const strip = createStrip($("strip"), $("tip"), ui, {
+  freq: (hz) => selectFreq(hz, false),
+  range: (lo, hi, bandName) => selectRange(lo, hi, false, bandName),
+});
+
+const narrow = () => window.matchMedia("(max-width: 860px)").matches;
+
+function update(hash, fromLookup) {
+  if (location.hash !== hash) history.replaceState(null, "", hash);
+  renderBands();
+  strip.paint();
+  renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
+  if (fromLookup && narrow()) $("verdict").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function selectFreq(hz, fromLookup) {
+  ui.sel = hz; ui.range = null;
+  update(`#${num(hz / 1e6)}`, fromLookup);
+}
+
+function selectRange(lo, hi, fromLookup, bandName) {
+  ui.sel = null; ui.range = { lo, hi };
+  update(bandName ? `#${bandHash(bandName)}` : `#${num(lo / 1e6)}-${num(hi / 1e6)}`, fromLookup);
+}
+
+function selectBand(band) {
+  strip.showRange(band.lower_hz, band.upper_hz);
+  selectRange(band.lower_hz, band.upper_hz, true, band.name);
+}
+
+// Zoom to the amateur band around a frequency, or to its surroundings.
+function showAround(hz) {
+  const band = bandAt(hz), seg = segFor(hz);
+  if (band && rulesAt(seg).length) return strip.showRange(band.lower_hz, band.upper_hz);
+  strip.showRange(Math.max(seg.lower_hz, hz * 0.9), Math.min(seg.upper_hz, hz * 1.1));
+}
+
+function go(text, fromHash) {
+  const q = parseQuery(text);
+  const err = $("lookup-error");
+  if (!q) {
+    if (!fromHash) {
+      err.textContent = "Skriv en frekvens som 145,500 (MHz), 7074 kHz eller 10 GHz, et område som 144-146, eller et bånd som 2 m.";
+      err.hidden = false;
+    }
+    return;
+  }
+  err.hidden = true;
+  if (q.band) selectBand(q.band);
+  else if (q.range) { strip.showRange(...q.range); selectRange(...q.range, true); }
+  else { selectFreq(q.hz, true); showAround(q.hz); }
+}
+
+function renderBands() {
+  const inBand = (b) => (ui.range ? ui.range.lo >= b.lower_hz && ui.range.hi <= b.upper_hz
+    : ui.sel != null && ui.sel >= b.lower_hz && ui.sel <= b.upper_hz);
+  $("bands").innerHTML = model.bands.map((b, i) => {
+    const locked = ui.licence === "limited" && !b.limited;
+    return `<button type="button" data-i="${i}" aria-pressed="${inBand(b)}"${locked ? ' class="locked" title="Krever full lisens"' : ""}>${b.name}</button>`;
+  }).join("");
+}
+
+function renderLegend() {
+  const sw = (c, extra = "") => `<i style="background:${c};${extra}"></i>`;
+  const hatch = "background-image:repeating-linear-gradient(135deg,rgba(15,42,51,.75) 0 2px,transparent 2px 5px)";
+  const items = (groups) => Object.values(groups).map(([n, c]) => `<li>${sw(c)}${n}</li>`).join("");
+  $("legend").innerHTML = `
+    <div><h2>Lagene</h2><ul class="lanes">${LANES.map((l) => `<li><b>${l.label}</b><span>${l.what}</span></li>`).join("")}</ul></div>
+    <div><h2>Tjenester i ITU, CEPT og Nkom</h2><ul>${items(SERVICE_GROUPS)}
+      <li class="gap">${sw("#9aa7a0")}Primær</li><li>${sw("#9aa7a0", hatch)}Sekundær</li></ul></div>
+    <div><h2>Båndplan</h2><ul>${items(PLAN_GROUPS)}</ul>
+      <h2 class="more">Fribruk</h2><ul><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul></div>`;
+}
+
+function renderSources() {
+  const s = model.sources;
+  $("data-age").textContent = `Nkoms frekvensplan er sist oppdatert ${fmtDate(s.nkom.table_updated)}. `
+    + `Tabellene er hentet ${fmtDate(s.nkom.retrieved)}, forskriften om radioamatørvirksomhet er lest ${fmtDate(s.regulation.retrieved)} og fribruksforskriften ${fmtDate(s.licence_exempt.retrieved)}. `
+    + "Båndplanenes utgaver står i detaljene for hver frekvens.";
+}
+
+$("lookup").addEventListener("submit", (e) => { e.preventDefault(); go($("freq").value, false); });
+
+document.querySelectorAll('input[name="licence"]').forEach((r) => r.addEventListener("change", () => {
+  ui.licence = r.value;
+  renderBands();
+  strip.refresh();
+  renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
+}));
+
+document.querySelectorAll('input[name="drag"]').forEach((r) => {
+  r.checked = r.value === ui.dragMode;
+  r.addEventListener("change", () => { ui.dragMode = r.value; strip.setDragMode(r.value); });
+});
+strip.setDragMode(ui.dragMode);
+
+// Light or dark. The choice is set before first paint by the script in index.html.
+function setTheme(theme, remember) {
+  document.documentElement.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#06141a" : "#0f2a33";
+  if (remember) { try { localStorage.setItem("theme", theme); } catch (e) { /* private mode */ } }
+  strip.retheme();
+}
+document.querySelectorAll('input[name="theme"]').forEach((r) => {
+  r.checked = r.value === document.documentElement.dataset.theme;
+  r.addEventListener("change", () => setTheme(r.value, true));
+});
+
+$("bands").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (b) selectBand(model.bands[+b.dataset.i]);
+});
+
+$("zoom-in").addEventListener("click", () => strip.zoomBy(0.5));
+$("zoom-out").addEventListener("click", () => strip.zoomBy(2));
+$("zoom-all").addEventListener("click", () => strip.showAll());
+$("pan-left").addEventListener("click", () => strip.panBy(-0.25));
+$("pan-right").addEventListener("click", () => strip.panBy(0.25));
+
+const fromHash = () => { if (location.hash.length > 1) go(decodeURIComponent(location.hash.slice(1)), true); };
+window.addEventListener("hashchange", fromHash);
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+renderLegend();
+renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
+load("data/bandplan.json").then(() => {
+  renderBands();
+  renderSources();
+  strip.refresh();
+  fromHash();
+}, () => renderError($("detail")));

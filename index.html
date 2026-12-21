@@ -3,10 +3,103 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Båndplan</title>
+  <title>Båndplan – frekvensbruk i Norge</title>
+  <meta name="description" content="Norsk båndplan for radioamatører: hvor du kan sende, med hvilken effekt, og hvem du deler båndet med.">
+  <meta name="theme-color" content="#0f2a33">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <h1>Båndplan</h1>
-  <p>Kommer snart.</p>
+  <header class="top">
+    <div class="brand">
+      <h1>Båndplan</h1>
+      <p>Frekvensbruk i Norge, fra 3 kHz til 3000 GHz</p>
+    </div>
+    <form class="lookup" id="lookup" autocomplete="off">
+      <label for="freq">Kan jeg sende her?</label>
+      <div class="lookup-row">
+        <input id="freq" name="freq" type="text" placeholder="145,500, 7074 kHz, 144-146 eller 2 m" spellcheck="false" aria-describedby="lookup-error">
+        <button type="submit">Slå opp</button>
+      </div>
+      <p class="lookup-error" id="lookup-error" role="alert" hidden></p>
+    </form>
+    <fieldset class="switch">
+      <legend>Lisens</legend>
+      <label><input type="radio" name="licence" value="full" checked><span>Full</span></label>
+      <label><input type="radio" name="licence" value="limited"><span>Begrenset</span></label>
+    </fieldset>
+    <fieldset class="switch">
+      <legend>Utseende</legend>
+      <label><input type="radio" name="theme" value="light"><span>Lyst</span></label>
+      <label><input type="radio" name="theme" value="dark"><span>Mørkt</span></label>
+    </fieldset>
+  </header>
+
+  <nav class="bands" id="bands" aria-label="Amatørbånd"></nav>
+
+  <noscript><p class="noscript">Denne siden trenger JavaScript for å vise båndplanen.</p></noscript>
+
+  <section class="dial" aria-label="Frekvensspekteret">
+    <div class="dial-tools">
+      <button type="button" id="pan-left" aria-label="Flytt mot lavere frekvenser">←</button>
+      <button type="button" id="pan-right" aria-label="Flytt mot høyere frekvenser">→</button>
+      <button type="button" id="zoom-out" aria-label="Zoom ut">−</button>
+      <button type="button" id="zoom-in" aria-label="Zoom inn">+</button>
+      <button type="button" id="zoom-all">Hele spekteret</button>
+      <fieldset class="switch small">
+        <legend>Dra i spekteret for å</legend>
+        <label><input type="radio" name="drag" value="select"><span>velge område</span></label>
+        <label><input type="radio" name="drag" value="pan"><span>flytte</span></label>
+      </fieldset>
+    </div>
+    <div class="strip-wrap">
+      <canvas id="strip" tabindex="0" role="application" aria-label="Frekvensspekteret" aria-describedby="strip-help"></canvas>
+      <div id="tip" class="tip" hidden></div>
+    </div>
+    <p id="strip-help" class="help">Klikk for å velge en frekvens. Rull eller knip for å zoome. Med tastaturet: piltastene flytter den valgte frekvensen, Shift og piltast flytter utsnittet, pluss og minus zoomer.</p>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <main>
+    <div class="verdict" id="verdict" aria-live="polite"></div>
+    <div class="detail" id="detail"></div>
+  </main>
+
+  <section class="rules" aria-labelledby="rules-h">
+    <h2 id="rules-h">Andre regler som gjelder</h2>
+    <p>Siden viser hvor du kan sende. Disse reglene gjelder i tillegg, og de er ikke gjengitt her.</p>
+    <dl>
+      <div><dt>All frekvensbruk krever tillatelse</dt>
+        <dd><a href="https://lovdata.no/dokument/NL/lov/2024-12-13-76">Ekomloven</a> § 11-2 sier at frekvenser ikke skal tas i bruk uten tillatelse. Amatørlisensen og fribruksforskriften er slike tillatelser. Alt annet krever <a href="https://nkom.no/frekvenser-og-elektronisk-utstyr/tillatelse-til-a-bruke-frekvenser/frekvenstillatelser">frekvenstillatelse fra Nkom</a>.</dd></div>
+      <div><dt>Besøkende radioamatører</dt>
+        <dd>NRRL opplyser at Norge følger CEPT T/R 61-01. Med en lisens som regnes som CEPT-lisens kan du sende i inntil tre måneder med LA/ foran eget kallesignal, eller JW/ på Svalbard. CEPT Novice-lisensen gjelder ikke i Norge. Se <a href="https://nrrl.no/infomation-to-visiting-radio-amateurs/" lang="en">NRRLs informasjon til besøkende</a> og <a href="https://nkom.no/frekvenser-og-elektronisk-utstyr/radioamator">Nkoms side for radioamatører</a>.</dd></div>
+      <div><dt>Svalbard, Jan Mayen og Antarktis</dt>
+        <dd>Norske amatører bruker prefiks JW på Svalbard og Bjørnøya, JX på Jan Mayen og 3Y på Bouvetøya, Peter I Øy og i Antarktis (forskriften § 4). Innenfor 20 km fra Ny-Ålesund gjelder verken amatørforskriften eller fribruksforskriften for 2–32 GHz.</dd></div>
+      <div><dt>Krav til utstyret</dt>
+        <dd>Utstyr som selges skal oppfylle <a href="https://lovdata.no/dokument/SF/forskrift/2016-04-15-377">forskrift om EØS-krav til radioutstyr</a>. Byggesett og utstyr som radioamatører bygger selv er unntatt.</dd></div>
+      <div><dt>Antenner og master</dt>
+        <dd><a href="https://lovdata.no/dokument/SF/forskrift/2010-03-26-488">Byggesaksforskriften</a> § 4-1 unntar antennesystem med høyde inntil 5,0 m fra søknadsplikt. Høyere master må du søke kommunen om, og reguleringsplanen kan være strengere. Svært høye master kan også falle inn under <a href="https://lovdata.no/dokument/SF/forskrift/2014-07-15-980">reglene om luftfartshinder</a>.</dd></div>
+      <div><dt>Stråling fra antenner</dt>
+        <dd><a href="https://lovdata.no/dokument/SF/forskrift/2016-12-16-1659">Strålevernforskriften</a> setter grenser for hvor sterke felt mennesker kan utsettes for. Det er særlig aktuelt ved høy effekt og antenner nær folk.</dd></div>
+    </dl>
+  </section>
+
+  <footer class="foot">
+    <p>Forskriftene er det som gjelder. Båndplanene er veiledende, og siden kan inneholde feil. Kontroller mot kildene før du sender.</p>
+    <p>Kilder: <a href="https://lovdata.no/dokument/SF/forskrift/2026-03-23-465">forskrift om radioamatørvirksomhet</a> (Lovdata), <a href="https://lovdata.no/dokument/SF/forskrift/2012-01-19-77">fribruksforskriften</a> (Lovdata), <a href="https://frekvens.nkom.no/#/main">Nkoms frekvensportal</a>, <a href="https://efis.cept.org/sitecontent.jsp?sitecontent=ecatable">CEPTs europeiske frekvenstabell</a>, <a href="https://nrrl.no/tema/bandplaner/">NRRLs båndplaner</a> og <a href="https://www.iaru-r1.org/reference/band-plans/">IARU Region 1</a>.</p>
+    <p id="data-age"></p>
+  </footer>
+
+  <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>

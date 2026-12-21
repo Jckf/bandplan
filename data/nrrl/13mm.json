@@ -1,0 +1,79 @@
+{
+ "source": {
+  "publisher": "NRRL",
+  "title": "Norsk båndplan 13mm (24,0 – 24,25 GHz)",
+  "edition": "Oppdatert pr aug 2017",
+  "pdf_created": "2019-04-10",
+  "pdf_modified": "2026-03-25",
+  "url": "https://nrrl.no/wp-content/uploads/13mm.pdf",
+  "index_url": "https://nrrl.no/tema/bandplaner/",
+  "retrieved": "2026-12-21",
+  "copyright": "2018 © NRRL v/ VHF-manager",
+  "status_line": "Primær og sekundær status – Max 100W"
+ },
+ "bands": [
+  {
+   "band": "13 mm",
+   "lower_hz": 24000000000,
+   "upper_hz": 24250000000,
+   "segments": [
+    {
+     "lower_hz": 24000000000,
+     "upper_hz": 24048000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "24,025 Bredbånds aktivitetssenter"
+     ]
+    },
+    {
+     "lower_hz": 24048000000,
+     "upper_hz": 24048800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "24,0482 Smalbånds aktivitetssenter",
+      "Satellitt tjenester / Smalbånds",
+      "24,04875 – 24,04880 Lokale radiofyr (max 10W ERP)"
+     ]
+    },
+    {
+     "lower_hz": 24048800000,
+     "upper_hz": 24048995000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Radiofyr"
+     ]
+    },
+    {
+     "lower_hz": 24049000000,
+     "upper_hz": 24050000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Satellitt tjenester og smalbånds modulasjonstyper"
+     ]
+    },
+    {
+     "lower_hz": 24050000000,
+     "upper_hz": 24250000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": []
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "notes": [
+  "I båndet mellom 24,0-24,05 GHz har vi primær status, mens vi mellom 24,05 og 24,25 GHz har sekundær status",
+  "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende.",
+  "Per 2026-03-25, rettet betegnelse for frekvens fra MHz til GHz"
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "source": {
+  "publisher": "NRRL",
+  "title": "Norsk båndplan 2m (144 – 146 MHz)",
+  "edition": "Oppdatert pr jan 2019",
+  "pdf_created": "2019-04-10",
+  "url": "https://nrrl.no/wp-content/uploads/2m.pdf",
+  "index_url": "https://nrrl.no/tema/bandplaner/",
+  "retrieved": "2026-12-21",
+  "copyright": "2018 © NRRL v/ VHF-manager",
+  "status_line": "Primær status – Max 300W"
+ },
+ "bands": [
+  {
+   "band": "2 m",
+   "lower_hz": 144000000,
+   "upper_hz": 146000000,
+   "segments": [
+    {
+     "lower_hz": 144000000,
+     "upper_hz": 144025000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Satellitt (kun downlink)"
+     ]
+    },
+    {
+     "lower_hz": 144025000,
+     "upper_hz": 144105000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/EME",
+     "usage": [
+      "144.0500 Aktivitetssenter",
+      "144.1000 Random MS telegrafi"
+     ]
+    },
+    {
+     "lower_hz": 144105000,
+     "upper_hz": 144165000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/MGM",
+     "usage": [
+      "144.1100 – 144.1600 EME MGM"
+     ]
+    },
+    {
+     "lower_hz": 144165000,
+     "upper_hz": 144400000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/SSB/MGM",
+     "usage": [
+      "144,1700 Alternativ MGM kallefrekvens",
+      "144,1950 – 144,2050 Random MS SSB",
+      "144,3000 SSB kallefrekvens / aktivitetssenter"
+     ]
+    },
+    {
+     "lower_hz": 144400000,
+     "upper_hz": 144490000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/MGM",
+     "usage": [
+      "Eksklusivt segment for Radiofyr"
+     ]
+    },
+    {
+     "lower_hz": 144491000,
+     "upper_hz": 144493000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "EMGM",
+     "usage": [
+      "Eksperimentell MGM"
+     ]
+    },
+    {
+     "lower_hz": 144500000,
+     "upper_hz": 144794000,
+     "max_bandwidth_hz": 20000,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "144,5000 Bilde aktivitetssenter (SSTV/Fax …)",
+      "144,6000 Data aktivitetssenter (MGM, RTTY …)",
+      "144,6375 – 144,6875 Norsk Crossband (se egen kanalplan)",
+      "144,7500 ATV Talkback"
+     ]
+    },
+    {
+     "lower_hz": 144794000,
+     "upper_hz": 144962500,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "MGM/Digital kommunikasjon",
+     "usage": [
+      "144,8000 APRS",
+      "144,8125 DV Internet Voice GW",
+      "144,8250 APRS Sekundær",
+      "144,8375 / 144,8500 / 144,8625 DV Internet Voice GW",
+      "144,9250 / 144,9500 Winlink"
+     ]
+    },
+    {
+     "lower_hz": 144975000,
+     "upper_hz": 145194000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/DV",
+     "usage": [
+      "Eksklusivt for Repeater Rx 12,5 kHz kanalseparasjon"
+     ]
+    },
+    {
+     "lower_hz": 145194000,
+     "upper_hz": 145206000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/DV",
+     "usage": [
+      "Space kommunikasjon"
+     ]
+    },
+    {
+     "lower_hz": 145206000,
+     "upper_hz": 145562500,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/DV",
+     "usage": [
+      "145,2125-145,5625 Simplex 12,5 kHz kanalavstand",
+      "145,2375 FM Internet Gateway",
+      "145,2875 FM Internet Gateway",
+      "145,3000 Nødsamband",
+      "145,3375 FM Internet Gateway",
+      "145.3750 DV kallefrekvens",
+      "145,5000 FM kallefrekvens",
+      "145,5125 – 145,5625 FM Simplex 12,5 kHz"
+     ]
+    },
+    {
+     "lower_hz": 145575000,
+     "upper_hz": 145793500,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/DV",
+     "usage": [
+      "Eksklusivt for Repeater Tx 12,5 kHz kanalseparasjon"
+     ]
+    },
+    {
+     "lower_hz": 145794000,
+     "upper_hz": 145806000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/DV",
+     "usage": [
+      "Space kommunikasjon"
+     ]
+    },
+    {
+     "lower_hz": 145806000,
+     "upper_hz": 146000000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Eksklusivt segment for satellitt"
+     ]
+    }
+   ],
+   "notes": [
+    "Transcription note: the source prints \"144,6375 – 145,6875 Norsk Crossband\"; corrected to 144,6875, matching the crossband channel plan (X1–X5)."
+   ]
+  }
+ ],
+ "notes": [
+  "DV=Digital Voice, GW=Gateway, MGM=Machine Generated Mode, EMGM=Experimental MGM",
+  "1000W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending",
+  "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende."
+ ]
+}

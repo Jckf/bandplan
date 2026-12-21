@@ -1,0 +1,534 @@
+{
+ "source": {
+  "publisher": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+  "title": "Forskrift om radioamatørvirksomhet",
+  "id": "FOR-2026-03-23-465",
+  "in_force": "2026-03-23",
+  "replaces": "FOR-2009-11-05-1340 (forskrift om radioamatørlisens)",
+  "url": "https://lovdata.no/dokument/SF/forskrift/2026-03-23-465",
+  "eli": "https://lovdata.no/eli/forskrift/2026/03/23/465",
+  "retrieved": "2026-12-21"
+ },
+ "definitions": {
+  "utgangseffekt fra sender": "Den maksimale gjennomsnittsverdien av omhyllingskurven til det modulerte radiosignalet målt over en periode av radiosignalet (PEP), målt der antennen er tilkoblet senderens siste trinn. (§ 3 i)",
+  "e.i.r.p.": "Produktet av den effekt som sendes til antennen og antenneforsterkningen i en gitt retning relativ til en isotropisk antenne (absolutt eller isotropisk forsterkning). (§ 3 h)",
+  "primær/sekundær": "Radiotjenester med primær status har samme rettigheter i samme frekvensbånd. Radiotjenester med sekundær status skal ikke forstyrre radiotjenester med primær status og må akseptere forstyrrelser fra slike. (§§ 5 og 5a)"
+ },
+ "general_rules": [
+  {
+   "section": "§ 2",
+   "text": "Forskriften gjelder ikke frekvensområdet 2 GHz–32 GHz i det geografiske området innenfor en radius av 20 km fra Ny-Ålesund sentrum."
+  },
+  {
+   "section": "§ 7",
+   "text": "Bruk av frekvenser angitt i §§ 5 og 5a, er ikke tillatt fra luftfartøy uten fører om bord, herunder droner og modellfly. Sending er likevel tillatt ved organisert krise- og redningssamband, herunder organisert opplæring og trening til dette. Sending av telemetridata (herunder trykk, temperatur og posisjon) er også tillatt for eksperimentering og forsøk, forutsatt at maksimal utstrålt effekt ikke overstiger 100 mW e.i.r.p."
+  },
+  {
+   "section": "§ 7",
+   "text": "Dersom bruk av frekvenser avsatt til radioamatørvirksomhet, forårsaker forstyrrelser skal utgangseffekten reduseres til maksimalt 100 watt."
+  },
+  {
+   "section": "§ 7",
+   "text": "Sendinger på frekvenser for radioamatørvirksomhet bør være i samsvar med nasjonale og internasjonale retningslinjer og båndplaner utarbeidet av radioamatørenes interesseorganisasjoner."
+  },
+  {
+   "section": "§ 8",
+   "text": "Bruk av kryptert samband er ikke tillatt. Ved digital kommunikasjon skal det brukes allment tilgjengelige protokoller. Innholdet i meldinger skal kunne leses av allment tilgjengelige programmer. Kryptering av sensitive opplysninger ved innenlands samband tillates likevel ved organisert krise- og redningssamband samt ved organisert trening til dette."
+  }
+ ],
+ "licence_classes": {
+  "limited": {
+   "name": "Begrenset lisens (kun gyldig i Norge)",
+   "section": "§ 5",
+   "bands": [
+    {
+     "lower_hz": 3500000,
+     "upper_hz": 3800000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 7000000,
+     "upper_hz": 7200000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 14000000,
+     "upper_hz": 14350000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 18068000,
+     "upper_hz": 18168000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 21000000,
+     "upper_hz": 21450000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 28000000,
+     "upper_hz": 29700000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 50000000,
+     "upper_hz": 52000000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 144000000,
+     "upper_hz": 146000000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 432000000,
+     "upper_hz": 438000000,
+     "status": "primary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 30000,
+     "conditions": [
+      "Båndbredde 200 kHz er tillatt i frekvensområdet 433,6–434,0 MHz"
+     ]
+    },
+    {
+     "lower_hz": 2300000000,
+     "upper_hz": 2450000000,
+     "status": "secondary",
+     "max_power_w": 5,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 20000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 10250000000,
+     "upper_hz": 10500000000,
+     "status": "secondary",
+     "max_power_w": 1,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    }
+   ]
+  },
+  "full": {
+   "name": "Full lisens (HAREC klasse A)",
+   "section": "§ 5a",
+   "bands": [
+    {
+     "lower_hz": 135700,
+     "upper_hz": 137800,
+     "status": "secondary",
+     "max_power_w": 200,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 1000,
+     "conditions": [
+      "Maksimal tillatt utstrålt effekt er 1 W e.i.r.p."
+     ],
+     "max_eirp_w": 1
+    },
+    {
+     "lower_hz": 472000,
+     "upper_hz": 479000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 1000,
+     "conditions": [
+      "Maksimal tillatt utstrålt effekt er 1 W e.i.r.p."
+     ],
+     "max_eirp_w": 1
+    },
+    {
+     "lower_hz": 1810000,
+     "upper_hz": 1850000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 1850000,
+     "upper_hz": 2000000,
+     "status": "secondary",
+     "max_power_w": 10,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": [
+      "Gjennomsnittlig sendeeffekt skal ikke overstige 10 W, uavhengig av modulasjonstype."
+     ]
+    },
+    {
+     "lower_hz": 3500000,
+     "upper_hz": 3800000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 5260000,
+     "upper_hz": 5410000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 7000000,
+     "upper_hz": 7200000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 10100000,
+     "upper_hz": 10150000,
+     "status": "secondary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 1000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 14000000,
+     "upper_hz": 14350000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 18068000,
+     "upper_hz": 18168000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 21000000,
+     "upper_hz": 21450000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 24740000,
+     "upper_hz": 24890000,
+     "status": "secondary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 24890000,
+     "upper_hz": 24990000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 6000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 28000000,
+     "upper_hz": 29700000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 50000000,
+     "upper_hz": 52000000,
+     "status": "primary",
+     "max_power_w": 1000,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 69900000,
+     "upper_hz": 70500000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000,
+     "conditions": [
+      "1000 W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending."
+     ],
+     "max_power_eme_ms_w": 1000
+    },
+    {
+     "lower_hz": 144000000,
+     "upper_hz": 146000000,
+     "status": "primary",
+     "max_power_w": 300,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000,
+     "conditions": [
+      "1000 W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending."
+     ],
+     "max_power_eme_ms_w": 1000
+    },
+    {
+     "lower_hz": 432000000,
+     "upper_hz": 438000000,
+     "status": "primary",
+     "max_power_w": 300,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 30000,
+     "conditions": [
+      "1000 W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending.",
+      "Båndbredde 200 kHz er tillatt i frekvensområdet 433,6–434,0 MHz"
+     ],
+     "max_power_eme_ms_w": 1000
+    },
+    {
+     "lower_hz": 1240000000,
+     "upper_hz": 1300000000,
+     "status": "secondary",
+     "max_power_w": 300,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 20000000,
+     "conditions": [
+      "Allokeringen gjelder til og med 31. desember 2027. Fra 1. januar 2028 kan kun allokeringene nedenfor benyttes.",
+      "1000 W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending."
+     ],
+     "max_power_eme_ms_w": 1000,
+     "valid_until": "2027-12-31"
+    },
+    {
+     "lower_hz": 1240000000,
+     "upper_hz": 1258000000,
+     "status": "secondary",
+     "max_power_w": 300,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 18000000,
+     "conditions": [],
+     "valid_from": "2028-01-01"
+    },
+    {
+     "lower_hz": 1258000000,
+     "upper_hz": 1296000000,
+     "status": "secondary",
+     "max_power_w": 0.02,
+     "power_reference": "e.i.r.p.",
+     "max_bandwidth_hz": 150000,
+     "conditions": [
+      "Målt som utstrålt effekt e.i.r.p.",
+      "Kommunikasjon mot satellitt er tillatt i frekvensområdet 1260-1270 MHz.",
+      "For kommunikasjon mot satellitt i frekvensområdet 1260 til 1262 MHz er tillatt utstrålt effekt avhengig av elevasjonsvinkel (Ɵ) over horisonten: 0° < Ɵ < 15°: 0,5 W e.i.r.p.; 15° ≤ Ɵ < 55°: 50 W e.i.r.p.; 55° ≤ Ɵ < 90°: 478 W e.i.r.p.",
+      "I frekvensområdet 1258–1300 MHz og med en båndbredde større enn 150 kHz, inkludert amatør-TV (ATV), er maksimal tillatt utstrålt effekt 0,02 W/1 MHz e.i.r.p."
+     ],
+     "valid_from": "2028-01-01"
+    },
+    {
+     "lower_hz": 1296000000,
+     "upper_hz": 1298000000,
+     "status": "secondary",
+     "max_power_w": 50,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 150000,
+     "conditions": [
+      "I frekvensområdet 1258–1300 MHz og med en båndbredde større enn 150 kHz, inkludert amatør-TV (ATV), er maksimal tillatt utstrålt effekt 0,02 W/1 MHz e.i.r.p."
+     ],
+     "valid_from": "2028-01-01"
+    },
+    {
+     "lower_hz": 1298000000,
+     "upper_hz": 1300000000,
+     "status": "secondary",
+     "max_power_w": 158,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 150000,
+     "conditions": [
+      "For EME tillates sendereffekt på 500 W forutsatt bruk av retningsbestemt antenne med minimum 30 dBi forsterkning og minimum elevasjonsvinkel 15° over horisonten.",
+      "I frekvensområdet 1258–1300 MHz og med en båndbredde større enn 150 kHz, inkludert amatør-TV (ATV), er maksimal tillatt utstrålt effekt 0,02 W/1 MHz e.i.r.p."
+     ],
+     "max_power_eme_w": 500,
+     "valid_from": "2028-01-01"
+    },
+    {
+     "lower_hz": 2300000000,
+     "upper_hz": 2450000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 20000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 3400000000,
+     "upper_hz": 3410000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 7000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 5650000000,
+     "upper_hz": 5850000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 20000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 10250000000,
+     "upper_hz": 10500000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 24000000000,
+     "upper_hz": 24050000000,
+     "status": "primary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 24050000000,
+     "upper_hz": 24250000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 47000000000,
+     "upper_hz": 47200000000,
+     "status": "primary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 76000000000,
+     "upper_hz": 77500000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 77500000000,
+     "upper_hz": 78000000000,
+     "status": "primary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 78000000000,
+     "upper_hz": 81000000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 122250000000,
+     "upper_hz": 123000000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 134000000000,
+     "upper_hz": 136000000000,
+     "status": "primary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 136000000000,
+     "upper_hz": 141000000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 241000000000,
+     "upper_hz": 248000000000,
+     "status": "secondary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    },
+    {
+     "lower_hz": 248000000000,
+     "upper_hz": 250000000000,
+     "status": "primary",
+     "max_power_w": 100,
+     "power_reference": "transmitter output (PEP)",
+     "max_bandwidth_hz": 50000000,
+     "conditions": []
+    }
+   ]
+  }
+ }
+}

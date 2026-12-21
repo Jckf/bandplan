@@ -1,0 +1,106 @@
+{
+  "source": {
+    "publisher": "NRRL",
+    "title": "Norsk båndplan 6m (50 – 52 MHz)",
+    "edition": "Oppdatert pr aug 2018",
+    "pdf_created": "2019-04-10",
+    "url": "https://nrrl.no/wp-content/uploads/6m.pdf",
+    "index_url": "https://nrrl.no/tema/bandplaner/",
+    "retrieved": "2026-12-21",
+    "copyright": "2018 © NRRL v/ VHF-manager",
+    "status_line": "Primær status – Max 1000W"
+  },
+  "bands": [
+    {
+      "band": "6 m",
+      "lower_hz": 50000000,
+      "upper_hz": 52000000,
+      "segments": [
+        {
+          "lower_hz": 50000000,
+          "upper_hz": 50100000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "Eksklusivt telegrafi (foruten fyrprosjektet)",
+          "usage": [
+            "50,000-50,010 Reservert fremtidig synkronisert Radiofyr prosjekt i Region 1",
+            "50,050 Fremtidig internasjonalt aktivitetssenter CW",
+            "50,090 Interkontinentalt aktivitetssenter CW"
+          ]
+        },
+        {
+          "lower_hz": 50100000,
+          "upper_hz": 50200000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "SSB/Telegrafi",
+          "usage": [
+            "Foretrukket internasjonalt",
+            "50,100-50,130 Interkontinental seksjon",
+            "50,110 Interkontinentalt aktivitetssenter",
+            "50,130-50,200 Internasjonal seksjon",
+            "50,150 Internasjonalt aktivitetssenter"
+          ]
+        },
+        {
+          "lower_hz": 50200000,
+          "upper_hz": 50300000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "SSB/Telegrafi",
+          "usage": [
+            "Generell bruk",
+            "50,285 Crossband"
+          ]
+        },
+        {
+          "lower_hz": 50300000,
+          "upper_hz": 50400000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "MGM/Smalbånd/Telegrafi",
+          "usage": [
+            "50,305 PSK aktivitetssenter",
+            "50,310-50,320 EME aktivitetssenter",
+            "50,320-50,380 MS aktivitetssenter"
+          ]
+        },
+        {
+          "lower_hz": 50400000,
+          "upper_hz": 50500000,
+          "max_bandwidth_hz": 1000,
+          "max_bandwidth_note": null,
+          "mode": "MGM/Telegrafi",
+          "usage": [
+            "Eksklusivt for Radiofyr"
+          ]
+        },
+        {
+          "lower_hz": 50500000,
+          "upper_hz": 52000000,
+          "max_bandwidth_hz": 18000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "50,510 SSTV",
+            "50,540-50,580 Simplex FM Internet Voice GW",
+            "50,550 Bilde frekvens (SSTV/FAX …)",
+            "50,600 RTTY",
+            "50,620-50,750 Digital kommunikasjon",
+            "50,630 DV Kallefrekvens",
+            "50,700 Winlink i Norge",
+            "51,210-51,390 FM/DV Repeater Rx 20kHz spacing",
+            "51,410-51,590 FM/DV Simplex",
+            "51,510 FM Kallefrekvens",
+            "51,810-51,990 FM Repeater Tx 20kHz spacing"
+          ]
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "notes": [
+    "DV=Digital Voice",
+    "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende."
+  ]
+}

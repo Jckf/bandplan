@@ -1,0 +1,123 @@
+{
+ "source": {
+  "publisher": "NRRL",
+  "title": "Norsk båndplan 6cm (5.650 – 5.850 GHz)",
+  "edition": "Oppdatert pr aug 2018",
+  "pdf_created": "2019-04-10",
+  "pdf_modified": "2026-03-25",
+  "url": "https://nrrl.no/wp-content/uploads/6cm.pdf",
+  "index_url": "https://nrrl.no/tema/bandplaner/",
+  "retrieved": "2026-12-21",
+  "copyright": "2018 © NRRL v/ VHF-manager",
+  "status_line": "Sekundær status – Max 100W"
+ },
+ "bands": [
+  {
+   "band": "6 cm",
+   "lower_hz": 5650000000,
+   "upper_hz": 5850000000,
+   "segments": [
+    {
+     "lower_hz": 5650000000,
+     "upper_hz": 5668000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Satellitt tjenester"
+     ]
+    },
+    {
+     "lower_hz": 5668000000,
+     "upper_hz": 5670000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "5668,200 Smalbånds aktivitetssenter",
+      "Uplink for satellitt"
+     ]
+    },
+    {
+     "lower_hz": 5670000000,
+     "upper_hz": 5700000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "MGM",
+     "usage": []
+    },
+    {
+     "lower_hz": 5700000000,
+     "upper_hz": 5720000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "ATV",
+     "usage": []
+    },
+    {
+     "lower_hz": 5720000000,
+     "upper_hz": 5760000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": []
+    },
+    {
+     "lower_hz": 5760000000,
+     "upper_hz": 5760800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "5760,200 Smalbånds aktivitetssenter",
+      "5760,750 – 5760,800 Lokale radiofyr"
+     ]
+    },
+    {
+     "lower_hz": 5760800000,
+     "upper_hz": 5760990000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/MGM",
+     "usage": [
+      "Kun radiofyr"
+     ]
+    },
+    {
+     "lower_hz": 5761000000,
+     "upper_hz": 5762000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": []
+    },
+    {
+     "lower_hz": 5762000000,
+     "upper_hz": 5830000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Smalbåndsapplikasjoner har prioritet"
+     ]
+    },
+    {
+     "lower_hz": 5830000000,
+     "upper_hz": 5850000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Downlink for satellitt"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "notes": [
+  "MGM=Machine Generated Mode",
+  "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende.",
+  "Per 2026-03-25, rettet betegnelse for frekvens fra MHz til GHz"
+ ]
+}

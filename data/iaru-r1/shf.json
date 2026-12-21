@@ -1,0 +1,311 @@
+{
+ "source": {
+  "publisher": "IARU Region 1",
+  "title": "IARU Region 1 SHF band plan",
+  "edition": "Effective December 2020 (VGC Novi Sad)",
+  "url": "https://www.iaru-r1.org/wp-content/uploads/2020/12/SHF-Bandplan.pdf",
+  "retrieved": "2026-12-21"
+ },
+ "bands": [
+  {
+   "band": "3400 -3475 MHz",
+   "lower_hz": 3400000000,
+   "upper_hz": 3475000000,
+   "segments": [
+    {
+     "lower_hz": 3400000000,
+     "upper_hz": 3400800000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "MGM & Telegraphy",
+     "usage": [
+      "3400.100 EME Centre of activity",
+      "3400.750 - 3400.800 Local beacons"
+     ]
+    },
+    {
+     "lower_hz": 3400800000,
+     "upper_hz": 3400995000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "MGM & Telegraphy",
+     "usage": [
+      "Beacons only"
+     ]
+    },
+    {
+     "lower_hz": 3401000000,
+     "upper_hz": 3402000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 3402000000,
+     "upper_hz": 3410000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": [
+      "sattelite downlinks"
+     ]
+    },
+    {
+     "lower_hz": 3410000000,
+     "upper_hz": 3475000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": []
+    }
+   ],
+   "notes": [
+    "Transcription note: the first row is printed in the source as '3400,000 - 340,800' (apparent typo); transcribed as 3400.000 - 3400.800 MHz."
+   ]
+  },
+  {
+   "band": "5650 - 5850 MHz",
+   "lower_hz": 5650000000,
+   "upper_hz": 5850000000,
+   "segments": [
+    {
+     "lower_hz": 5650000000,
+     "upper_hz": 5668000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "Amateur Satellite service (uplink)"
+     ]
+    },
+    {
+     "lower_hz": 5668000000,
+     "upper_hz": 5670000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "5668.200 Narrow band center of activity (a)",
+      "Amateur Satellite Service ( up-link)"
+     ]
+    },
+    {
+     "lower_hz": 5670000000,
+     "upper_hz": 5700000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "MGM",
+     "usage": []
+    },
+    {
+     "lower_hz": 5720000000,
+     "upper_hz": 5760000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 5760000000,
+     "upper_hz": 5760800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "5760.200 Narrow band center of activity",
+      "5760.750-5760.800 Local Beacon"
+     ]
+    },
+    {
+     "lower_hz": 5760800000,
+     "upper_hz": 5760990000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "MGM & Telegraphy",
+     "usage": [
+      "Beacons only"
+     ]
+    },
+    {
+     "lower_hz": 5761000000,
+     "upper_hz": 5762000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 5762000000,
+     "upper_hz": 5790000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 5790000000,
+     "upper_hz": 5850000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": [
+      "Amateur Satellite service (down link)"
+     ]
+    }
+   ],
+   "notes": [
+    "Transcription note: the source table has no row for 5700 - 5720 MHz, and the text of footnote (a) is not included in the source PDF."
+   ]
+  },
+  {
+   "band": "10 - 10,500 GHz",
+   "lower_hz": 10000000000,
+   "upper_hz": 10500000000,
+   "segments": [
+    {
+     "lower_hz": 10000000000,
+     "upper_hz": 10150000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "MGM",
+     "usage": []
+    },
+    {
+     "lower_hz": 10150000000,
+     "upper_hz": 10250000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 10250000000,
+     "upper_hz": 10350000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "MGM",
+     "usage": []
+    },
+    {
+     "lower_hz": 10350000000,
+     "upper_hz": 10368000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 10368000000,
+     "upper_hz": 10368800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "10.3682 Narrow band center of activity",
+      "10368.750-10368.800 Local Beacon"
+     ]
+    },
+    {
+     "lower_hz": 10368800000,
+     "upper_hz": 10368990000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "",
+     "usage": [
+      "Beacons only"
+     ]
+    },
+    {
+     "lower_hz": 10369000000,
+     "upper_hz": 10370000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 10370000000,
+     "upper_hz": 10450000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 10450000000,
+     "upper_hz": 10500000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "10.450-10.452 Narrow band modes in countries where 10.368-10.370 is not available",
+      "AMATEUR SATELLITE SERVICE"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "24 - 24,250 GHz",
+   "lower_hz": 24000000000,
+   "upper_hz": 24250000000,
+   "segments": [
+    {
+     "lower_hz": 24000000000,
+     "upper_hz": 24048000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "24.025 Wideband centre of activity"
+     ]
+    },
+    {
+     "lower_hz": 24048000000,
+     "upper_hz": 24048800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "24.0482 Narrow band centre of activity",
+      "AMATEUR SATELLITE SERVICE NARROW BAND MODES",
+      "24048.750-24048.800MHz Local Beacon"
+     ]
+    },
+    {
+     "lower_hz": 24048800000,
+     "upper_hz": 24048995000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "Beacons only"
+     ]
+    },
+    {
+     "lower_hz": 24049000000,
+     "upper_hz": 24050000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "Amateur Satellite service",
+      "Narrow band modes"
+     ]
+    },
+    {
+     "lower_hz": 24050000000,
+     "upper_hz": 24250000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": []
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "definitions": {},
+ "notes": []
+}

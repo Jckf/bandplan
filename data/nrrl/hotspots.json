@@ -1,0 +1,229 @@
+{
+ "source": {
+  "publisher": "NRRL",
+  "title": "Norsk kanalplan – Gateway frekvenser",
+  "edition": "Oppdatert pr sept 2024",
+  "pdf_created": "2019-04-10",
+  "pdf_modified": "2024-09-17",
+  "url": "https://nrrl.no/wp-content/uploads/ivg-1.pdf",
+  "index_url": "https://nrrl.no/tema/bandplaner/",
+  "retrieved": "2026-12-21",
+  "copyright": "2024 © NRRL v/ VHF-manager",
+  "index_label": "Båndplan hotspots"
+ },
+ "bands": [
+  {
+   "band": "2 m",
+   "section": "Simplex Internet Gateway 2m",
+   "lower_hz": 144000000,
+   "upper_hz": 146000000,
+   "segments": [],
+   "channels": [
+    {
+     "name": null,
+     "frequency_hz": 144812500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 144837500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 144850000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 144862500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 145237500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 145287500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 145337500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "70 cm",
+   "section": "Simplex Internet Gateway 70cm",
+   "lower_hz": 432000000,
+   "upper_hz": 438000000,
+   "segments": [
+    {
+     "lower_hz": 433687500,
+     "upper_hz": 433737500,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": null,
+     "usage": [
+      "433.6875 tom 433.7375: NB! Dette frekvensområdet er avsatt til Packet X.25 og skal IKKE brukes for Hotspot"
+     ]
+    }
+   ],
+   "channels": [
+    {
+     "name": null,
+     "frequency_hz": 433625000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433637500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433650000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433672500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433750000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433772500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433775000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "DV",
+     "usage": "F.eks Hotspot"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433950000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433962500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433975000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 433987500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 434012500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 434025000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 434037500,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    },
+    {
+     "name": null,
+     "frequency_hz": 434050000,
+     "shift_hz": null,
+     "input_hz": null,
+     "mode": "FM",
+     "usage": "F.eks EchoLink"
+    }
+   ],
+   "notes": [
+    "Rekkefølge i dokumentet: det reserverte området 433.6875–433.7375 står mellom kanalene 433.6725 og 433,7500."
+   ]
+  }
+ ],
+ "notes": [
+  "Se tilhørende båndplaner for flere detaljer",
+  "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende"
+ ]
+}

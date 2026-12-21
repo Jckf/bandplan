@@ -1,0 +1,95 @@
+{
+  "source": {
+    "publisher": "NRRL",
+    "title": "Norsk båndplan 4m (69,9 – 70,5 MHz)",
+    "edition": "Oppdatert pr apr 2019",
+    "pdf_created": "2019-04-10",
+    "url": "https://nrrl.no/wp-content/uploads/4m.pdf",
+    "index_url": "https://nrrl.no/tema/bandplaner/",
+    "retrieved": "2026-12-21",
+    "copyright": "2018 © NRRL v/ VHF-manager",
+    "status_line": "Sekundær status – Max 100W"
+  },
+  "bands": [
+    {
+      "band": "4 m",
+      "lower_hz": 69900000,
+      "upper_hz": 70500000,
+      "segments": [
+        {
+          "lower_hz": 69900000,
+          "upper_hz": 70000000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/SSB",
+          "usage": [
+            "Nasjonalt segment, brukes bl.a. i Danmark/OZ"
+          ]
+        },
+        {
+          "lower_hz": 70000000,
+          "upper_hz": 70090000,
+          "max_bandwidth_hz": 1000,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/MGM",
+          "usage": [
+            "Koordinerte radiofyr"
+          ]
+        },
+        {
+          "lower_hz": 70090000,
+          "upper_hz": 70100000,
+          "max_bandwidth_hz": 1000,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/MGM",
+          "usage": [
+            "Midlertidig og private Radiofyr"
+          ]
+        },
+        {
+          "lower_hz": 70100000,
+          "upper_hz": 70250000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/SSB/MGM",
+          "usage": [
+            "70,1850 Crossband aktivitetssenter",
+            "70,2000 Telegrafi/SSB kallefrekvens *)",
+            "70,2500 MS kallefrekvens *)"
+          ]
+        },
+        {
+          "lower_hz": 70250000,
+          "upper_hz": 70294000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "70,2600 AM/FM kallefrekvens",
+            "70,2700 MGM aktivitetssenter"
+          ]
+        },
+        {
+          "lower_hz": 70294000,
+          "upper_hz": 70500000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV FM kanaler 25kHz spacing",
+          "usage": [
+            "70.3125 og 70.3250 Digital kommunikasjon",
+            "70,4500 FM kallefrekvens",
+            "70,4625, 70,4750 og 70,4875 Digital kommunikasjon"
+          ]
+        }
+      ],
+      "notes": [
+        "*) Følgende PMR kanaler er fortsatt registrert i Sør-Norge (angitt frekvens er Rx – alle med 25kHz båndbredde, Tx er 10 MHz høyere): 70,0500 MHz Vestfold; 70,2000 MHz Bergen; 70,2500 MHz Stavanger; 70,3500 MHz Gjøvik; 70,4000 MHz Alnabru, Oslo"
+      ]
+    }
+  ],
+  "notes": [
+    "DV=Digital Voice, MGM=Machine Generated Mode, SSB=Single Sideband",
+    "1000W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending",
+    "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende."
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "source": {
+    "publisher": "NRRL",
+    "title": "Norsk båndplan 70cm (432 – 438 MHz)",
+    "edition": "Oppdatert pr jan 2019",
+    "pdf_created": "2019-04-10",
+    "url": "https://nrrl.no/wp-content/uploads/70cm.pdf",
+    "index_url": "https://nrrl.no/tema/bandplaner/",
+    "retrieved": "2026-12-21",
+    "copyright": "2019 © NRRL v/ VHF-manager",
+    "status_line": "Primær status – Max 300W"
+  },
+  "bands": [
+    {
+      "band": "70 cm",
+      "lower_hz": 432000000,
+      "upper_hz": 438000000,
+      "segments": [
+        {
+          "lower_hz": 432000000,
+          "upper_hz": 432025000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi",
+          "usage": [
+            "EME"
+          ]
+        },
+        {
+          "lower_hz": 432025000,
+          "upper_hz": 432100000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/MGM",
+          "usage": [
+            "432,050 CW aktivitetssenter",
+            "432,088 PSK31 aktivitetssenter"
+          ]
+        },
+        {
+          "lower_hz": 432100000,
+          "upper_hz": 432400000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/SSB/MGM",
+          "usage": [
+            "432,200 SSB aktivitetssenter",
+            "432,350 Mikrobølge talkback aktivitetssenter",
+            "432,370 FSK441 vilkårlig oppkall"
+          ]
+        },
+        {
+          "lower_hz": 432400000,
+          "upper_hz": 432490000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/MGM",
+          "usage": [
+            "Eksklusivt for Radiofyr"
+          ]
+        },
+        {
+          "lower_hz": 432491000,
+          "upper_hz": 432493000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "EMGM",
+          "usage": [
+            "Eksperimentell MGM"
+          ]
+        },
+        {
+          "lower_hz": 432500000,
+          "upper_hz": 432600000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "432,500 APRS (ny frekvens)",
+            "432,5125-432,5875 Lineær transponder Rx"
+          ]
+        },
+        {
+          "lower_hz": 432600000,
+          "upper_hz": 432975000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "Repeater Rx 12,5kHz kanalavstand – 2MHz splitt"
+          ]
+        },
+        {
+          "lower_hz": 433000000,
+          "upper_hz": 433225000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "Crossband kanaler"
+          ]
+        },
+        {
+          "lower_hz": 433225000,
+          "upper_hz": 433375000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "433,250 FM Nødsamband"
+          ]
+        },
+        {
+          "lower_hz": 433400000,
+          "upper_hz": 433600000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "433,400 SSTV (FM/AFSK)",
+            "433,425-433,575 FM/DV Simplex 25kHz spacing",
+            "433,450 DV kallefrekvens",
+            "433,500 FM kallefrekvens",
+            "433,5250 – 433,5875 FM Simplex 12,5 kHz"
+          ]
+        },
+        {
+          "lower_hz": 433600000,
+          "upper_hz": 434000000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "433,625-433,775 Kanaler for digital kommunikasjon",
+            "433,700/433,725 Nødsamband Winlink/Packet",
+            "433,800 APRS (NB! utgått frekvens for APRS)",
+            "433,9500-433,9875 FM Internett Gateway 12,5kHz kanalseparasjon"
+          ]
+        },
+        {
+          "lower_hz": 434000000,
+          "upper_hz": 434600000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "434,000 Senterfrekvens for digitale eksperimenter",
+            "434,0125-434,0500 FM Simpleks Internett Gateway 12,5kHz kanalavstand",
+            "434,450-434,500 Kanaler for digital kommunikasjon",
+            "434,5125-434,5875 Lineær transponder Tx"
+          ]
+        },
+        {
+          "lower_hz": 434600000,
+          "upper_hz": 435000000,
+          "max_bandwidth_hz": 12000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "434,6000-434,975 Repeater Tx 12,5kHz kanalseparasjon – 2MHz splitt"
+          ]
+        },
+        {
+          "lower_hz": 435000000,
+          "upper_hz": 438000000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "Eksklusivt satellittsegment"
+          ]
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "notes": [
+    "CW=Telegrafi, DV=Digital Voice, EME=Earth-Moon-Earth, MGM=Machine Generated Mode",
+    "1000W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending",
+    "Vi bruker 2MHz repeater splitt i Norge",
+    "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende."
+  ]
+}

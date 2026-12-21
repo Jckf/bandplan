@@ -1,0 +1,92 @@
+{
+ "source": {
+  "publisher": "NRRL",
+  "title": "Norsk båndplan 3cm (10,25 – 10,50 GHz)",
+  "edition": "Oppdatert pr aug 2018",
+  "pdf_created": "2019-04-10",
+  "pdf_modified": "2026-03-25",
+  "url": "https://nrrl.no/wp-content/uploads/3cm.pdf",
+  "index_url": "https://nrrl.no/tema/bandplaner/",
+  "retrieved": "2026-12-21",
+  "copyright": "2018 © NRRL v/ VHF-manager",
+  "status_line": "Sekundær status – Max 100W"
+ },
+ "bands": [
+  {
+   "band": "3 cm",
+   "lower_hz": 10250000000,
+   "upper_hz": 10500000000,
+   "segments": [
+    {
+     "lower_hz": 10250000000,
+     "upper_hz": 10350000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "MGM",
+     "usage": []
+    },
+    {
+     "lower_hz": 10350000000,
+     "upper_hz": 10368000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": []
+    },
+    {
+     "lower_hz": 10368000000,
+     "upper_hz": 10368800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "10,3682 Smalbånds aktivitetssenter",
+      "10,36875 – 10,36880 Lokale radiofyr (max 10W ERP)"
+     ]
+    },
+    {
+     "lower_hz": 10368800000,
+     "upper_hz": 10368990000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": null,
+     "usage": [
+      "Eksklusivt radiofyr"
+     ]
+    },
+    {
+     "lower_hz": 10369000000,
+     "upper_hz": 10370000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": []
+    },
+    {
+     "lower_hz": 10370000000,
+     "upper_hz": 10450000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": []
+    },
+    {
+     "lower_hz": 10450000000,
+     "upper_hz": 10500000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "10,450 – 10,452 Smalbånds segment i land hvor 10,368 – 10,370 ikke er tilgjengelig"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "notes": [
+  "MGM=Machine Generated Mode",
+  "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende.",
+  "Per 2026-03-25, rettet betegnelse for frekvens fra MHz til GHz"
+ ]
+}

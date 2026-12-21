@@ -1,0 +1,68 @@
+{
+ "source": {
+  "publisher": "NRRL",
+  "title": "Norsk båndplan 9 cm (3.400 – 3.410 GHz)",
+  "edition": "Oppdatert pr aug 2018",
+  "pdf_created": "2019-04-10",
+  "pdf_modified": "2026-03-25",
+  "url": "https://nrrl.no/wp-content/uploads/9cm.pdf",
+  "index_url": "https://nrrl.no/tema/bandplaner/",
+  "retrieved": "2026-12-21",
+  "copyright": "2018 © NRRL v/ VHF-manager",
+  "status_line": "Sekundær status – Max 100W"
+ },
+ "bands": [
+  {
+   "band": "9 cm",
+   "lower_hz": 3400000000,
+   "upper_hz": 3410000000,
+   "segments": [
+    {
+     "lower_hz": 3400000000,
+     "upper_hz": 3400800000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/MGM",
+     "usage": [
+      "3400,100 EME aktivitetssenter",
+      "3400,750 – 3400,800 Lokale radiofyr (max 10W ERP)"
+     ]
+    },
+    {
+     "lower_hz": 3400800000,
+     "upper_hz": 3400995000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/MGM",
+     "usage": [
+      "Kun radiofyr"
+     ]
+    },
+    {
+     "lower_hz": 3401000000,
+     "upper_hz": 3402000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": []
+    },
+    {
+     "lower_hz": 3402000000,
+     "upper_hz": 3410000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "Downlink for satellitt"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "notes": [
+  "MGM=Machine Generated Mode",
+  "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende.",
+  "Per 2026-03-25, rettet betegnelse for frekvens fra MHz til GHz"
+ ]
+}

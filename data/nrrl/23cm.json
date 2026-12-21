@@ -1,0 +1,216 @@
+{
+  "source": {
+    "publisher": "NRRL",
+    "title": "Norsk båndplan 23cm (1240 – 1300 MHz)",
+    "edition": "Oppdatert pr aug 2018",
+    "pdf_created": "2019-04-10",
+    "url": "https://nrrl.no/wp-content/uploads/23cm.pdf",
+    "index_url": "https://nrrl.no/tema/bandplaner/",
+    "retrieved": "2026-12-21",
+    "copyright": "2018 © NRRL v/ VHF-manager",
+    "status_line": "Sekundær status – Max 100W"
+  },
+  "bands": [
+    {
+      "band": "23 cm",
+      "lower_hz": 1240000000,
+      "upper_hz": 1300000000,
+      "segments": [
+        {
+          "lower_hz": 1240000000,
+          "upper_hz": 1240500000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "1240,000-1241,000 Digital kommunikasjon (Segmenter er reservert for fremtiden)"
+          ]
+        },
+        {
+          "lower_hz": 1240500000,
+          "upper_hz": 1240750000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/MGM",
+          "usage": [
+            "Radiofyr (Segmentet er reservert for fremtiden)"
+          ]
+        },
+        {
+          "lower_hz": 1240750000,
+          "upper_hz": 1241000000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "(Segmenter er reservert for fremtiden)"
+          ]
+        },
+        {
+          "lower_hz": 1241000000,
+          "upper_hz": 1243250000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "1242,025-1242,700 Repeater Tx Ch RS1-RS28",
+            "1242,725-1243,250 Digital kommunikasjon Ch RS29-RS50"
+          ]
+        },
+        {
+          "lower_hz": 1243250000,
+          "upper_hz": 1260000000,
+          "max_bandwidth_hz": null,
+          "max_bandwidth_note": null,
+          "mode": "ATV/Digital ATV",
+          "usage": [
+            "1258,150-1259,350 Repeater Tx Ch R20-R68"
+          ]
+        },
+        {
+          "lower_hz": 1260000000,
+          "upper_hz": 1270000000,
+          "max_bandwidth_hz": null,
+          "max_bandwidth_note": null,
+          "mode": "Satellitt tjenester",
+          "usage": []
+        },
+        {
+          "lower_hz": 1270000000,
+          "upper_hz": 1272000000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "1270,025-1270,700 Repeater Rx Ch RS1-RS28",
+            "1270,725-1271,250 Digital kommunikasjon Ch RS29-RS50"
+          ]
+        },
+        {
+          "lower_hz": 1272000000,
+          "upper_hz": 1290994000,
+          "max_bandwidth_hz": null,
+          "max_bandwidth_note": null,
+          "mode": "ATV/Digital ATV",
+          "usage": []
+        },
+        {
+          "lower_hz": 1290994000,
+          "upper_hz": 1291481000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "1291,000-1291,475 Repeater Rx 25kHz kanalavstand Ch RM0-RM19"
+          ]
+        },
+        {
+          "lower_hz": 1291494000,
+          "upper_hz": 1296000000,
+          "max_bandwidth_hz": null,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "1293,150-1294,350 Repeater Rx Ch R20-R68"
+          ]
+        },
+        {
+          "lower_hz": 1296000000,
+          "upper_hz": 1296150000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/MGM",
+          "usage": [
+            "1296,000-1296,025 Moonbounce (EME)",
+            "1296,138 PSK31 aktivitetssenter"
+          ]
+        },
+        {
+          "lower_hz": 1296150000,
+          "upper_hz": 1296800000,
+          "max_bandwidth_hz": 2700,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/SSB/MGM",
+          "usage": [
+            "1296,200 Smalbånds aktivitetssenter",
+            "1296,400-1296,600 Lineær transponder Rx",
+            "1296,500 Bilde aktivitetssenter (SSTV, Fax)",
+            "1296,600 Smalbånds data aktivitetssenter (MGM, RTTY)",
+            "1296,600-1296,700 Lineær transponder Tx",
+            "1296,741-1296,743 Eksperimentell MGM",
+            "1296,750-1296,800 Lokale Radiofyr (max 10W ERP)"
+          ]
+        },
+        {
+          "lower_hz": 1296800000,
+          "upper_hz": 1296994000,
+          "max_bandwidth_hz": 500,
+          "max_bandwidth_note": null,
+          "mode": "Telegrafi/MGM",
+          "usage": [
+            "Eksklusivt Radiofyr"
+          ]
+        },
+        {
+          "lower_hz": 1296994000,
+          "upper_hz": 1297481000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "1297,000-1297,475 Repeater Tx 25kHz kanalavstand Ch RM0-RM19"
+          ]
+        },
+        {
+          "lower_hz": 1297494000,
+          "upper_hz": 1297981000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "FM/DV",
+          "usage": [
+            "1297,500 FM aktivitetssenter",
+            "1297,500-1297,875 Simplex 25kHz kanalavstand Ch SM20-SM39",
+            "1297,725 DV kallefrekvens",
+            "1297,900-1297,975 Simplex FM Internet GW"
+          ]
+        },
+        {
+          "lower_hz": 1298000000,
+          "upper_hz": 1299000000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "1298,025-1298,975 Simplex analog og digital bruk 25kHz kanalavstand Ch RS1-RS39"
+          ]
+        },
+        {
+          "lower_hz": 1299000000,
+          "upper_hz": 1299750000,
+          "max_bandwidth_hz": 150000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "5 x 150kHz kanaler for høyhastighets digital data (DD) Senter: 1299,075/1299,225/1299,375/1299,525 og 1299,675 (+/- 75kHz)"
+          ]
+        },
+        {
+          "lower_hz": 1299750000,
+          "upper_hz": 1300000000,
+          "max_bandwidth_hz": 20000,
+          "max_bandwidth_note": null,
+          "mode": "Alle modulasjonstyper",
+          "usage": [
+            "8 x 25kHz kanaler (for FM/DV bruk) Senter: 1299,775-1299,975"
+          ]
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "notes": [
+    "ATV=Amatør TV, DV=Digital Voice, MGM=Machine Generated Mode, EMGM=Experimental MGM",
+    "1000W tillates brukt til EME og MS forutsatt bruk av retningsantenne og logging av tid, asimut og elevasjon ved sending",
+    "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende."
+  ]
+}

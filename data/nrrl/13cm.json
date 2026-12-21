@@ -1,0 +1,108 @@
+{
+ "source": {
+  "publisher": "NRRL",
+  "title": "Norsk båndplan 13cm (2300 – 2450 MHz)",
+  "edition": "Oppdatert pr aug 2018",
+  "pdf_created": "2019-04-10",
+  "pdf_modified": "2026-03-25",
+  "url": "https://nrrl.no/wp-content/uploads/13cm.pdf",
+  "index_url": "https://nrrl.no/tema/bandplaner/",
+  "retrieved": "2026-12-21",
+  "copyright": "2018 © NRRL v/ VHF-manager",
+  "status_line": "Sekundær status – Max 100W"
+ },
+ "bands": [
+  {
+   "band": "13 cm",
+   "lower_hz": 2300000000,
+   "upper_hz": 2450000000,
+   "segments": [
+    {
+     "lower_hz": 2300000000,
+     "upper_hz": 2320000000,
+     "max_bandwidth_hz": 20000,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "2304,000 – 2306,000 Smalbåndssegment i land hvor 2320-2322 MHz ikke er tilgjengelig"
+     ]
+    },
+    {
+     "lower_hz": 2320000000,
+     "upper_hz": 2320150000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi",
+     "usage": [
+      "2320,000 – 2320,025 EME",
+      "2320,138 PSK31 aktivitetssenter"
+     ]
+    },
+    {
+     "lower_hz": 2320150000,
+     "upper_hz": 2320800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/SSB",
+     "usage": [
+      "2320,200 SSB aktivitetssenter",
+      "2320,750 – 2320,800 Lokale radiofyr (max 10W ERP)"
+     ]
+    },
+    {
+     "lower_hz": 2320800000,
+     "upper_hz": 2321000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Telegrafi/MGM",
+     "usage": [
+      "Eksklusivt for radiofyr"
+     ]
+    },
+    {
+     "lower_hz": 2321000000,
+     "upper_hz": 2322000000,
+     "max_bandwidth_hz": 20000,
+     "max_bandwidth_note": null,
+     "mode": "FM/DV",
+     "usage": [
+      "Telefoni simpleks og repeatere"
+     ]
+    },
+    {
+     "lower_hz": 2322000000,
+     "upper_hz": 2400000000,
+     "max_bandwidth_hz": 5000000,
+     "max_bandwidth_note": null,
+     "mode": "Alle modulasjonstyper",
+     "usage": [
+      "2322,000 – 2355,000 ATV",
+      "2355,000 – 2365,000 Digital",
+      "2365,000 – 2370,000 Repeatere",
+      "2370,000 – 2392,000 ATV",
+      "2392,000 – 2400,000 Digital"
+     ]
+    },
+    {
+     "lower_hz": 2400000000,
+     "upper_hz": 2450000000,
+     "max_bandwidth_hz": 20000000,
+     "max_bandwidth_note": null,
+     "mode": "Satellitt",
+     "usage": [
+      "2400,000 – 2402,000 Smalbåndssegment i land hvor 2320-2322 MHz ikke er tilgjengelig",
+      "2427,000 – 2443,000 ATV hvis ikke brukt til satellitt"
+     ]
+    }
+   ],
+   "notes": [
+    "Transcription note: the source prints \"2020,200 SSB aktivitetssenter\"; corrected to 2320,200."
+   ]
+  }
+ ],
+ "notes": [
+  "ATV=Amatør TV, DV=Digital Voice, MGM=Machine Generated Mode",
+  "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veilendende.",
+  "Per 2026-03-25, fjernet komma i tittel (fra 2.300 MHz til 2300 MHz for korrekt frekvens)"
+ ]
+}

@@ -1,0 +1,152 @@
+{
+  "source": {
+    "publisher": "NRRL",
+    "title": "Norsk kanalplan – Cross-band",
+    "edition": "Oppdatert pr aug 2018",
+    "pdf_created": "2019-04-10",
+    "url": "https://nrrl.no/wp-content/uploads/cb.pdf",
+    "index_url": "https://nrrl.no/tema/bandplaner/",
+    "retrieved": "2026-12-21",
+    "copyright": "2018 © NRRL v/ VHF-manager",
+    "index_label": "Båndplan crossband"
+  },
+  "bands": [
+    {
+      "band": "2 m / 70 cm",
+      "section": "X-bånd Repeater 2m / 70cm",
+      "lower_hz": null,
+      "upper_hz": null,
+      "segments": [],
+      "channels": [
+        {
+          "name": "X1",
+          "frequency_hz": 144637500,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_2m_hz": 144637500,
+          "frequency_70cm_hz": 433000000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "X2",
+          "frequency_hz": 144650000,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_2m_hz": 144650000,
+          "frequency_70cm_hz": 433025000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "X3",
+          "frequency_hz": 144662500,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_2m_hz": 144662500,
+          "frequency_70cm_hz": 433050000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "X4",
+          "frequency_hz": 144675000,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_2m_hz": 144675000,
+          "frequency_70cm_hz": 433075000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "X5",
+          "frequency_hz": 144687500,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_2m_hz": 144687500,
+          "frequency_70cm_hz": 433100000,
+          "mode": "FM/DV",
+          "usage": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "band": "70 cm / 23 cm",
+      "section": "X-bånd Repeater 70cm / 23cm",
+      "lower_hz": null,
+      "upper_hz": null,
+      "segments": [],
+      "channels": [
+        {
+          "name": "Y1",
+          "frequency_hz": 433050000,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_70cm_hz": 433050000,
+          "frequency_23cm_hz": 1291500000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "Y2",
+          "frequency_hz": 433062500,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_70cm_hz": 433062500,
+          "frequency_23cm_hz": 1291525000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "Y3",
+          "frequency_hz": 433075000,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_70cm_hz": 433075000,
+          "frequency_23cm_hz": 1291550000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "Y4",
+          "frequency_hz": 433087500,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_70cm_hz": 433087500,
+          "frequency_23cm_hz": 1291575000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "Y5",
+          "frequency_hz": 434100000,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_70cm_hz": 434100000,
+          "frequency_23cm_hz": 1291600000,
+          "mode": "FM/DV",
+          "usage": ""
+        },
+        {
+          "name": "Y6",
+          "frequency_hz": 434112500,
+          "shift_hz": null,
+          "input_hz": null,
+          "frequency_70cm_hz": 434112500,
+          "frequency_23cm_hz": 1291625000,
+          "mode": "FM/DV",
+          "usage": ""
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "notes": [
+    "All bruk skal koordineres med NRRLs Repeater Manager",
+    "Angitte kanalbetegnelser er kun for nasjonal identifikasjon og bruk",
+    "Analoge Cross-band stasjoner skal bruke subtone",
+    "Se tilhørende båndplaner for flere detaljer",
+    "For øvrig henvises til IARU Region 1 VHF Handbook, men husk at den kun er veiledende"
+  ]
+}

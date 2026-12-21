@@ -1,0 +1,384 @@
+{
+ "source": {
+  "publisher": "IARU Region 1",
+  "title": "IARU Region 1 VHF band plan",
+  "edition": "Effective December 2020 (VGC Novi Sad)",
+  "url": "http://www.iaru-r1.org/wp-content/uploads/2020/12/VHF-Bandplan.pdf",
+  "retrieved": "2026-12-21"
+ },
+ "bands": [
+  {
+   "band": "50 MHz",
+   "lower_hz": 50000000,
+   "upper_hz": 54000000,
+   "segments": [
+    {
+     "lower_hz": 50000000,
+     "upper_hz": 50100000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Coordinated Beacon Project; Telegraphy",
+     "usage": [
+      "Coordinated Beacon Project: 000 - 010 Region 1, 010-020 Region 2, 020-030 Region 3",
+      "Telegraphy: 50,050 centre of activity 50,090 intercontinental centre of activity"
+     ]
+    },
+    {
+     "lower_hz": 50100000,
+     "upper_hz": 50200000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "SSB and Telegraphy",
+     "usage": [
+      "50,100-50,130: intercontental.Centre of activity: 50,110",
+      "50,130-50,200: international. Centre of activity: 50,150"
+     ]
+    },
+    {
+     "lower_hz": 50200000,
+     "upper_hz": 50300000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "SSB and Telegraphy",
+     "usage": [
+      "General use. 50,285: crossband"
+     ]
+    },
+    {
+     "lower_hz": 50300000,
+     "upper_hz": 50400000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes, MGM",
+     "usage": [
+      "50.305 PSK Center of activity",
+      "50.310 - 320 EME center of activity",
+      "50.320 - 380 MS center of activity"
+     ]
+    },
+    {
+     "lower_hz": 50400000,
+     "upper_hz": 50500000,
+     "max_bandwidth_hz": 1000,
+     "max_bandwidth_note": null,
+     "mode": "MGM and Telegraphy",
+     "usage": [
+      "Beacons exclusive (50.401 MHz +/- 500Hz WSPR Beacons)"
+     ]
+    },
+    {
+     "lower_hz": 50500000,
+     "upper_hz": 52000000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "all mode",
+     "usage": [
+      "50.510 SSTV",
+      "50.520 - 540 Simplex FM Internet Voice Gateways",
+      "50.550 Image working frequency",
+      "50.600 RTTY (FSK)",
+      "50.620 - 750 Digital communications",
+      "50.630 Digital Voice (DV) calling",
+      "51.210 - 390 FM/DV Repeater Inputs",
+      "51.410 - 590 FM/DV Simplex",
+      "51.510 FM calling frequency",
+      "51.810 - 51.990 FM repeaters output channels"
+     ]
+    },
+    {
+     "lower_hz": 50500000,
+     "upper_hz": 50700000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "50.540 - 580 Simplex FM/DV Internet Voice Gateways",
+      "50.600-50.700 Digital communications; including 50.630 DV calling"
+     ]
+    },
+    {
+     "lower_hz": 50700000,
+     "upper_hz": 50900000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/Digital voice",
+     "usage": [
+      "50.710 - 50.890 FM/DV repeater output channels"
+     ]
+    },
+    {
+     "lower_hz": 50900000,
+     "upper_hz": 51200000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "For wideband digital experiments"
+     ]
+    },
+    {
+     "lower_hz": 51200000,
+     "upper_hz": 51400000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/Digital voice",
+     "usage": [
+      "51.210 - 390 FM/DV Repeater Input channels"
+     ]
+    },
+    {
+     "lower_hz": 51400000,
+     "upper_hz": 52000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "51.410 - 590 FM/DV Simplex",
+      "51.510 FM calling frequency",
+      "51.810 – 990 FM/DV repeaters output channels",
+      "For wideband digital experiments"
+     ]
+    },
+    {
+     "lower_hz": 52000000,
+     "upper_hz": 54000000,
+     "max_bandwidth_hz": 500000,
+     "max_bandwidth_note": null,
+     "mode": "all mode",
+     "usage": []
+    }
+   ],
+   "notes": [
+    "Transcription note: the source table lists 50,500 - 52,000 once as a single 12 kHz 'all mode' row and then again as five sub-rows (50,500-50,700 … 51,400-52,000) without explaining the relationship; both are reproduced in document order."
+   ]
+  },
+  {
+   "band": "70 MHz",
+   "lower_hz": 70000000,
+   "upper_hz": 70500000,
+   "segments": [
+    {
+     "lower_hz": 70000000,
+     "upper_hz": 70090000,
+     "max_bandwidth_hz": 1000,
+     "max_bandwidth_note": null,
+     "mode": "MGM and Telegraphy",
+     "usage": [
+      "Coordinated beacons"
+     ]
+    },
+    {
+     "lower_hz": 70090000,
+     "upper_hz": 70100000,
+     "max_bandwidth_hz": 1000,
+     "max_bandwidth_note": null,
+     "mode": "MGM and Telegraphy",
+     "usage": [
+      "Temporary and personal beacons",
+      "70.091 Personal WSPR beacons"
+     ]
+    },
+    {
+     "lower_hz": 70100000,
+     "upper_hz": 70250000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "SSB, Telegraphy, MGM",
+     "usage": [
+      "70.185 Crossband center of activity",
+      "70.200 Centre of activity CW/SSB calling",
+      "70.250 Centre of activity MS"
+     ]
+    },
+    {
+     "lower_hz": 70250000,
+     "upper_hz": 70294000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "AM, FM",
+     "usage": [
+      "70.260 AM/FM calling",
+      "70.270 MGM centre of activity"
+     ]
+    },
+    {
+     "lower_hz": 70294000,
+     "upper_hz": 70500000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM Channels 12,5 KHz spacing",
+     "usage": [
+      "70.3125 digital communications",
+      "70.3250 digital communications",
+      "70.4500 FM calling",
+      "70.4875 digital communications"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "144 MHz",
+   "lower_hz": 144000000,
+   "upper_hz": 146000000,
+   "segments": [
+    {
+     "lower_hz": 144000000,
+     "upper_hz": 144025000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all mode",
+     "usage": [
+      "sattelite downlink only"
+     ]
+    },
+    {
+     "lower_hz": 144025000,
+     "upper_hz": 144100000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Telegraphy",
+     "usage": [
+      "144.050 Telagraphy calling",
+      "144.100 Random MS"
+     ]
+    },
+    {
+     "lower_hz": 144100000,
+     "upper_hz": 144150000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "MGM and Telegraphy",
+     "usage": [
+      "144.110-144-160 CW and MGM EME"
+     ]
+    },
+    {
+     "lower_hz": 144150000,
+     "upper_hz": 144400000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "SSB, Telegraphy, MGM",
+     "usage": [
+      "144.195-144.205 Random MS SSB",
+      "144.300 SSB Centre of activity"
+     ]
+    },
+    {
+     "lower_hz": 144400000,
+     "upper_hz": 144490000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "MGM and Telegraphy",
+     "usage": [
+      "Beacons exclusive"
+     ]
+    },
+    {
+     "lower_hz": 144491000,
+     "upper_hz": 144493000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Personal weak signal MGM Beacons",
+     "usage": [
+      "Experimental MGM"
+     ]
+    },
+    {
+     "lower_hz": 144500000,
+     "upper_hz": 144794000,
+     "max_bandwidth_hz": 20000,
+     "max_bandwidth_note": null,
+     "mode": "All mode",
+     "usage": [
+      "144.500 Image mode centre (SSTV, Fax,...)",
+      "144.600 Data Centre of activity (MGM, RTTY,..)",
+      "144.750 ATV Talk back"
+     ]
+    },
+    {
+     "lower_hz": 144794000,
+     "upper_hz": 144962500,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "MGMDigital Communication",
+     "usage": [
+      "144.800 APRS",
+      "144.8125 DV internet voice gateway",
+      "144.8250 DV internet voice gateway",
+      "144.8375 DV internet voice gateway",
+      "144.8500 DV internet voice gateway",
+      "144.8625 DV internet voice gateway"
+     ]
+    },
+    {
+     "lower_hz": 144975000,
+     "upper_hz": 145194000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/Digital Voice",
+     "usage": [
+      "Repeater input exclusive"
+     ]
+    },
+    {
+     "lower_hz": 145194000,
+     "upper_hz": 145206000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/Digital Voice",
+     "usage": [
+      "Space Communication"
+     ]
+    },
+    {
+     "lower_hz": 145206000,
+     "upper_hz": 145562500,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/Digital Voice",
+     "usage": [
+      "145.2375 FM Internet Voice Gateway",
+      "145.2875 FM Internet Voice Gateway",
+      "145.3375 FM Internet Vocie Gatway",
+      "145.375 digital voice calling",
+      "145.500 FM calling"
+     ]
+    },
+    {
+     "lower_hz": 145575000,
+     "upper_hz": 145793500,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/Digital Voice",
+     "usage": [
+      "Repeater output exclusive"
+     ]
+    },
+    {
+     "lower_hz": 145794000,
+     "upper_hz": 145806000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "FM/Digital Voice",
+     "usage": [
+      "Space Communication"
+     ]
+    },
+    {
+     "lower_hz": 145806000,
+     "upper_hz": 146000000,
+     "max_bandwidth_hz": 12000,
+     "max_bandwidth_note": null,
+     "mode": "All mode",
+     "usage": [
+      "Sattelite exclusive"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "definitions": {},
+ "notes": []
+}

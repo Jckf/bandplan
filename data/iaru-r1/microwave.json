@@ -1,0 +1,217 @@
+{
+ "source": {
+  "publisher": "IARU Region 1",
+  "title": "IARU Region 1 µWave band plan",
+  "edition": "Effective December 2020 (VGC Novi Sad)",
+  "url": "http://www.iaru-r1.org/wp-content/uploads/2020/12/µW-Bandplan.pdf",
+  "retrieved": "2026-12-21"
+ },
+ "bands": [
+  {
+   "band": "47,0 - 47,2 GHz",
+   "lower_hz": 47000000000,
+   "upper_hz": 47200000000,
+   "segments": [
+    {
+     "lower_hz": 47000000000,
+     "upper_hz": 47088000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 47088000000,
+     "upper_hz": 47090000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 47090000000,
+     "upper_hz": 47200000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "75,5 - 81,5 GHz",
+   "lower_hz": 75500000000,
+   "upper_hz": 81500000000,
+   "segments": [
+    {
+     "lower_hz": 75500000000,
+     "upper_hz": 76000000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "AMATEUR SATELLITE SERVICE (Preferred)",
+      "75976.200 MHz : Preferred Narrow band centre of activity"
+     ]
+    },
+    {
+     "lower_hz": 76000000000,
+     "upper_hz": 77500000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": [
+      "76032.200 MHz :Narrow Band Centre of activity in some countries (not preferred)"
+     ]
+    },
+    {
+     "lower_hz": 77500000000,
+     "upper_hz": 77501000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all modes",
+     "usage": [
+      "77500.200 MHz: Preferred NB centre of activity in countries outside the CEPT area",
+      "AMATEUR SATELLITE SERVICE"
+     ]
+    },
+    {
+     "lower_hz": 77501000000,
+     "upper_hz": 78000000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": [
+      "preferred segment"
+     ]
+    },
+    {
+     "lower_hz": 78000000000,
+     "upper_hz": 81500000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all modes",
+     "usage": [
+      "Not preferred segment"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "122 - 123 GHz",
+   "lower_hz": 122000000000,
+   "upper_hz": 123000000000,
+   "segments": [
+    {
+     "lower_hz": 122250000000,
+     "upper_hz": 122251000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all mode",
+     "usage": [
+      "narrow band modes"
+     ]
+    },
+    {
+     "lower_hz": 122251000000,
+     "upper_hz": 123000000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "134 - 141 GHz",
+   "lower_hz": 134000000000,
+   "upper_hz": 141000000000,
+   "segments": [
+    {
+     "lower_hz": 134000000000,
+     "upper_hz": 134928000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "AMATEUR SATELLITE SERVICE"
+     ]
+    },
+    {
+     "lower_hz": 134928000000,
+     "upper_hz": 134930000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "all mode",
+     "usage": [
+      "134.930 Narrow band centre of activity"
+     ]
+    },
+    {
+     "lower_hz": 134930000000,
+     "upper_hz": 136000000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": []
+    },
+    {
+     "lower_hz": 136000000000,
+     "upper_hz": 141000000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "Not preferred segment"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "241 -250 GHz",
+   "lower_hz": 241000000000,
+   "upper_hz": 250000000000,
+   "segments": [
+    {
+     "lower_hz": 241000000000,
+     "upper_hz": 248000000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "Not preferred segment"
+     ]
+    },
+    {
+     "lower_hz": 248000000000,
+     "upper_hz": 248001000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "AMATEUR SATELLITE SERVICE & NARROW BAND MODES"
+     ]
+    },
+    {
+     "lower_hz": 248001000000,
+     "upper_hz": 250000000000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "none",
+     "mode": "all mode",
+     "usage": [
+      "preferred segment"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "definitions": {},
+ "notes": [
+  "Transcription note: the source column header reads 'FREQUENCY SEGMENT (MHz)' but the segment values are printed in GHz; they are transcribed as GHz."
+ ]
+}

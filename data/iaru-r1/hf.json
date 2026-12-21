@@ -1,0 +1,932 @@
+{
+ "source": {
+  "publisher": "IARU Region 1",
+  "title": "IARU Region 1 HF Band Plan",
+  "edition": "Effective from 16 OCT 2020",
+  "url": "https://www.iaru-r1.org/wp-content/uploads/2021/06/hf_r1_bandplan.pdf",
+  "index_url": "https://www.iaru-r1.org/reference/band-plans/",
+  "retrieved": "2026-12-21"
+ },
+ "bands": [
+  {
+   "band": "2200 m",
+   "lower_hz": 135700,
+   "upper_hz": 137800,
+   "segments": [
+    {
+     "lower_hz": 135700,
+     "upper_hz": 137800,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "CW, QRSS and narrow band digital modes"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "630 m",
+   "lower_hz": 472000,
+   "upper_hz": 479000,
+   "segments": [
+    {
+     "lower_hz": 472000,
+     "upper_hz": 475000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "CW",
+      "(NOTES)"
+     ]
+    },
+    {
+     "lower_hz": 475000,
+     "upper_hz": 479000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "(#)",
+     "mode": "Narrow band modes",
+     "usage": [
+      "CW, digimodes",
+      "(NOTES)"
+     ]
+    }
+   ],
+   "notes": [
+    "(#) maximum bandwidth not specified, 500 Hz suggested",
+    "630m band - 472 - 479 kHz: Details shown in band plan above should be understood as \"proposed usage\" (VA14_C4_Rec_02). If a frequency is to be selected, particular attention must be paid to still existing Non Directional Beacons (NDB) of the radionavigaton service!"
+   ]
+  },
+  {
+   "band": "1,8 MHz",
+   "lower_hz": 1810000,
+   "upper_hz": 2000000,
+   "segments": [
+    {
+     "lower_hz": 1810000,
+     "upper_hz": 1838000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "1836 kHz - CW QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 1838000,
+     "upper_hz": 1840000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 1840000,
+     "upper_hz": 1843000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes (1)",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 1843000,
+     "upper_hz": 2000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes (1)",
+     "usage": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "3,5 MHz",
+   "lower_hz": 3500000,
+   "upper_hz": 3800000,
+   "segments": [
+    {
+     "lower_hz": 3500000,
+     "upper_hz": 3510000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "Priority for inter-continental operation"
+     ]
+    },
+    {
+     "lower_hz": 3510000,
+     "upper_hz": 3560000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "CW contest preferred",
+      "3555 kHz - CW QRS Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 3560000,
+     "upper_hz": 3570000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "3560 kHz - CW QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 3570000,
+     "upper_hz": 3580000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 3580000,
+     "upper_hz": 3590000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 3590000,
+     "upper_hz": 3600000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 3600000,
+     "upper_hz": 3620000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes (1)",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 3600000,
+     "upper_hz": 3650000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes (1)",
+     "usage": [
+      "SSB contest preferred",
+      "3630 kHz - Digital Voice Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 3650000,
+     "upper_hz": 3700000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "3690 kHz - SSB QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 3700000,
+     "upper_hz": 3775000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "SSB contest preferred",
+      "3735 kHz - Image Centre of Activity",
+      "3760 kHz - R1 Emergency Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 3775000,
+     "upper_hz": 3800000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "SSB contest preferred - Priority for inter-continental operation"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "5 MHz",
+   "lower_hz": 5351500,
+   "upper_hz": 5366500,
+   "segments": [
+    {
+     "lower_hz": 5351500,
+     "upper_hz": 5354000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW, Narrow band modes",
+     "usage": [
+      "(NOTES)"
+     ]
+    },
+    {
+     "lower_hz": 5354000,
+     "upper_hz": 5366000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "USB recommended for voice operation ( ## )",
+      "(NOTES)"
+     ]
+    },
+    {
+     "lower_hz": 5366000,
+     "upper_hz": 5366500,
+     "max_bandwidth_hz": 20,
+     "max_bandwidth_note": "20 (!)",
+     "mode": "Weak signal narrow band modes",
+     "usage": [
+      "(NOTES)"
+     ]
+    }
+   ],
+   "notes": [
+    "( ## ) Highest dial setting for USB Voice mode on the 60m band: 5363 kHz",
+    "60m band - 5351,5 - 5366,5 kHz: Details shown in band plan above should be understood as \"proposed usage\" (LA17_C4_REC_02). It is strongly recommended that frequencies within WRC-15 allocation only be used if there are no other frequencies available at 5 MHz under domestic (ITU-R article 4.4) permissions. Local nets and long rag chew QSOS should not use the WRC-15 allocation at 5 MHz but should instead make use of the 3.5 MHz, 5 MHz domestic, or 7 MHz bands where there is more spectrum available."
+   ]
+  },
+  {
+   "band": "7 MHz",
+   "lower_hz": 7000000,
+   "upper_hz": 7200000,
+   "segments": [
+    {
+     "lower_hz": 7000000,
+     "upper_hz": 7040000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "7030 kHz - CW, QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 7040000,
+     "upper_hz": 7047000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 7047000,
+     "upper_hz": 7050000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 7050000,
+     "upper_hz": 7053000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes (1)",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 7053000,
+     "upper_hz": 7060000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 7060000,
+     "upper_hz": 7100000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "SSB contest preferred",
+      "7070 kHz - Digital Voice Centre of Activity",
+      "7090 kHz - SSB QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 7100000,
+     "upper_hz": 7130000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "7110 kHz - Region 1 Emergency Centre"
+     ]
+    },
+    {
+     "lower_hz": 7130000,
+     "upper_hz": 7175000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "SSB contest preferred",
+      "7165 kHz - Image Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 7175000,
+     "upper_hz": 7200000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "SSB contest preferred - Priority for inter-continental Activity"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "10 MHz",
+   "lower_hz": 10100000,
+   "upper_hz": 10150000,
+   "segments": [
+    {
+     "lower_hz": 10100000,
+     "upper_hz": 10130000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "10116 kHz - CW QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 10130000,
+     "upper_hz": 10150000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "14 MHz",
+   "lower_hz": 14000000,
+   "upper_hz": 14350000,
+   "segments": [
+    {
+     "lower_hz": 14000000,
+     "upper_hz": 14060000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "CW contest preferred",
+      "14055 kHz - QRS Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 14060000,
+     "upper_hz": 14070000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "14060 kHz - CW QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 14070000,
+     "upper_hz": 14089000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 14089000,
+     "upper_hz": 14099000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 14099000,
+     "upper_hz": 14101000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "International Beacon Project",
+     "usage": [
+      "Beacons exclusively"
+     ]
+    },
+    {
+     "lower_hz": 14101000,
+     "upper_hz": 14112000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 14112000,
+     "upper_hz": 14125000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 14125000,
+     "upper_hz": 14300000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "SSB contest preferred",
+      "14130 kHz - Digital Voice Centre of Activity",
+      "14195 ±5 kHz - Priority for DX-peditions",
+      "14230 kHz - Image Centre of Activity",
+      "14285 kHz - SSB QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 14300000,
+     "upper_hz": 14350000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "14300 kHz - Global Emergency Centre of Activity"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "18 MHz",
+   "lower_hz": 18068000,
+   "upper_hz": 18168000,
+   "segments": [
+    {
+     "lower_hz": 18068000,
+     "upper_hz": 18095000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "18086 kHz - CW QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 18095000,
+     "upper_hz": 18105000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 18105000,
+     "upper_hz": 18109000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 18109000,
+     "upper_hz": 18111000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "International Beacon Project",
+     "usage": [
+      "Beacons exclusively"
+     ]
+    },
+    {
+     "lower_hz": 18111000,
+     "upper_hz": 18120000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 18120000,
+     "upper_hz": 18168000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "18130 kHz - SSB QRP Centre of Activity",
+      "18150 kHz - Digital Voice Centre of Activity",
+      "18160 kHz - Emergency Centre of Activity"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "21 MHz",
+   "lower_hz": 21000000,
+   "upper_hz": 21450000,
+   "segments": [
+    {
+     "lower_hz": 21000000,
+     "upper_hz": 21070000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "21055 kHz - QRS Centre of Activity",
+      "21060 kHz - QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 21070000,
+     "upper_hz": 21090000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 21090000,
+     "upper_hz": 21110000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 21110000,
+     "upper_hz": 21120000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended), (not SSB)"
+     ]
+    },
+    {
+     "lower_hz": 21120000,
+     "upper_hz": 21149000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 21149000,
+     "upper_hz": 21151000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "International Beacon Project",
+     "usage": [
+      "Beacons exclusively"
+     ]
+    },
+    {
+     "lower_hz": 21151000,
+     "upper_hz": 21450000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "21180 kHz - Digital Voice Centre of Activity",
+      "21285 kHz - SSB QRP Centre of Activity",
+      "21340 kHz - Image Centre of Activity",
+      "21360 kHz - Global Emergency Centre of Activity"
+     ]
+    }
+   ],
+   "notes": [
+    "2020 Novi Sad: Segment 21125 to 21450 kHz designated for use by amateur satellites on a non-exclusive basis, noting that frequencies above 21400 kHz are clearly preferred."
+   ]
+  },
+  {
+   "band": "24 MHz",
+   "lower_hz": 24890000,
+   "upper_hz": 24990000,
+   "segments": [
+    {
+     "lower_hz": 24890000,
+     "upper_hz": 24915000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "24906 kHz - CW QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 24915000,
+     "upper_hz": 24925000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 24925000,
+     "upper_hz": 24929000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 24929000,
+     "upper_hz": 24931000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "International Beacon Project",
+     "usage": [
+      "Beacons exclusively"
+     ]
+    },
+    {
+     "lower_hz": 24931000,
+     "upper_hz": 24940000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 24940000,
+     "upper_hz": 24990000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "24950 kHz - Centre of Activity SSB QRP",
+      "24960 kHz - Digital Voice Centre of Activity"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "band": "28 MHz",
+   "lower_hz": 28000000,
+   "upper_hz": 29700000,
+   "segments": [
+    {
+     "lower_hz": 28000000,
+     "upper_hz": 28070000,
+     "max_bandwidth_hz": 200,
+     "max_bandwidth_note": null,
+     "mode": "CW",
+     "usage": [
+      "28055 kHz - QRS Centre of Activity",
+      "28060 kHz - QRP Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 28070000,
+     "upper_hz": 28120000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes"
+     ]
+    },
+    {
+     "lower_hz": 28120000,
+     "upper_hz": 28150000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 28150000,
+     "upper_hz": 28190000,
+     "max_bandwidth_hz": 500,
+     "max_bandwidth_note": null,
+     "mode": "Narrow band modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 28190000,
+     "upper_hz": 28199000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "International Beacon Project",
+     "usage": [
+      "Regional time shared beacons, exclusively"
+     ]
+    },
+    {
+     "lower_hz": 28199000,
+     "upper_hz": 28201000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "International Beacon Project",
+     "usage": [
+      "Worldwide time shared beacons, exclusively"
+     ]
+    },
+    {
+     "lower_hz": 28201000,
+     "upper_hz": 28225000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "International Beacon Project",
+     "usage": [
+      "Continuous duty beacons, exclusively"
+     ]
+    },
+    {
+     "lower_hz": 28225000,
+     "upper_hz": 28300000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "Beacons"
+     ]
+    },
+    {
+     "lower_hz": 28300000,
+     "upper_hz": 28320000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 28320000,
+     "upper_hz": 29000000,
+     "max_bandwidth_hz": 2700,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "28330 kHz - Digital Voice Centre of Activity",
+      "28360 kHz - SSB QRP Centre of Activity",
+      "28680 kHz - Image Centre of Activity"
+     ]
+    },
+    {
+     "lower_hz": 29000000,
+     "upper_hz": 29100000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "unrestricted",
+     "mode": "All modes",
+     "usage": []
+    },
+    {
+     "lower_hz": 29100000,
+     "upper_hz": 29200000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "unrestricted",
+     "mode": "All modes",
+     "usage": [
+      "FM simplex - 10 kHz channels"
+     ]
+    },
+    {
+     "lower_hz": 29200000,
+     "upper_hz": 29300000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "unrestricted",
+     "mode": "All modes",
+     "usage": [
+      "Digimodes, automatically controlled data stations (unattended)"
+     ]
+    },
+    {
+     "lower_hz": 29300000,
+     "upper_hz": 29510000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": "unrestricted",
+     "mode": "Satellite Links",
+     "usage": []
+    },
+    {
+     "lower_hz": 29510000,
+     "upper_hz": 29520000,
+     "max_bandwidth_hz": null,
+     "max_bandwidth_note": null,
+     "mode": "Guard Channel",
+     "usage": []
+    },
+    {
+     "lower_hz": 29520000,
+     "upper_hz": 29590000,
+     "max_bandwidth_hz": 6000,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "FM Repeater input (RH1- RH8)"
+     ]
+    },
+    {
+     "lower_hz": 29600000,
+     "upper_hz": 29600000,
+     "max_bandwidth_hz": 6000,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "FM Calling channel"
+     ]
+    },
+    {
+     "lower_hz": 29610000,
+     "upper_hz": 29610000,
+     "max_bandwidth_hz": 6000,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "FM Simplex Repeater (parrot, input + output)"
+     ]
+    },
+    {
+     "lower_hz": 29620000,
+     "upper_hz": 29700000,
+     "max_bandwidth_hz": 6000,
+     "max_bandwidth_note": null,
+     "mode": "All modes",
+     "usage": [
+      "FM Repeater output (RH1- RH8)"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "definitions": {
+  "All modes": "CW, Phone and those other modes listed as Centres of Activity, plus AM (consideration should then be given to adjacent channel users)",
+  "Narrow band modes": "All modes using up to 500 Hz bandwidth, including CW, RTTY, PSK, etc.",
+  "Digimodes": "Any digital mode within the appropriate bandwidth, e.g. RTTY, PSK, MFSK, etc.",
+  "Image modes": "Any analogue or digital image modes within the appropriate bandwidth, e.g. SSTV, FAX"
+ },
+ "notes": [
+  "The frequencies in the bandplan are understood as “transmitted frequencies” (not those of the suppressed carrier!)",
+  "(1) Lowest dial setting for LSB Voice mode: 1843, 3603, 7053 kHz",
+  "CW: CW QSOs are accepted across all bands, except within beacon segments. (DV05_C4_Rec_13)",
+  "Sideband usage: Below 10 MHz lower sideband (LSB) is recommended, and above 10 MHz use upper sideband (USB). The exception to this is on the 5 MHz band where USB is recommended.",
+  "AM: Amplitude modulation (AM) may be used in the telephony sub-bands providing consideration is given to adjacent channel users. (NRRL Davos 05)",
+  "OUT OF BAND: To prevent any out of band transmission the maximum dial setting for USB (upper sideband) Voice mode should be 3 kHz below upper band edge on bands 20m to 10m.",
+  "Contests: Contest activity shall not take place on the 5, 10, 18 and 24 MHz bands. Non-contesting radio amateurs are recommended to use the contest-free HF bands (30, 17 and 12m) during the largest international contests. (DV05_C4_Rec_07)",
+  "The CW contest-preferred segment from 7000 to 7025 kHz has been withdrawn from the Region 1 band plan.",
+  "Unmanned transmitting stations: The term “automatically controlled data stations” includes Store and Forward stations. Any unmanned transmitting stations on HF shall only be activated under operator control, except for beacons agreed with the IARU Region 1 Beacon Coordinator. Unmanned transmitting stations, and operation involving unmanned transmitting stations, must adhere to the frequency and bandwidth limits of the band plan."
+ ]
+}
