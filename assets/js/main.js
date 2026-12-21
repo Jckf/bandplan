@@ -34,7 +34,8 @@ const strip = createStrip($("strip"), $("tip"), ui, {
 const narrow = () => window.matchMedia("(max-width: 860px)").matches;
 
 function update(hash, fromLookup) {
-  if (location.hash !== hash) history.replaceState(null, "", hash);
+  // An empty hash would leave the old one in the address, so name the page itself.
+  if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
   renderBands();
   strip.paint();
   renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
@@ -49,6 +50,16 @@ function selectFreq(hz, fromLookup) {
 function selectRange(lo, hi, fromLookup, bandName) {
   ui.sel = null; ui.range = { lo, hi };
   update(bandName ? `#${bandHash(bandName)}` : `#${num(lo / 1e6)}-${num(hi / 1e6)}`, fromLookup);
+}
+
+// Back to how the page opens: nothing selected, the whole spectrum in view.
+function reset() {
+  ui.sel = null; ui.range = null;
+  $("freq").value = "";
+  $("lookup-error").hidden = true;
+  strip.showAll();
+  update("", false);
+  window.scrollTo(0, 0);
 }
 
 function selectBand(band) {
@@ -142,6 +153,11 @@ $("bands").addEventListener("click", (e) => {
 
 $("zoom-in").addEventListener("click", () => strip.zoomBy(0.5));
 $("zoom-out").addEventListener("click", () => strip.zoomBy(2));
+$("home").addEventListener("click", (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;   // let the browser open a new tab
+  e.preventDefault();
+  reset();
+});
 $("zoom-all").addEventListener("click", () => strip.showAll());
 $("pan-left").addEventListener("click", () => strip.panBy(-0.25));
 $("pan-right").addEventListener("click", () => strip.panBy(0.25));
