@@ -4,7 +4,7 @@
 import { clamp, esc, num, fmtFreq, fmtRange } from "./format.js";
 import { model, findSeg, segFor, rulesAt, planAt, exemptIn, MIN_HZ, MAX_HZ } from "./model.js";
 import { PLAN_GROUPS, LANES, MARKERS, STATUS } from "./palette.js";
-import { createRenderer, LANE_GAP, AXIS_H, NAME_H, TAG_H } from "./strip-draw.js";
+import { createRenderer, LANE_GAP, AXIS_H, NAME_H, BANDS_H, TAG_H } from "./strip-draw.js";
 import { attachInput } from "./strip-input.js";
 
 const LOG_MIN = Math.log10(MIN_HZ);
@@ -43,10 +43,9 @@ export function createStrip(canvas, tip, ui, on) {
       v.headH += row.h;
       return row;
     });
-    let y = v.headH;
-    v.tops = v.lanes.map((l) => { const top = y + (l.head || 0); y = top + l.h + LANE_GAP; return top; });
-    v.axisTop = y;
-    canvas.style.height = `${v.axisTop + AXIS_H + TAG_H}px`;
+    v.tops = v.lanes.map((_, i) => v.headH + v.lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
+    v.axisTop = v.lanes.reduce((y, l) => y + l.h + LANE_GAP, v.headH);
+    canvas.style.height = `${v.axisTop + AXIS_H + BANDS_H + TAG_H}px`;
   }
   layout();
 

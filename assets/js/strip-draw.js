@@ -7,6 +7,7 @@ import { SERVICE_GROUPS, PLAN_GROUPS, STATUS, EXEMPT_COLOUR, BAND_PRIORITY, cssV
 export const LANE_GAP = 6;
 export const AXIS_H = 34;
 export const NAME_H = 22;   // one level in a row of band names above the lanes
+export const BANDS_H = 20;   // the amateur band names under the scale
 export const TAG_H = 24;    // room under the scale for the tag of the selected frequency
 const UI_FONT = "Barlow, sans-serif";
 const SCALE_FONT = "'Barlow Condensed', Barlow, sans-serif";
@@ -91,7 +92,7 @@ export function createRenderer(canvas, v, ui) {
     }
   }
 
-  // The names of the amateur bands above their marks. Where names would collide
+  // The names of the amateur bands under the scale, below their marks. Where names would collide
   // the better known band wins; the rest appear when zoomed in. Clicking a name
   // selects the band, so where each was drawn is kept in v.bandLabels.
   function drawBandLabels(y, h) {
@@ -262,12 +263,13 @@ export function createRenderer(canvas, v, ui) {
       g.fillStyle = colour.lane;
       g.fillRect(0, y, v.W, lane.h);
       if (!model.segs.length) return;
-      if (lane.key === "regulation") { drawBandLabels(y - lane.head, lane.head); drawRegulation(y, lane.h); }
+      if (lane.key === "regulation") drawRegulation(y, lane.h);
       else if (lane.key === "plan") drawPlan(y, lane.h);
       else if (lane.key === "exempt") drawExempt(y, lane.h);
       else drawAllocations(lane.key, y, lane.h);
     });
     drawScale(v.axisTop);
+    if (model.bands.length) drawBandLabels(v.axisTop + AXIS_H, BANDS_H);
     v.lanes.forEach((lane, i) => sideLabel(lane.label, v.tops[i], 17));
     canvas.setAttribute("aria-label", `Frekvensspekteret, viser ${fmtFreq(v.snap(v.hzAt(0)))} til ${fmtFreq(v.snap(v.hzAt(v.W)))}`);
     paint();

@@ -33,12 +33,11 @@ export const PLAN_GROUPS = {
 // When the amateur band names collide on the spectrum, these are placed first.
 export const BAND_PRIORITY = ["2 m", "80 m", "20 m", "70 cm", "40 m", "10 m", "6 m", "160 m", "23 cm", "15 m", "3 cm", "30 m", "17 m", "13 cm", "12 m", "4 m", "60 m"];
 
-// head is room above a lane, used for the amateur band names.
 export const LANES = [
   { key: "itu_region1", label: "ITU", what: "internasjonal tildeling for Region 1 (Europa, Afrika og deler av Asia)", h: 44 },
   { key: "eca", label: "CEPT", what: "felles europeisk tildeling", h: 44 },
   { key: "norway", label: "Nkom", what: "tildeling i Norge etter Nkoms frekvensplan", h: 44 },
-  { key: "regulation", label: "Amatør", what: "der radioamatører kan sende etter forskrift om radioamatørvirksomhet", h: 34, head: 18 },
+  { key: "regulation", label: "Amatør", what: "der radioamatører kan sende etter forskrift om radioamatørvirksomhet", h: 34 },
   { key: "plan", label: "Båndplan", what: "anbefalt bruk av amatørbåndene, fra NRRL og IARU", h: 40 },
   { key: "exempt", label: "Fribruk", what: "der alle kan bruke utstyr som oppfyller kravene, uten egen tillatelse, etter fribruksforskriften", h: 30 },
 ];
