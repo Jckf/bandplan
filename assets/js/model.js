@@ -30,6 +30,17 @@ export function today() {
 export const ruleActive = (r, day = today()) =>
   (!r.valid_from || r.valid_from <= day) && (!r.valid_until || r.valid_until >= day);
 
+// The IARU plans are in English and the NRRL plans in Norwegian. The page shows
+// one wording; the data keeps what the source says.
+const MODE_NB = {
+  "all modes": "Alle modulasjonstyper", "all mode": "Alle modulasjonstyper", "all modes (1)": "Alle modulasjonstyper",
+  "cw": "Telegrafi", "narrow band modes": "Smalbånd", "cw, narrow band modes": "Telegrafi, smalbånd",
+  "weak signal narrow band modes": "Smalbånd for svake signaler",
+  "international beacon project": "Det internasjonale fyrprosjektet",
+  "satellite links": "Satellittsamband", "guard channel": "Vernekanal",
+};
+export const modeNb = (mode) => (mode && MODE_NB[mode.toLowerCase()]) || mode;
+
 export async function load(url) {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -56,6 +67,7 @@ export async function load(url) {
     const bp = am.band_plan;
     if (!bp) continue;
     for (const p of bp.segments) {
+      p.mode = modeNb(p.mode);
       if (p.plan) continue;   // remarks from channel plans are not drawn
       const orig = p.plan_segment_hz || [p.lower_hz, p.upper_hz];
       const key = `${orig}|${p.mode}`;

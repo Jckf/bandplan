@@ -65,11 +65,11 @@ const NAMES = [
     ["VLF", 3e3, 3e4], ["LF", 3e4, 3e5, "langbølge"], ["MF", 3e5, 3e6, "mellombølge"],
     ["HF", 3e6, 3e7, "kortbølge"], ["VHF", 3e7, 3e8, "ultrakortbølge"],
     ["UHF", 3e8, 3e9], ["SHF", 3e9, 3e10], ["EHF", 3e10, 3e11]]],
-  ["ieee", "IEEE", "bokstavbånd for radar etter IEEE-standard 521", [
+  ["ieee", "IEEE", "bokstavnavn på radarbånd etter IEEE-standard 521", [
     ["L", 1 * G, 2 * G], ["S", 2 * G, 4 * G], ["C", 4 * G, 8 * G], ["X", 8 * G, 12 * G],
     ["Ku", 12 * G, 18 * G], ["K", 18 * G, 27 * G], ["Ka", 27 * G, 40 * G],
     ["V", 40 * G, 75 * G], ["W", 75 * G, 110 * G], ["mm", 110 * G, 300 * G]]],
-  ["waveguide", "Bølgeleder", "bokstavbånd etter standard bølgeledere, som overlapper hverandre", [
+  ["waveguide", "Bølgeleder", "bokstavnavn etter standard bølgeledere, som overlapper hverandre", [
     ["R", 1.7 * G, 2.6 * G], ["D", 2.2 * G, 3.3 * G], ["S", 2.6 * G, 3.95 * G], ["E", 3.3 * G, 4.9 * G],
     ["G", 3.95 * G, 5.85 * G], ["F", 4.9 * G, 7.05 * G], ["C", 5.85 * G, 8.2 * G], ["H", 7.05 * G, 10.1 * G],
     ["X", 8.2 * G, 12.4 * G], ["Ku", 12.4 * G, 18 * G], ["K", 18 * G, 26.5 * G], ["Ka", 26.5 * G, 40 * G],
@@ -81,7 +81,7 @@ const NAMES = [
     ["X ned", 7.25 * G, 7.75 * G], ["X opp", 7.9 * G, 8.4 * G],
     ["Ku ned", 10.7 * G, 12.75 * G], ["Ku opp", 14 * G, 14.5 * G],
     ["Ka ned", 17.7 * G, 21.2 * G], ["Ka opp", 27.5 * G, 31 * G]]],
-  ["nato", "NATO", "NATOs bokstavbånd A til M, brukt i elektronisk krigføring", [
+  ["nato", "NATO", "NATOs bokstavnavn A til M, brukt i elektronisk krigføring", [
     ["A", 0, 0.25 * G], ["B", 0.25 * G, 0.5 * G], ["C", 0.5 * G, 1 * G], ["D", 1 * G, 2 * G],
     ["E", 2 * G, 3 * G], ["F", 3 * G, 4 * G], ["G", 4 * G, 6 * G], ["H", 6 * G, 8 * G],
     ["I", 8 * G, 10 * G], ["J", 10 * G, 20 * G], ["K", 20 * G, 40 * G], ["L", 40 * G, 60 * G],
