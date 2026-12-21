@@ -13,6 +13,12 @@ const $ = (id) => document.getElementById(id);
 const DEFAULT_LANES = ["norway", "regulation", "plan"];
 const DEFAULT_MARKERS = ["itu"];
 
+function savedFlag(name, fallback) {
+  let saved = null;
+  try { saved = localStorage.getItem(name); } catch (e) { /* private mode */ }
+  return saved == null ? fallback : saved === "1";
+}
+
 function savedKeys(name, items, fallback) {
   let saved = null;
   try { saved = localStorage.getItem(name); } catch (e) { /* private mode */ }
@@ -26,13 +32,17 @@ const ui = {
   lanes: savedKeys("lanes", LANES, DEFAULT_LANES),           // which lanes the spectrum shows
   markers: savedKeys("markers", MARKERS, DEFAULT_MARKERS),   // and which rows of band names
   dragMode: window.matchMedia("(pointer: coarse)").matches ? "pan" : "select",
+  autoZoom: savedFlag("autozoom", true),   // zoom to a range or band selected in the spectrum
 };
 
 const strip = createStrip($("strip"), $("tip"), ui, {
   // Steps with the arrow keys replace the address instead of adding to the history.
   freq: (hz, step) => selectFreq(hz, { push: !step }),
-  range: (lo, hi, bandName) => selectRange(lo, hi, { bandName }),
-  band: (band) => selectBand(band),
+  range: (lo, hi, bandName) => {
+    if (ui.autoZoom) strip.showRange(lo, hi);
+    selectRange(lo, hi, { bandName });
+  },
+  band: (band) => (ui.autoZoom ? selectBand(band) : selectRange(band.lower_hz, band.upper_hz, { bandName: band.name })),
 });
 
 const narrow = () => window.matchMedia(NARROW_SCREEN).matches;
@@ -177,6 +187,12 @@ document.querySelectorAll('input[name="drag"]').forEach((r) => {
   r.addEventListener("change", () => { ui.dragMode = r.value; strip.setDragMode(r.value); });
 });
 strip.setDragMode(ui.dragMode);
+
+$("auto-zoom").checked = ui.autoZoom;
+$("auto-zoom").addEventListener("change", (e) => {
+  ui.autoZoom = e.target.checked;
+  try { localStorage.setItem("autozoom", ui.autoZoom ? "1" : "0"); } catch (err) { /* private mode */ }
+});
 
 document.addEventListener("themechange", () => strip.retheme());
 

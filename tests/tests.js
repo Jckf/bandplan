@@ -142,7 +142,8 @@ check("page: light appearance", doc.documentElement.dataset.theme, "light");
 if (theme) localStorage.setItem("theme", theme); else localStorage.removeItem("theme");
 
 $("#view-toggle").click();
-check("page: side panel opens with a row per lane and name source", [$("#panel").hidden, doc.querySelectorAll("#panel .pick input").length], [false, LANES.length + MARKERS.length]);
+check("page: side panel opens with a row per lane and name source", [$("#panel").hidden, doc.querySelectorAll("#lanes input, #markers input").length], [false, LANES.length + MARKERS.length]);
+check("page: zooming to a selected range is on until switched off", $("#auto-zoom").checked, true);
 doc.dispatchEvent(new win.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
 check("page: Escape closes the side panel", [$("#panel").hidden, $("main").inert], [true, false]);
 
