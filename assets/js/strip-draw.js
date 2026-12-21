@@ -247,7 +247,7 @@ export function createRenderer(canvas, v, ui) {
     });
     drawScale(v.axisTop);
     v.lanes.forEach((lane, i) => sideLabel(lane.label, v.tops[i], 17));
-    canvas.setAttribute("aria-label", `Frekvensspekteret, viser ${fmtRange(v.snap(v.hzAt(0)), v.snap(v.hzAt(v.W)))}`);
+    canvas.setAttribute("aria-label", `Frekvensspekteret, viser ${fmtFreq(v.snap(v.hzAt(0)))} til ${fmtFreq(v.snap(v.hzAt(v.W)))}`);
     paint();
   }
 
