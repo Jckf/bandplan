@@ -89,6 +89,9 @@ button, input { font: inherit; color: inherit; }
 
 .lookup-row { display: flex; }
 
+/* Browsers default to a grey that is too faint on the white field. */
+.lookup input::placeholder { color: var(--ink-soft); opacity: 1; }
+
 .lookup input {
   width: min(22rem, 60vw);
   padding: 0.6rem 0.8rem;
