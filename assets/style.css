@@ -76,9 +76,9 @@ button, input { font: inherit; color: inherit; }
 }
 
 /* Light, system or dark: small, in the top right corner of the page. */
-.theme { position: absolute; top: 0.5rem; right: clamp(1rem, 4vw, 3rem); display: flex; border: 0; margin: 0; padding: 0; }
+.theme { position: absolute; top: 0.3rem; right: clamp(1rem, 4vw, 3rem); display: flex; border: 0; margin: 0; padding: 0; }
 .theme input { position: absolute; opacity: 0; }
-.theme span { display: grid; place-items: center; width: 2rem; height: 1.65rem; border: 1px solid var(--edge); border-left-width: 0; color: var(--ink-soft); cursor: pointer; }
+.theme span { display: grid; place-items: center; width: 2.25rem; height: 2rem; border: 1px solid var(--edge); border-left-width: 0; color: var(--ink-soft); cursor: pointer; }
 .theme label:first-of-type span { border-left-width: 1px; border-radius: 4px 0 0 4px; }
 .theme label:last-of-type span { border-radius: 0 4px 4px 0; }
 .theme span:hover { color: var(--ink); }
