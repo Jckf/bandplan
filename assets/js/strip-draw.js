@@ -107,7 +107,7 @@ export function createRenderer(canvas, v, ui) {
       const x0 = v.xOf(r.lo), x1 = v.xOf(r.hi);
       if (x1 < 0 || x0 > v.W) continue;
       block(x0, x1, y, h, amber, r.status === "secondary", 3);
-      const text = `${num(r.max_power_w)} ${r.power_reference === "e.i.r.p." ? "v.W e.i.r.p." : "v.W"}, ${STATUS[r.status][0].toLowerCase()}`;
+      const text = `${num(r.max_power_w)} ${r.power_reference === "e.i.r.p." ? "W e.i.r.p." : "W"}, ${STATUS[r.status][0].toLowerCase()}`;
       const l = Math.max(x0, x0 < v.gutter ? v.gutter : 0), rr = Math.min(x1, v.W);
       g.font = `600 13px ${UI_FONT}`;
       const tw = g.measureText(text).width;
