@@ -133,7 +133,8 @@ button, input { font: inherit; color: inherit; }
 
 .noscript { padding: 1rem clamp(1rem, 4vw, 3rem); font-weight: 500; }
 
-/* Band shortcuts */
+/* Band shortcuts. Only on narrow screens: wide ones have room for the band
+   names under the spectrum's scale, which do the same job. */
 
 .bands {
   display: flex;
@@ -399,6 +400,10 @@ ul.plain li { margin: 0.2rem 0; }
   .switch.small, .lanes-pick { margin-left: 0; margin-right: 0; width: 100%; }
   .dial-tools .view-toggle { margin-left: 0; }
   .chain th { width: 6.5rem; }
+}
+
+@media (min-width: 861px) {
+  .bands { display: none; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
