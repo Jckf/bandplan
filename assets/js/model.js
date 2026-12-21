@@ -16,9 +16,10 @@ export const model = {
   zones: [],        // places where neither regulation applies in part of the spectrum
 };
 
-// The range of the allocation tables.
+// The range the page covers: VLF to EHF. The tables go on to 3000 GHz, but
+// nothing is allocated above 275 GHz.
 export const MIN_HZ = 3e3;
-export const MAX_HZ = 3e12;
+export const MAX_HZ = 3e11;
 
 // Today's date where the visitor is, as 2026-12-31.
 export function today() {

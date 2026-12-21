@@ -33,6 +33,8 @@ check("band name without space", parseQuery("70cm").band.name, "70 cm");
 check("nonsense", parseQuery("abc"), null);
 check("zero", parseQuery("0"), null);
 check("backwards range", parseQuery("146-144"), null);
+check("above the range of the page", parseQuery("400 GHz"), null);
+check("top of the range", parseQuery("300 GHz"), { hz: 300e9 });
 
 // Band edges
 check("lower edge of 2 m is in the band", rulesAt(segFor(144 * MHZ)).length > 0, true);

@@ -67,7 +67,7 @@ const NAMES = [
     ["G", 3.95 * G, 5.85 * G], ["F", 4.9 * G, 7.05 * G], ["C", 5.85 * G, 8.2 * G], ["H", 7.05 * G, 10.1 * G],
     ["X", 8.2 * G, 12.4 * G], ["Ku", 12.4 * G, 18 * G], ["K", 18 * G, 26.5 * G], ["Ka", 26.5 * G, 40 * G],
     ["Q", 33 * G, 50 * G], ["U", 40 * G, 60 * G], ["V", 50 * G, 75 * G], ["E", 60 * G, 90 * G],
-    ["W", 75 * G, 110 * G], ["F", 90 * G, 140 * G], ["D", 110 * G, 170 * G], ["Y", 325 * G, 500 * G]]],
+    ["W", 75 * G, 110 * G], ["F", 90 * G, 140 * G], ["D", 110 * G, 170 * G]]],
   ["satellite", "Satellitt", "vanlige bånd for satellittsamband, ned fra og opp til satellitten. Grensene varierer mellom regioner og systemer", [
     ["L", 1.525 * G, 1.661 * G], ["S opp", 1.98 * G, 2.01 * G], ["S ned", 2.17 * G, 2.2 * G],
     ["C ned", 3.7 * G, 4.2 * G], ["C opp", 5.925 * G, 6.425 * G],
