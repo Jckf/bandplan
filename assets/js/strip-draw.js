@@ -93,7 +93,8 @@ export function createRenderer(canvas, v, ui) {
   }
 
   // The names of the amateur bands under the scale, below their marks. Where names would collide
-  // the better known band wins; the rest appear when zoomed in. Clicking a name
+  // the better known band wins; the rest appear when zoomed in. Each name hangs
+  // from a line that starts at the scale. Clicking a name
   // selects the band, so where each was drawn is kept in v.bandLabels.
   function drawBandLabels(y, h) {
     v.bandLabels = [];
@@ -108,8 +109,13 @@ export function createRenderer(canvas, v, ui) {
       const x0 = mid - w / 2, x1 = mid + w / 2;
       if (v.bandLabels.some((l) => x0 < l.x1 + 3 && x1 > l.x0 - 3)) continue;
       v.bandLabels.push({ x0, x1, y0: y, y1: y + h, band });
-      g.fillStyle = ui.licence === "limited" && !band.limited ? alpha(colour.text, 0.55) : colour.text;
-      g.fillText(band.name, mid, y + h / 2 + 1);
+      const locked = ui.licence === "limited" && !band.limited;
+      // A line from the scale down to the name, at the band's place on the scale.
+      const at = Math.round(clamp((b0 + b1) / 2, x0 + 4, x1 - 4)) + 0.5;
+      g.strokeStyle = alpha(SERVICE_GROUPS.amateur[1], locked ? 0.4 : 0.8); g.lineWidth = 1;
+      g.beginPath(); g.moveTo(at, v.axisTop + 1); g.lineTo(at, y + 2); g.stroke();
+      g.fillStyle = locked ? alpha(colour.text, 0.55) : colour.text;
+      g.fillText(band.name, mid, y + h / 2 + 2);
     }
   }
 
@@ -211,7 +217,12 @@ export function createRenderer(canvas, v, ui) {
       const x = v.xOf(f);
       if (x < -1 || x > v.W + 1) continue;
       g.beginPath(); g.moveTo(x + 0.5, y); g.lineTo(x + 0.5, y + (major ? 8 : 4)); g.stroke();
-      if (text && x - last > 66 && x > 30 && x < v.W - 30) { g.fillText(text, x, y + 12); last = x; }
+      if (text && x - last > 66 && x > 30 && x < v.W - 30) {
+        const w = g.measureText(text).width;
+        g.fillStyle = colour.glass; g.fillRect(x - w / 2 - 4, y + 10, w + 8, 17);   // hides the band lines behind the number
+        g.fillStyle = colour.text; g.fillText(text, x, y + 12);
+        last = x;
+      }
     }
   }
 
@@ -268,8 +279,8 @@ export function createRenderer(canvas, v, ui) {
       else if (lane.key === "exempt") drawExempt(y, lane.h);
       else drawAllocations(lane.key, y, lane.h);
     });
-    drawScale(v.axisTop);
     if (model.bands.length) drawBandLabels(v.axisTop + AXIS_H, BANDS_H);
+    drawScale(v.axisTop);
     v.lanes.forEach((lane, i) => sideLabel(lane.label, v.tops[i], 17));
     canvas.setAttribute("aria-label", `Frekvensspekteret, viser ${fmtFreq(v.snap(v.hzAt(0)))} til ${fmtFreq(v.snap(v.hzAt(v.W)))}`);
     paint();
