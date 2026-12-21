@@ -279,7 +279,6 @@ export function createRenderer(canvas, v, ui) {
     drawNames();
     g.font = `600 13px ${SCALE_FONT}`;
     v.gutter = Math.max(0, ...v.lanes.map((l) => g.measureText(l.label).width)) + 16;
-    v.bandLabels = [];
     v.lanes.forEach((lane, i) => {
       const y = v.tops[i];
       g.fillStyle = colour.lane;

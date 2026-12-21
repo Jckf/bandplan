@@ -3,7 +3,7 @@
 
 import { clamp, esc, num, fmtFreq, fmtRange } from "./format.js";
 import { model, findSeg, segFor, rulesAt, planAt, exemptIn, MIN_HZ, MAX_HZ } from "./model.js";
-import { PLAN_GROUPS, LANES, MARKERS, STATUS } from "./palette.js";
+import { PLAN_GROUPS, LANES, MARKERS, STATUS, NARROW_SCREEN } from "./palette.js";
 import { createRenderer, LANE_GAP, AXIS_H, NAME_H, BANDS_H, TAG_H } from "./strip-draw.js";
 import { attachInput } from "./strip-input.js";
 
@@ -35,7 +35,7 @@ export function createStrip(canvas, tip, ui, on) {
     },
   };
 
-  const narrowScreen = window.matchMedia("(max-width: 860px)");
+  const narrowScreen = window.matchMedia(NARROW_SCREEN);
 
   // Which lanes and rows are shown decides where each one sits and how tall the canvas is.
   function layout() {

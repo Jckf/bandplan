@@ -3,7 +3,7 @@
 
 import { num, fmtDate } from "./format.js";
 import { model, load, parseQuery, segFor, rulesAt, bandAt, bandHash } from "./model.js";
-import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, MARKERS } from "./palette.js";
+import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, MARKERS, NARROW_SCREEN, WIDE_SCREEN } from "./palette.js";
 import { createStrip } from "./strip.js";
 import { renderDetail, renderError } from "./detail.js";
 
@@ -35,7 +35,7 @@ const strip = createStrip($("strip"), $("tip"), ui, {
   band: (band) => selectBand(band),
 });
 
-const narrow = () => window.matchMedia("(max-width: 860px)").matches;
+const narrow = () => window.matchMedia(NARROW_SCREEN).matches;
 
 // After the selection changed. push adds a step to the browser history, so the
 // back button returns to the previous selection; scroll brings the answer into
@@ -138,6 +138,14 @@ function renderSources() {
     + "Båndplanenes utgaver står i detaljene for hver frekvens.";
 }
 
+// The title: back to how the page opens.
+$("home").addEventListener("click", (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;   // let the browser open a new tab
+  e.preventDefault();
+  reset();
+  e.currentTarget.blur();
+});
+
 $("lookup").addEventListener("submit", (e) => { e.preventDefault(); go($("freq").value, false); });
 
 document.querySelectorAll('input[name="licence"]').forEach((r) => r.addEventListener("change", () => {
@@ -155,8 +163,8 @@ strip.setDragMode(ui.dragMode);
 
 document.addEventListener("themechange", () => strip.retheme());
 
-// One switch per lane or row of band names. The choice is remembered under storageKey.
 // One row per lane or name source: a checkbox, its name and what it shows.
+// The choice is remembered under storageKey.
 function renderPicker(box, items, chosen, storageKey) {
   box.insertAdjacentHTML("beforeend", items.map((it) =>
     `<label><input type="checkbox" value="${it.key}"${chosen.has(it.key) ? " checked" : ""}><b>${it.label}</b><span>${it.what}</span></label>`).join(""));
@@ -180,12 +188,6 @@ $("bands").addEventListener("click", (e) => {
 
 $("zoom-in").addEventListener("click", () => strip.zoomBy(0.5));
 $("zoom-out").addEventListener("click", () => strip.zoomBy(2));
-$("home").addEventListener("click", (e) => {
-  if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;   // let the browser open a new tab
-  e.preventDefault();
-  reset();
-  e.currentTarget.blur();
-});
 $("zoom-all").addEventListener("click", () => strip.showAll());
 $("pan-left").addEventListener("click", () => strip.panBy(-0.25));
 $("pan-right").addEventListener("click", () => strip.panBy(0.25));

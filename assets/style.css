@@ -14,6 +14,7 @@
   --glass: #06141a;        /* darker than the lanes, so they stand out */
   --lane: #112e38;        /* dark enough for the needle to show at 3:1 */
   --dial-text: #dfe8ea;
+  --dial-soft: #b9c8cc;   /* running text on the dial and in the side panel */
   --dial-line: #47636c;   /* scale ticks */
   --dial-edge: #7692a0;   /* outlines of controls on the dial */
   --warn: #8a5a00;
@@ -183,7 +184,7 @@ button, input { font: inherit; color: inherit; }
 }
 
 .switch.small { display: flex; align-items: center; margin-left: 0.75rem; font-size: 0.9375rem; }
-.switch.small legend { float: left; padding: 0; margin-right: 0.5rem; color: #b9c8cc; }
+.switch.small legend { float: left; padding: 0; margin-right: 0.5rem; color: var(--dial-soft); }
 .switch.small span { padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); background: transparent; }
 .switch.small input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); }
 
@@ -203,7 +204,7 @@ button, input { font: inherit; color: inherit; }
   padding: 1rem 1.25rem 2rem;
   background: var(--glass);
   border-left: 1px solid var(--dial-line);
-  color: #b9c8cc;
+  color: var(--dial-soft);
   font-size: 0.9375rem;
 }
 .panel[hidden] { display: none; }

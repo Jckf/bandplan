@@ -49,6 +49,10 @@ export const STATUS = {
 
 export const EXEMPT_COLOUR = "#8fd6a4";
 
+// Screen widths the scripts need to know about. The same widths are in style.css.
+export const NARROW_SCREEN = "(max-width: 860px)";   // one column; band shortcuts above the spectrum
+export const WIDE_SCREEN = "(min-width: 1300px)";    // room for the side panel beside the page
+
 export const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
 // Names for parts of the spectrum, shown as rows above the lanes. Each source
