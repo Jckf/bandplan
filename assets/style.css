@@ -176,7 +176,7 @@ button, input { font: inherit; color: inherit; }
 .switch.small span { padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); background: transparent; }
 .switch.small input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); }
 
-.dial-tools .view-toggle { margin-left: 0.75rem; }
+.dial-tools .view-toggle { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; margin-left: auto; padding: 0; }
 .dial-tools .view-toggle[aria-expanded="true"] { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); }
 
 /* The side panel: what to show in the spectrum, and what it means. */
@@ -413,8 +413,7 @@ ul.plain li { margin: 0.2rem 0; }
   .top { grid-template-columns: 1fr; align-items: start; gap: 1rem; }
   .lookup input { width: 100%; }
   .detail { grid-template-columns: 1fr; gap: 1.25rem; }
-  .switch.small { margin-left: 0; margin-right: 0; width: 100%; }
-  .dial-tools .view-toggle { margin-left: 0; }
+  .switch.small { margin-left: 0; margin-right: 0; }
   .chain th { width: 6.5rem; }
 }
 
