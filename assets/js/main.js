@@ -29,44 +29,49 @@ const ui = {
 };
 
 const strip = createStrip($("strip"), $("tip"), ui, {
-  freq: (hz) => selectFreq(hz, false),
-  range: (lo, hi, bandName) => selectRange(lo, hi, false, bandName),
+  // Steps with the arrow keys replace the address instead of adding to the history.
+  freq: (hz, step) => selectFreq(hz, { push: !step }),
+  range: (lo, hi, bandName) => selectRange(lo, hi, { bandName }),
 });
 
 const narrow = () => window.matchMedia("(max-width: 860px)").matches;
 
-function update(hash, fromLookup) {
+// After the selection changed. push adds a step to the browser history, so the
+// back button returns to the previous selection; scroll brings the answer into
+// view on narrow screens.
+function update(hash, { push = true, scroll = false } = {}) {
   // An empty hash would leave the old one in the address, so name the page itself.
-  if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
-  renderBands();
+  const url = hash || location.pathname + location.search;
+  if (location.hash !== hash) (push ? history.pushState : history.replaceState).call(history, null, "", url);
+  markBands();
   strip.paint();
   renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
-  if (fromLookup && narrow()) $("verdict").scrollIntoView({ behavior: "smooth", block: "start" });
+  if (scroll && narrow()) $("verdict").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
-function selectFreq(hz, fromLookup) {
+function selectFreq(hz, opts) {
   ui.sel = hz; ui.range = null;
-  update(`#${num(hz / 1e6)}`, fromLookup);
+  update(`#${num(hz / 1e6)}`, opts);
 }
 
-function selectRange(lo, hi, fromLookup, bandName) {
+function selectRange(lo, hi, { bandName, ...opts } = {}) {
   ui.sel = null; ui.range = { lo, hi };
-  update(bandName ? `#${bandHash(bandName)}` : `#${num(lo / 1e6)}-${num(hi / 1e6)}`, fromLookup);
+  update(bandName ? `#${bandHash(bandName)}` : `#${num(lo / 1e6)}-${num(hi / 1e6)}`, opts);
 }
 
 // Back to how the page opens: nothing selected, the whole spectrum in view.
-function reset() {
+function reset(opts) {
   ui.sel = null; ui.range = null;
   $("freq").value = "";
   $("lookup-error").hidden = true;
   strip.showAll();
-  update("", false);
+  update("", opts);
   window.scrollTo(0, 0);
 }
 
-function selectBand(band) {
+function selectBand(band, opts) {
   strip.showRange(band.lower_hz, band.upper_hz);
-  selectRange(band.lower_hz, band.upper_hz, true, band.name);
+  selectRange(band.lower_hz, band.upper_hz, { bandName: band.name, ...opts });
 }
 
 // Zoom to the amateur band around a frequency, or to its surroundings.
@@ -76,6 +81,8 @@ function showAround(hz) {
   strip.showRange(Math.max(seg.lower_hz, hz * 0.9), Math.min(seg.upper_hz, hz * 1.1));
 }
 
+// Look up what was typed, or what the address says. From the address nothing
+// is added to the history and the page does not scroll.
 function go(text, fromHash) {
   const q = parseQuery(text);
   const err = $("lookup-error");
@@ -87,29 +94,36 @@ function go(text, fromHash) {
     return;
   }
   err.hidden = true;
-  if (q.band) selectBand(q.band);
-  else if (q.range) { strip.showRange(...q.range); selectRange(...q.range, true); }
-  else { selectFreq(q.hz, true); showAround(q.hz); }
+  const opts = { push: !fromHash, scroll: !fromHash };
+  if (q.band) selectBand(q.band, opts);
+  else if (q.range) { strip.showRange(...q.range); selectRange(...q.range, opts); }
+  else { selectFreq(q.hz, opts); showAround(q.hz); }
 }
 
+// The band shortcuts are built once per licence choice, so a button keeps the
+// keyboard focus when it is used; markBands only updates which one is pressed.
 function renderBands() {
-  const inBand = (b) => (ui.range ? ui.range.lo >= b.lower_hz && ui.range.hi <= b.upper_hz
-    : ui.sel != null && ui.sel >= b.lower_hz && ui.sel <= b.upper_hz);
   $("bands").innerHTML = model.bands.map((b, i) => {
     const locked = ui.licence === "limited" && !b.limited;
-    return `<button type="button" data-i="${i}" aria-pressed="${inBand(b)}"${locked ? ' class="locked" title="Krever full lisens"' : ""}>${b.name}</button>`;
+    return `<button type="button" data-i="${i}"${locked ? ' class="locked" title="Krever full lisens"' : ""}>${b.name}</button>`;
   }).join("");
+  markBands();
+}
+
+function markBands() {
+  const inBand = (b) => (ui.range ? ui.range.lo >= b.lower_hz && ui.range.hi <= b.upper_hz
+    : ui.sel != null && ui.sel >= b.lower_hz && ui.sel <= b.upper_hz);
+  $("bands").querySelectorAll("button").forEach((button) => button.setAttribute("aria-pressed", inBand(model.bands[+button.dataset.i])));
 }
 
 function renderLegend() {
   const sw = (c, extra = "") => `<i style="background:${c};${extra}"></i>`;
-  const hatch = "background-image:repeating-linear-gradient(135deg,rgba(15,42,51,.75) 0 2px,transparent 2px 5px)";
   const items = (groups) => Object.values(groups).map(([n, c]) => `<li>${sw(c)}${n}</li>`).join("");
   $("legend").innerHTML = `
     <div><h2>Lagene</h2><ul class="lanes">${LANES.map((l) => `<li><b>${l.label}</b><span>${l.what}</span></li>`).join("")}</ul>
       <h2 class="more">Navn på frekvensområder</h2><ul class="lanes">${MARKERS.map((m) => `<li><b>${m.label}</b><span>${m.what}</span></li>`).join("")}</ul></div>
     <div><h2>Tjenester i ITU, CEPT og Nkom</h2><ul>${items(SERVICE_GROUPS)}
-      <li class="gap">${sw("#9aa7a0")}Primær</li><li>${sw("#9aa7a0", hatch)}Sekundær</li></ul></div>
+      <li class="gap">${sw("#9aa7a0")}Primær</li><li><i class="hatch" style="background-color:#9aa7a0"></i>Sekundær</li></ul></div>
     <div><h2>Båndplan</h2><ul>${items(PLAN_GROUPS)}</ul>
       <h2 class="more">Fribruk</h2><ul><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul></div>`;
 }
@@ -138,20 +152,20 @@ strip.setDragMode(ui.dragMode);
 
 document.addEventListener("themechange", () => strip.retheme());
 
-// One switch per lane or row of band names. The choice is remembered.
-function renderPicker(id, items, chosen) {
-  $(id).insertAdjacentHTML("beforeend", items.map((it) =>
+// One switch per lane or row of band names. The choice is remembered under storageKey.
+function renderPicker(box, items, chosen, storageKey) {
+  box.insertAdjacentHTML("beforeend", items.map((it) =>
     `<label title="${it.what}"><input type="checkbox" value="${it.key}"${chosen.has(it.key) ? " checked" : ""}><span>${it.label}</span></label>`).join(""));
-  $(id).addEventListener("change", (e) => {
+  box.addEventListener("change", (e) => {
     if (e.target.checked) chosen.add(e.target.value); else chosen.delete(e.target.value);
-    try { localStorage.setItem(id, [...chosen].join(",")); } catch (err) { /* private mode */ }
-    strip.setLanes();
+    try { localStorage.setItem(storageKey, [...chosen].join(",")); } catch (err) { /* private mode */ }
+    strip.relayout();
   });
 }
 
 $("bands").addEventListener("click", (e) => {
   const b = e.target.closest("button");
-  if (b) selectBand(model.bands[+b.dataset.i]);
+  if (b) selectBand(model.bands[+b.dataset.i], { scroll: true });
 });
 
 $("zoom-in").addEventListener("click", () => strip.zoomBy(0.5));
@@ -160,23 +174,28 @@ $("home").addEventListener("click", (e) => {
   if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;   // let the browser open a new tab
   e.preventDefault();
   reset();
+  e.currentTarget.blur();
 });
 $("zoom-all").addEventListener("click", () => strip.showAll());
 $("pan-left").addEventListener("click", () => strip.panBy(-0.25));
 $("pan-right").addEventListener("click", () => strip.panBy(0.25));
 
-const fromHash = () => { if (location.hash.length > 1) go(decodeURIComponent(location.hash.slice(1)), true); };
-window.addEventListener("hashchange", fromHash);
+// The address decides the selection: on load, and when the visitor goes back or forward.
+function fromAddress() {
+  if (location.hash.length > 1) go(decodeURIComponent(location.hash.slice(1)), true);
+  else if (ui.sel != null || ui.range) reset({ push: false });
+}
+window.addEventListener("popstate", fromAddress);
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
-renderPicker("lanes", LANES, ui.lanes);
-renderPicker("markers", MARKERS, ui.markers);
+renderPicker($("lanes"), LANES, ui.lanes, "lanes");
+renderPicker($("markers"), MARKERS, ui.markers, "markers");
 renderLegend();
 renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
 load("data/bandplan.json").then(() => {
   renderBands();
   renderSources();
   strip.refresh();
-  fromHash();
+  fromAddress();
 }, () => renderError($("detail")));

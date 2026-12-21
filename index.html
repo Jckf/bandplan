@@ -49,12 +49,6 @@
         <label><input type="radio" name="drag" value="select"><span>velge område</span></label>
         <label><input type="radio" name="drag" value="pan"><span>flytte</span></label>
       </fieldset>
-      <fieldset class="lanes-pick" id="lanes">
-        <legend>Vis lag</legend>
-      </fieldset>
-      <fieldset class="lanes-pick" id="markers">
-        <legend>Vis navn</legend>
-      </fieldset>
     </div>
     <div class="strip-wrap">
       <canvas id="strip" tabindex="0" role="application" aria-label="Frekvensspekteret" aria-describedby="strip-help"></canvas>
@@ -62,7 +56,7 @@
     </div>
     <details class="explain">
       <summary>Forklaring til lag, farger og taster</summary>
-      <p id="strip-help" class="help">Klikk for å velge en frekvens. Rull eller knip for å zoome. Med tastaturet: piltastene flytter den valgte frekvensen, Shift og piltast flytter utsnittet, pluss og minus zoomer.</p>
+      <p id="strip-help" class="help">Klikk for å velge en frekvens, eller på et båndnavn for å velge hele båndet. Hold Ctrl (⌘ på Mac) og rull, eller knip, for å zoome. Med tastaturet: piltastene flytter den valgte frekvensen, Shift og piltast flytter utsnittet, pluss og minus zoomer.</p>
       <div class="legend" id="legend"></div>
     </details>
   </section>

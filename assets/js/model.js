@@ -16,10 +16,18 @@ export const model = {
   zones: [],        // places where neither regulation applies in part of the spectrum
 };
 
-const today = new Date().toISOString().slice(0, 10);
+// The range of the allocation tables.
+export const MIN_HZ = 3e3;
+export const MAX_HZ = 3e12;
 
-export const ruleActive = (r) =>
-  (!r.valid_from || r.valid_from <= today) && (!r.valid_until || r.valid_until >= today);
+// Today's date where the visitor is, as 2026-12-31.
+export function today() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+export const ruleActive = (r, day = today()) =>
+  (!r.valid_from || r.valid_from <= day) && (!r.valid_until || r.valid_until >= day);
 
 export async function load(url) {
   const r = await fetch(url);
@@ -106,8 +114,11 @@ export const rulesAt = (seg) => (hasRules(seg) ? seg.amateur.regulation.rules : 
 
 export const bandAt = (hz) => model.bands.find((b) => hz >= b.lower_hz && hz <= b.upper_hz);
 
-// Rules currently in force for a licence, as drawn in the "Forskrift" lane.
-export const activeRules = (licence) => model.rules.filter((r) => r.licence === licence && ruleActive(r));
+// Rules currently in force for a licence, as drawn in the "Amatør" lane.
+export function activeRules(licence) {
+  const day = today();
+  return model.rules.filter((r) => r.licence === licence && ruleActive(r, day));
+}
 
 // Band plan segments covering a frequency, narrowest first.
 export function planAt(seg, hz) {
@@ -151,12 +162,12 @@ export function parseQuery(text) {
   const r = flat.match(/^(\d+(?:\.\d+)?)[-–](\d+(?:\.\d+)?)(hz|khz|mhz|ghz)?$/);
   if (r) {
     const u = units[r[3] || "mhz"], lo = parseFloat(r[1]) * u, hi = parseFloat(r[2]) * u;
-    return lo >= 1 && hi > lo && hi <= 3e12 ? { range: [lo, hi] } : null;
+    return lo >= 1 && hi > lo && hi <= MAX_HZ ? { range: [lo, hi] } : null;
   }
   const m = flat.match(/^(\d+(?:\.\d+)?)(hz|khz|mhz|ghz)?$/);
   if (!m) return null;
   const hz = parseFloat(m[1]) * units[m[2] || "mhz"];
-  return hz >= 1 && hz <= 3e12 ? { hz } : null;
+  return hz >= 1 && hz <= MAX_HZ ? { hz } : null;
 }
 
 export const bandHash = (name) => name.toLowerCase().replace(/\s+/g, "");

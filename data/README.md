@@ -8,7 +8,7 @@ Two kinds of files live here:
   A weekly GitHub Actions job (`.github/workflows/refresh-data.yml`) does this and opens a pull request when one of them has changed.
 - **Hand-maintained**: `nkom/amateur-regulation.json`, `iaru-r1/*.json` and `nrrl/*.json` were typed in from the regulation text and the band plan PDFs. They are sources in this repository, not build output: edit them directly when a publisher issues a new edition.
 
-`bandplan.json` is generated from all of them. After any change run `python3 tools/build_bandplan.py && python3 tools/check.py`. The build stops on a service name or band plan mode it does not recognise, and `check.py` tests the invariants (contiguous spectrum, rules covering their segments, limited licence never exceeding full, band plan segments inside their bands).
+`bandplan.json` is generated from all of them. After any change run `python3 tools/build_bandplan.py && python3 tools/check.py`. The page's own logic (search field, band edges, the answer for a frequency or range) has tests in `tests/`: serve the repository root with `python3 -m http.server` and open `/tests/`. The build stops on a service name or band plan mode it does not recognise, and `check.py` tests the invariants (contiguous spectrum, rules covering their segments, limited licence never exceeding full, band plan segments inside their bands).
 
 | File | Content | Source |
 |---|---|---|

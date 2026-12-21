@@ -19,6 +19,7 @@
   --warn: #8a5a00;
   --amber: #f5a800;
   --needle: #e0245e;
+  --on-needle: #ffffff;   /* text on the needle's tag */
   --ok: #17694a;
   --no: #8a2b2b;
   --on-colour: #0f2a33;   /* text on amber and on the coloured blocks, in both themes */
@@ -178,6 +179,8 @@ button, input { font: inherit; color: inherit; }
 .lanes-pick span { display: block; padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); border-radius: 999px; color: #b9c8cc; cursor: pointer; }
 .lanes-pick input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); font-weight: 500; }
 .lanes-pick input:focus-visible + span { outline: 3px solid var(--needle); outline-offset: 2px; }
+.legend i.hatch { background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--on-colour) 75%, transparent) 0 2px, transparent 2px 5px); }
+
 
 .strip-wrap { position: relative; }
 

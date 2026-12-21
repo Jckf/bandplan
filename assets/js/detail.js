@@ -1,8 +1,9 @@
 // The answer and the detail blocks below the spectrum.
 
 import { esc, num, fmtFreq, fmtRange, fmtSize, fmtDate, freqUnit, listAnd } from "./format.js";
-import { model, segFor, segsIn, rulesAt, ruleActive, planAt, mergeIntervals, exemptIn, masksIn, conditionsFor, zonesIn } from "./model.js";
+import { model, exemptIn, masksIn, conditionsFor, zonesIn } from "./model.js";
 import { PLAN_GROUPS, STATUS } from "./palette.js";
+import { frequencyVerdict, rangeVerdict, LICENCE, powerUnit } from "./verdict.js";
 
 const LEVELS = {
   itu_region1: "ITUs tabell for Region 1",
@@ -10,15 +11,10 @@ const LEVELS = {
   norway: "Nkoms frekvensplan",
 };
 
-const LICENCE = { full: "full lisens", limited: "begrenset lisens" };
-
 // Both regulations leave out part of the spectrum around Ny-Ålesund.
 const zoneNote = (lo, hi = lo) => zonesIn(lo, hi).map((z) =>
   ` Gjelder ikke innenfor ${z.radius_km} km fra ${esc(z.place)} sentrum på Svalbard (${fmtRange(z.lower_hz, z.upper_hz)}).`).join("");
 
-const NEEDS_LICENCE = " Annen bruk krever frekvenstillatelse fra Nkom.";
-
-const powerUnit = (r) => (r.power_reference === "e.i.r.p." ? "W e.i.r.p." : "W");
 const statusWord = (s) => STATUS[s][0].toLowerCase();
 const capital = (s) => s[0].toUpperCase() + s.slice(1);
 
@@ -123,9 +119,10 @@ function groupHtml(title, list, lo, hi) {
 const EXEMPT_MAX = 40;
 
 function exemptBlock(lo, hi = lo) {
-  const found = exemptIn(lo, hi), masks = masksIn(lo, hi);
+  const found = exemptIn(lo, hi);
   // The ultra-wideband masks alone are not worth a block: they cover most of the spectrum.
   if (!found.length) return "";
+  const masks = masksIn(lo, hi);
   const src = model.sources.licence_exempt;
   const point = lo === hi;
   const groups = new Map();
@@ -133,9 +130,9 @@ function exemptBlock(lo, hi = lo) {
   const sorted = [...groups].sort((a, b) => a[0].localeCompare(b[0], "nb"));
   const uwb = masks.length ? `<p class="src">I tillegg tillater ${esc(listAnd([...new Set(masks.map((m) => m.section))]))} ultrabredbåndsutstyr (UWB) med svært lav effekt over store deler av spekteret.</p>` : "";
   return `<section class="block"><h2>Uten egen tillatelse</h2>
-    ${found.length ? `<p>${point ? "På denne frekvensen" : "I dette området"} kan hvem som helst bruke utstyr som oppfyller kravene, til formålene under, uten lisens. Klikk på en linje for å se vilkårene.</p>
-      ${sorted.slice(0, EXEMPT_MAX).map(([title, list]) => groupHtml(title, list, point ? 0 : lo, point ? Infinity : hi)).join("")}
-      ${sorted.length > EXEMPT_MAX ? `<p class="src">Viser ${EXEMPT_MAX} av ${sorted.length} formål. Velg et smalere område for å se resten.</p>` : ""}` : ""}
+    <p>${point ? "På denne frekvensen" : "I dette området"} kan hvem som helst bruke utstyr som oppfyller kravene, til formålene under, uten lisens. Klikk på en linje for å se vilkårene.</p>
+    ${sorted.slice(0, EXEMPT_MAX).map(([title, list]) => groupHtml(title, list, point ? 0 : lo, point ? Infinity : hi)).join("")}
+    ${sorted.length > EXEMPT_MAX ? `<p class="src">Viser ${EXEMPT_MAX} av ${sorted.length} formål. Velg et smalere område for å se resten.</p>` : ""}
     ${uwb}
     <p class="src">Bindende. <a href="${esc(src.url)}">Fribruksforskriften</a>, sist endret ved ${esc(src.last_amended || "")}. Tekst fra Lovdata. Bruken er ikke beskyttet mot forstyrrelser, og dette er ikke amatørradio: amatørlisensen gir ingen ekstra rettigheter her.${zoneNote(lo, hi)}</p></section>`;
 }
@@ -145,8 +142,6 @@ function usesBlock(segs) {
   if (!apps.length) return "";
   return `<details class="block"><summary>Bruk i Norge</summary><p lang="en">${apps.map(esc).join(", ")}</p><p class="src">Fra Nkoms frekvensportal, som oppgir dette på engelsk.</p></details>`;
 }
-
-const EXEMPT_HINT = " Noe utstyr kan likevel brukes uten egen tillatelse, se under.";
 
 const planHead = (p) => {
   const range = p.plan_segment_hz || [p.lower_hz, p.upper_hz];
@@ -162,35 +157,9 @@ const editionText = (bp) => `Veiledende. ${esc(bp.publisher)}${bp.edition ? `, u
 // ------------------------------------------------------------ one frequency
 
 function renderFrequency(ui, verdict, body) {
-  const hz = ui.sel, seg = segFor(hz), am = seg.amateur;
-  const all = rulesAt(seg);
-  const mine = all.filter((r) => r.licence === ui.licence);
-  const plan = planAt(seg, hz);
-  const reserved = plan.find((p) => p.class === "beacon" || p.class === "guard");
-
-  let answer, cls, why;
-  if (mine.length) {
-    const now = mine.find(ruleActive) || mine[0];
-    why = `${STATUS[now.status][0]} status, inntil ${num(now.max_power_w)} ${powerUnit(now)} med ${LICENCE[ui.licence]}.`;
-    if (reserved && reserved.class === "beacon") {
-      answer = "Tillatt, men satt av til radiofyr"; cls = "warn";
-      why += " Båndplanen setter av dette området til radiofyr, så unngå å sende her.";
-    } else if (reserved) {
-      answer = "Tillatt, men satt av som vernebånd"; cls = "warn";
-      why += " Båndplanen holder dette området ledig, så unngå å sende her.";
-    } else {
-      answer = "Du kan sende her"; cls = "yes";
-      if (plan.length && plan[0].class === "satellite") why += " Båndplanen setter av området til satellittsamband.";
-    }
-  } else if (all.length) {
-    answer = "Krever full lisens"; cls = "no";
-    why = "Båndet er åpent for radioamatører, men ikke med begrenset lisens.";
-  } else {
-    answer = "Ikke åpent for radioamatører"; cls = "no";
-    why = "Forskriften åpner ikke for amatørsending på denne frekvensen.";
-    if (exemptIn(hz).length) why += EXEMPT_HINT;
-    why += NEEDS_LICENCE;
-  }
+  const hz = ui.sel;
+  const { answer, cls, why, seg, all, mine, plan } = frequencyVerdict(hz, ui.licence);
+  const am = seg.amateur;
 
   const [u, unit] = freqUnit(hz);
   verdict.innerHTML = `<p class="freq">${num(hz / u)}<small>${unit}</small></p>
@@ -271,33 +240,12 @@ const PLAN_ROWS_MAX = 60;
 
 function renderRange(ui, verdict, body, zoomTo) {
   const { lo, hi } = ui.range;
-  const segs = segsIn(lo, hi);
-  const rulesOf = (licence) => {
-    const seen = new Map();
-    for (const s of segs) for (const r of rulesAt(s))
-      if (r.licence === licence) seen.set(`${r.regulation_band_hz}|${r.valid_from || ""}`, r);
-    return [...seen.values()].sort((p, q) => p.regulation_band_hz[0] - q.regulation_band_hz[0]);
-  };
-  const mine = rulesOf(ui.licence), full = rulesOf("full");
-  const open = mergeIntervals(mine.filter(ruleActive)
-    .map((r) => [Math.max(r.regulation_band_hz[0], lo), Math.min(r.regulation_band_hz[1], hi)]));
-  const covered = open.reduce((n, [x, y]) => n + (y - x), 0);
-
-  let answer, cls, why = "";
-  if (covered >= hi - lo) { answer = "Du kan sende i hele området"; cls = "yes"; }
-  else if (covered > 0) {
-    answer = "Du kan sende i deler av området"; cls = "yes";
-    why = `Åpent med ${LICENCE[ui.licence]}: ${open.map((iv) => fmtRange(...iv)).join(", ")}. `;
-  } else if (full.length) { answer = "Krever full lisens"; cls = "no"; why = "Området har amatørbånd, men ingen som er åpne med begrenset lisens. "; }
-  else {
-    answer = "Ikke åpent for radioamatører"; cls = "no";
-    why = `Forskriften åpner ikke for amatørsending i dette området.${exemptIn(lo, hi).length ? EXEMPT_HINT : ""}${NEEDS_LICENCE} `;
-  }
+  const { answer, cls, why, segs, mine, full } = rangeVerdict(lo, hi, ui.licence);
 
   const [u, unit] = freqUnit(hi);
   verdict.innerHTML = `<p class="freq">${num(lo / u)}–${num(hi / u)}<small>${unit}</small></p>
     <p class="answer ${cls}">${answer}</p>
-    <p class="why">${why}Området er ${fmtSize(hi - lo)} bredt.</p>
+    <p class="why">${why ? `${why} ` : ""}Området er ${fmtSize(hi - lo)} bredt.</p>
     <p><button type="button" class="plainbtn" id="zoom-range">Zoom til området</button></p>`;
   verdict.querySelector("#zoom-range").addEventListener("click", () => zoomTo(lo, hi));
 

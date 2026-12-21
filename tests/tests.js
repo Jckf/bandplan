@@ -1,0 +1,98 @@
+// Checks of the logic that decides what the page says. Open tests/index.html
+// from a local web server. The result is also left in window.testResults.
+
+import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals } from "../assets/js/model.js";
+import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
+import { fmtFreq, fmtRange, num } from "../assets/js/format.js";
+import { MARKERS, LANES } from "../assets/js/palette.js";
+
+const results = [];
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+function check(name, got, want) {
+  const ok = same(got, want);
+  results.push({ name, ok, detail: ok ? "" : `got ${JSON.stringify(got)}, want ${JSON.stringify(want)}` });
+}
+
+const MHZ = 1e6;
+
+await load("../data/bandplan.json");
+
+// Formatting
+check("decimal comma", num(145.5), "145,5");
+check("kHz below 30 MHz", fmtFreq(7.074 * MHZ), "7074 kHz");
+check("range in MHz", fmtRange(144 * MHZ, 146 * MHZ), "144–146 MHz");
+
+// What the search field understands
+check("frequency defaults to MHz", parseQuery("145,500"), { hz: 145.5 * MHZ });
+check("decimal point", parseQuery("145.5"), { hz: 145.5 * MHZ });
+check("unit kHz", parseQuery("7074 kHz"), { hz: 7.074 * MHZ });
+check("unit GHz", parseQuery("10 GHz"), { hz: 10e9 });
+check("range", parseQuery("144-146"), { range: [144 * MHZ, 146 * MHZ] });
+check("band name", parseQuery("2 m").band.name, "2 m");
+check("band name without space", parseQuery("70cm").band.name, "70 cm");
+check("nonsense", parseQuery("abc"), null);
+check("zero", parseQuery("0"), null);
+check("backwards range", parseQuery("146-144"), null);
+
+// Band edges
+check("lower edge of 2 m is in the band", rulesAt(segFor(144 * MHZ)).length > 0, true);
+check("upper edge of 2 m is in the band", rulesAt(segFor(146 * MHZ)).length > 0, true);
+check("just above 2 m is not", rulesAt(segFor(146 * MHZ + 1)).length, 0);
+
+// Dated rules
+check("rule not yet in force", ruleActive({ valid_from: "2028-01-01" }, "2027-12-31"), false);
+check("rule in force on its first day", ruleActive({ valid_from: "2028-01-01" }, "2028-01-01"), true);
+check("rule in force on its last day", ruleActive({ valid_until: "2027-12-31" }, "2027-12-31"), true);
+check("rule run out", ruleActive({ valid_until: "2027-12-31" }, "2028-01-01"), false);
+
+// The answer for one frequency
+const answer = (mhz, licence = "full", day = "2026-12-21") => frequencyVerdict(mhz * MHZ, licence, day).answer;
+check("145,5 MHz", answer(145.5), "Du kan sende her");
+check("145,5 MHz with limited licence", answer(145.5, "limited"), "Du kan sende her");
+check("14,1 MHz is a beacon segment", answer(14.1), "Tillatt, men satt av til radiofyr");
+check("29,515 MHz is a guard band", answer(29.515), "Tillatt, men satt av som vernebånd");
+check("1270 MHz with limited licence", answer(1270, "limited"), "Krever full lisens");
+check("100 MHz", answer(100), "Ikke åpent for radioamatører");
+check("100 MHz names the licence requirement", frequencyVerdict(100 * MHZ, "full").why.includes("frekvenstillatelse fra Nkom"), true);
+check("433,5 MHz points to licence-free use", frequencyVerdict(433.5 * MHZ, "limited", "2026-12-21").cls, "yes");
+check("866 MHz points to licence-free use", frequencyVerdict(866 * MHZ, "full").why.includes("uten egen tillatelse"), true);
+check("1270 MHz before 2028: 300 W", frequencyVerdict(1270 * MHZ, "full", "2027-12-31").why.includes("300 W"), true);
+check("1270 MHz from 2028: 0,02 W", frequencyVerdict(1270 * MHZ, "full", "2028-01-01").why.includes("0,02 W"), true);
+
+// A frequency whose only rule starts later must not be reported as open.
+{
+  const seg = segFor(1270 * MHZ), kept = seg.amateur.regulation.rules;
+  seg.amateur.regulation.rules = kept.filter((r) => r.valid_from);
+  check("only a future rule", answer(1270, "full", "2027-06-01"), "Ikke åpent ennå");
+  seg.amateur.regulation.rules = kept.filter((r) => r.valid_until);
+  check("only a rule that has run out", answer(1270, "full", "2028-06-01"), "Ikke lenger åpent");
+  seg.amateur.regulation.rules = kept;
+}
+
+// The answer for a range
+const rangeAnswer = (lo, hi, licence = "full") => rangeVerdict(lo * MHZ, hi * MHZ, licence, "2026-12-21").answer;
+check("144–146 MHz", rangeAnswer(144, 146), "Du kan sende i hele området");
+check("140–150 MHz", rangeAnswer(140, 150), "Du kan sende i deler av området");
+check("140–150 MHz lists the open part", rangeVerdict(140 * MHZ, 150 * MHZ, "full", "2026-12-21").why, "Åpent med full lisens: 144–146 MHz.");
+check("1240–1300 MHz with limited licence", rangeAnswer(1240, 1300, "limited"), "Krever full lisens");
+check("100–101 MHz", rangeAnswer(100, 101), "Ikke åpent for radioamatører");
+
+// Licence-exempt use
+check("433,5 MHz has licence-exempt provisions", exemptIn(433.5 * MHZ).length > 0, true);
+check("145,5 MHz has none", exemptIn(145.5 * MHZ).length, 0);
+check("PMR446", exemptIn(446.1 * MHZ).some((p) => p.limit === "500 mW e.r.p."), true);
+
+// Helpers and tables
+check("merge intervals", mergeIntervals([[5, 7], [1, 3], [2, 4]]), [[1, 4], [5, 7]]);
+check("ITU names stop at EHF", MARKERS.find((m) => m.key === "itu").bands.at(-1).abbr, "EHF");
+check("ITU names do not overlap", MARKERS.find((m) => m.key === "itu").levels, 1);
+check("waveguide bands need two levels", MARKERS.find((m) => m.key === "waveguide").levels, 2);
+check("every allocation level has a lane", ["itu_region1", "eca", "norway"].every((k) => LANES.some((l) => l.key === k)), true);
+check("27 amateur bands", model.bands.length, 27);
+
+const failed = results.filter((r) => !r.ok);
+document.getElementById("summary").textContent = failed.length ? `${failed.length} of ${results.length} failed` : `All ${results.length} passed`;
+document.getElementById("summary").className = failed.length ? "fail" : "ok";
+document.getElementById("results").innerHTML = results.map((r) =>
+  `<li class="${r.ok ? "ok" : "fail"}">${r.ok ? "ok" : "FAIL"}: ${r.name}${r.detail ? ` (${r.detail.replace(/</g, "&lt;")})` : ""}</li>`).join("");
+window.testResults = { total: results.length, failed: failed.map((r) => `${r.name}: ${r.detail}`) };
