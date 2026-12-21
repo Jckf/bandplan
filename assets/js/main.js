@@ -164,6 +164,12 @@ function renderPicker(box, items, chosen, storageKey) {
   });
 }
 
+// The examples on the empty page.
+$("detail").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-q]");
+  if (b) go(b.dataset.q, false);
+});
+
 $("bands").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (b) selectBand(model.bands[+b.dataset.i], { scroll: true });

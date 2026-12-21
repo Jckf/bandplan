@@ -282,12 +282,22 @@ function renderRange(ui, verdict, body, zoomTo) {
 
 // -------------------------------------------------------------------- entry
 
+// Starting points for the empty page: [what to look up, what the button says].
+const EXAMPLES = [
+  ["145,5", "145,500 MHz"],
+  ["2 m", "2 m-båndet"],
+  ["7074 kHz", "7074 kHz"],
+  ["446,1", "PMR446"],
+  ["863-870", "863–870 MHz"],
+];
+
 export function renderDetail(ui, verdict, body, zoomTo) {
   if (ui.range) return renderRange(ui, verdict, body, zoomTo);
   if (ui.sel != null) return renderFrequency(ui, verdict, body);
   verdict.innerHTML = "";
   body.innerHTML = `<div class="intro wide"><h2>Velg en frekvens</h2>
-    <p>Klikk i spekteret, velg et bånd eller skriv en frekvens. Da ser du om du kan sende der, med hvilken effekt, hva båndplanen anbefaler og hvem du deler båndet med.</p></div>`;
+    <p>Klikk i spekteret, velg et bånd eller skriv en frekvens. Da ser du om du kan sende der, med hvilken effekt, hva båndplanen anbefaler og hvem du deler båndet med.</p>
+    <p class="try">Prøv for eksempel ${EXAMPLES.map(([q, text]) => `<button type="button" class="plainbtn" data-q="${esc(q)}">${esc(text)}</button>`).join(" ")}</p></div>`;
 }
 
 export function renderError(body) {
