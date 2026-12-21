@@ -117,16 +117,18 @@ function markBands() {
   $("bands").querySelectorAll("button").forEach((button) => button.setAttribute("aria-pressed", inBand(model.bands[+button.dataset.i])));
 }
 
+// What the colours mean. The lanes and name rows are explained where they are chosen.
 function renderLegend() {
   const sw = (c, extra = "") => `<i style="background:${c};${extra}"></i>`;
   const items = (groups) => Object.values(groups).map(([n, c]) => `<li>${sw(c)}${n}</li>`).join("");
   $("legend").innerHTML = `
-    <div><h2>Lagene</h2><ul class="lanes">${LANES.map((l) => `<li><b>${l.label}</b><span>${l.what}</span></li>`).join("")}</ul>
-      <h2 class="more">Navn på frekvensområder</h2><ul class="lanes">${MARKERS.map((m) => `<li><b>${m.label}</b><span>${m.what}</span></li>`).join("")}</ul></div>
-    <div><h2>Tjenester i ITU, CEPT og Nkom</h2><ul>${items(SERVICE_GROUPS)}
-      <li class="gap">${sw("#9aa7a0")}Primær</li><li><i class="hatch" style="background-color:#9aa7a0"></i>Sekundær</li></ul></div>
-    <div><h2>Båndplan</h2><ul>${items(PLAN_GROUPS)}</ul>
-      <h2 class="more">Fribruk</h2><ul><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul></div>`;
+    <h3>Farger i ITU, CEPT og Nkom</h3>
+    <ul>${items(SERVICE_GROUPS)}</ul>
+    <ul><li>${sw("#9aa7a0")}Primær</li><li><i class="hatch" style="background-color:#9aa7a0"></i>Sekundær</li></ul>
+    <h3>Farger i båndplanen</h3>
+    <ul>${items(PLAN_GROUPS)}</ul>
+    <h3>Farge i Fribruk</h3>
+    <ul><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul>`;
 }
 
 function renderSources() {
@@ -154,9 +156,10 @@ strip.setDragMode(ui.dragMode);
 document.addEventListener("themechange", () => strip.retheme());
 
 // One switch per lane or row of band names. The choice is remembered under storageKey.
+// One row per lane or name source: a checkbox, its name and what it shows.
 function renderPicker(box, items, chosen, storageKey) {
   box.insertAdjacentHTML("beforeend", items.map((it) =>
-    `<label title="${it.what}"><input type="checkbox" value="${it.key}"${chosen.has(it.key) ? " checked" : ""}><span>${it.label}</span></label>`).join(""));
+    `<label><input type="checkbox" value="${it.key}"${chosen.has(it.key) ? " checked" : ""}><b>${it.label}</b><span>${it.what}</span></label>`).join(""));
   box.addEventListener("change", (e) => {
     if (e.target.checked) chosen.add(e.target.value); else chosen.delete(e.target.value);
     try { localStorage.setItem(storageKey, [...chosen].join(",")); } catch (err) { /* private mode */ }
@@ -204,12 +207,17 @@ if ("serviceWorker" in navigator) {
 }
 $("reload").addEventListener("click", () => location.reload());
 
-// The choice of lanes and band names sits behind one button.
-$("view-toggle").addEventListener("click", (e) => {
-  const open = $("view-opts").hidden;
-  $("view-opts").hidden = !open;
-  e.currentTarget.setAttribute("aria-expanded", open);
-});
+// The side panel with what to show and what it means. It is not modal: the
+// spectrum stays in use while it is open, so a choice shows at once.
+function showPanel(open) {
+  $("panel").hidden = !open;
+  $("view-toggle").setAttribute("aria-expanded", open);
+  document.body.classList.toggle("panel-open", open);
+  (open ? $("panel") : $("view-toggle")).focus();
+}
+$("view-toggle").addEventListener("click", () => showPanel($("panel").hidden));
+$("panel-close").addEventListener("click", () => showPanel(false));
+$("panel").addEventListener("keydown", (e) => { if (e.key === "Escape") showPanel(false); });
 
 renderPicker($("lanes"), LANES, ui.lanes, "lanes");
 renderPicker($("markers"), MARKERS, ui.markers, "markers");

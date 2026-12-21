@@ -176,27 +176,56 @@ button, input { font: inherit; color: inherit; }
 .switch.small span { padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); background: transparent; }
 .switch.small input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); }
 
-.lanes-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; border: 0; margin: 0 1rem 0 0; padding: 0; font-size: 0.9375rem; }
-.lanes-pick legend { float: left; padding: 0; margin-right: 0.5rem; color: #b9c8cc; }
-.lanes-pick input { position: absolute; opacity: 0; }
-.lanes-pick span { display: block; padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); border-radius: 999px; color: #b9c8cc; cursor: pointer; }
-.lanes-pick input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); font-weight: 500; }
-.lanes-pick input:focus-visible + span { outline: 3px solid var(--needle); outline-offset: 2px; }
-
 .dial-tools .view-toggle { margin-left: 0.75rem; }
-.dial-tools .view-toggle::after { content: " ▾"; }
 .dial-tools .view-toggle[aria-expanded="true"] { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); }
-.dial-tools .view-toggle[aria-expanded="true"]::after { content: " ▴"; }
-.view-opts[hidden] { display: none; }
+
+/* The side panel: what to show in the spectrum, and what it means. */
+.panel {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(24rem, 100vw);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1rem 1.25rem 2rem;
+  background: var(--glass);
+  border-left: 1px solid var(--dial-line);
+  color: #b9c8cc;
+  font-size: 0.9375rem;
+}
+.panel[hidden] { display: none; }
+.panel:focus { outline: none; }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.5rem; }
+.panel h2 { margin: 0; font: 600 1.35rem/1.2 var(--cond); color: var(--dial-text); }
+.panel h3, .pick legend { margin: 1.5rem 0 0.5rem; padding: 0; font: 600 1.05rem/1.2 var(--cond); color: var(--dial-text); }
+.panel-head button {
+  width: 2.25rem; height: 2.25rem;
+  border: 1px solid var(--dial-edge); border-radius: 4px;
+  background: transparent; color: var(--dial-text);
+  font-size: 1.25rem; line-height: 1; cursor: pointer;
+}
+.panel-head button:hover { border-color: var(--dial-text); }
+
+.pick { border: 0; margin: 0; padding: 0; }
+.pick legend { float: left; width: 100%; }
+.pick label { clear: both; display: grid; grid-template-columns: auto 1fr; gap: 0 0.65rem; padding: 0.35rem 0; cursor: pointer; }
+.pick input { grid-row: 1 / 3; width: 1.1rem; height: 1.1rem; margin: 0.15rem 0 0; accent-color: var(--dial-text); }
+.pick input:focus-visible { outline: 3px solid var(--needle); outline-offset: 2px; }
+.pick b { color: var(--dial-text); font-weight: 600; }
+.pick span { font-size: 0.875rem; }
+
+/* On wide screens the page makes room for the panel, so it covers nothing. */
+@media (min-width: 1300px) {
+  body.panel-open { margin-right: 24rem; }
+}
+
 .legend i.hatch { background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--on-colour) 75%, transparent) 0 2px, transparent 2px 5px); }
 
 .update { margin: 0; padding: 0.6rem clamp(1rem, 4vw, 3rem); background: var(--ink); color: var(--paper); font-weight: 500; }
 
 .strip-wrap { position: relative; }
-
-.explain { padding: 0 clamp(1rem, 4vw, 3rem); margin-top: 0.5rem; }
-.explain summary { cursor: pointer; color: #b9c8cc; font-size: 0.9375rem; width: fit-content; }
-.explain .help, .explain .legend { padding-left: 0; padding-right: 0; }
 
 .tip {
   position: absolute;
@@ -213,7 +242,7 @@ button, input { font: inherit; color: inherit; }
 }
 .tip strong, .tip span { display: block; }
 
-.help { margin: 0.5rem 0 0; padding: 0 clamp(1rem, 4vw, 3rem); max-width: 90ch; color: #8fa6ad; font-size: 0.875rem; }
+.help { margin: 0; font-size: 0.875rem; }
 
 .dial-tools button {
   min-width: 2.25rem;
@@ -236,22 +265,10 @@ button, input { font: inherit; color: inherit; }
 
 #strip.dragging { cursor: grabbing; }
 
-.legend {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 3fr);
-  gap: 1rem 2.5rem;
-  margin-top: 1rem;
-  padding: 0 clamp(1rem, 4vw, 3rem);
-  font-size: 0.875rem;
-  color: #b9c8cc;
-}
-
-.legend h2 { margin: 0 0 0.35rem; font: 600 1rem/1.2 var(--cond); color: var(--dial-text); }
-.legend h2.more { margin-top: 0.75rem; }
-.legend ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; margin: 0; padding: 0; list-style: none; }
-.legend ul.lanes { display: block; }
-.legend ul.lanes li { display: grid; grid-template-columns: 5.5rem 1fr; margin: 0.1rem 0; }
-.legend b { color: var(--dial-text); font-weight: 600; }
+.legend { font-size: 0.875rem; }
+.legend ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem 1rem; margin: 0; padding: 0; list-style: none; }
+.legend ul + ul { margin-top: 0.6rem; }
+.legend li { display: grid; grid-template-columns: auto 1fr; align-items: baseline; }   /* wrapped names stay clear of the swatch */
 .legend i {
   display: inline-block;
   width: 0.85rem;
@@ -260,7 +277,6 @@ button, input { font: inherit; color: inherit; }
   border-radius: 2px;
   vertical-align: -0.1rem;
 }
-.legend .gap { margin-left: 0.75rem; }
 
 /* Detail */
 
@@ -379,6 +395,7 @@ ul.plain li { margin: 0.2rem 0; }
 .page dt { font-weight: 600; }
 .page dd { margin: 0.2rem 0 0; color: var(--ink-soft); }
 .brand h1 a { text-decoration: none; }
+
 .linkbtn { padding: 0; border: 0; background: none; color: inherit; text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
 
 .foot {
@@ -396,8 +413,7 @@ ul.plain li { margin: 0.2rem 0; }
   .top { grid-template-columns: 1fr; align-items: start; gap: 1rem; }
   .lookup input { width: 100%; }
   .detail { grid-template-columns: 1fr; gap: 1.25rem; }
-  .legend { grid-template-columns: 1fr; }
-  .switch.small, .lanes-pick { margin-left: 0; margin-right: 0; width: 100%; }
+  .switch.small { margin-left: 0; margin-right: 0; width: 100%; }
   .dial-tools .view-toggle { margin-left: 0; }
   .chain th { width: 6.5rem; }
 }
