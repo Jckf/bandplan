@@ -2,7 +2,8 @@
 //
 // Everything is served from the cache first and refreshed from the network in
 // the background, so a visit always starts fast and the next visit has the
-// newest files. There is no version number to bump when the site changes.
+// newest files. When a refreshed file differs from the saved one, open pages
+// are told so they can offer a reload. There is no version number to bump.
 
 const CACHE = "bandplan";
 
@@ -41,6 +42,18 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(self.clients.claim());
 });
 
+// Tell open pages, once, that a newer copy of something has been fetched, so
+// they can offer a reload. The pause lets the other files finish refreshing.
+let announced = false;
+async function announceUpdate() {
+  if (announced) return;
+  announced = true;
+  await new Promise((resolve) => setTimeout(resolve, 1500));
+  for (const client of await self.clients.matchAll()) client.postMessage({ type: "updated" });
+}
+
+const stamp = (response) => response.headers.get("etag") || response.headers.get("last-modified");
+
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   const url = new URL(request.url);
@@ -50,7 +63,10 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(caches.open(CACHE).then(async (cache) => {
     const cached = await cache.match(key);
     const fresh = fetch(request).then((response) => {
-      if (response.ok) cache.put(key, response.clone());
+      if (response.ok) {
+        if (cached && stamp(cached) && stamp(response) && stamp(cached) !== stamp(response)) announceUpdate();
+        cache.put(key, response.clone());
+      }
       return response;
     });
     if (!cached) return fresh;

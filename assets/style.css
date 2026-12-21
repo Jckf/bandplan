@@ -183,6 +183,7 @@ button, input { font: inherit; color: inherit; }
 .view-opts > summary { margin: 0 clamp(1rem, 4vw, 3rem) 0.6rem; cursor: pointer; color: #b9c8cc; font-size: 0.9375rem; width: fit-content; }
 .legend i.hatch { background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--on-colour) 75%, transparent) 0 2px, transparent 2px 5px); }
 
+.update { margin: 0; padding: 0.6rem clamp(1rem, 4vw, 3rem); background: var(--amber); color: var(--on-colour); font-weight: 500; }
 
 .strip-wrap { position: relative; }
 

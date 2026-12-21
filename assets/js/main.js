@@ -187,7 +187,15 @@ function fromAddress() {
 }
 window.addEventListener("popstate", fromAddress);
 
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+// The service worker serves the saved copy first and fetches a fresh one
+// behind it. When the fresh one differs it says so, and we offer a reload.
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+  navigator.serviceWorker.addEventListener("message", (e) => {
+    if (e.data && e.data.type === "updated") $("update").hidden = false;
+  });
+}
+$("reload").addEventListener("click", () => location.reload());
 
 // On wide screens the choice of lanes and band names is always open.
 if (!narrow()) $("view-opts").open = true;
