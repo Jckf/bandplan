@@ -104,7 +104,8 @@ function renderLegend() {
   const hatch = "background-image:repeating-linear-gradient(135deg,rgba(15,42,51,.75) 0 2px,transparent 2px 5px)";
   const items = (groups) => Object.values(groups).map(([n, c]) => `<li>${sw(c)}${n}</li>`).join("");
   $("legend").innerHTML = `
-    <div><h2>Lagene</h2><ul class="lanes">${LANES.map((l) => `<li><b>${l.label}</b><span>${l.what}</span></li>`).join("")}</ul></div>
+    <div><h2>Lagene</h2><ul class="lanes">${LANES.map((l) => `<li><b>${l.label}</b><span>${l.what}</span></li>`).join("")}</ul>
+      <p class="help-note">Øverst står ITUs navn på frekvensområdene, fra VLF til THF. Hvert område dekker en tierpotens, for eksempel HF fra 3 til 30 MHz.</p></div>
     <div><h2>Tjenester i ITU, CEPT og Nkom</h2><ul>${items(SERVICE_GROUPS)}
       <li class="gap">${sw("#9aa7a0")}Primær</li><li>${sw("#9aa7a0", hatch)}Sekundær</li></ul></div>
     <div><h2>Båndplan</h2><ul>${items(PLAN_GROUPS)}</ul>

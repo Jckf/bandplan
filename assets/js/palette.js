@@ -45,3 +45,18 @@ export const STATUS = {
 export const EXEMPT_COLOUR = "#8fd6a4";
 
 export const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+// The ITU's named bands within the range of the allocation tables: one per decade
+// from 3 kHz. [abbreviation, Norwegian everyday name or null, lower edge in Hz];
+// each band ends where the next begins and the last at 3000 GHz.
+export const ITU_BANDS = [
+  ["VLF", null, 3e3],
+  ["LF", "langbølge", 3e4],
+  ["MF", "mellombølge", 3e5],
+  ["HF", "kortbølge", 3e6],
+  ["VHF", "ultrakortbølge", 3e7],
+  ["UHF", null, 3e8],
+  ["SHF", null, 3e9],
+  ["EHF", null, 3e10],
+  ["THF", null, 3e11],
+].map(([abbr, name, lo]) => ({ abbr, name, lo, hi: lo * 10 }));

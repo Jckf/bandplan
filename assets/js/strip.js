@@ -2,13 +2,14 @@
 
 import { clamp, esc, num, fmtFreq, fmtRange, fmtSize, freqUnit } from "./format.js";
 import { model, findSeg, segFor, rulesAt, activeRules, planAt, exemptIn } from "./model.js";
-import { SERVICE_GROUPS, PLAN_GROUPS, LANES, STATUS, EXEMPT_COLOUR, cssVar } from "./palette.js";
+import { SERVICE_GROUPS, PLAN_GROUPS, LANES, ITU_BANDS, STATUS, EXEMPT_COLOUR, cssVar } from "./palette.js";
 
 const LOG_MIN = Math.log10(3e3);
 const LOG_MAX = Math.log10(3e12);
 const MIN_SPAN = 2e-5;
 const LANE_GAP = 6;
 const AXIS_H = 34;
+const BANDS_H = 22;   // the row of ITU band names above the lanes
 const TAG_H = 24;   // room under the scale for the tag of the selected frequency
 const UI_FONT = "Barlow, sans-serif";
 const SCALE_FONT = "'Barlow Condensed', Barlow, sans-serif";
@@ -31,8 +32,8 @@ export function createStrip(canvas, tip, ui, on) {
   // Which lanes are shown decides where each one sits and how tall the canvas is.
   function layout() {
     lanes = LANES.filter((l) => ui.lanes.has(l.key));
-    tops = lanes.map((_, i) => lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
-    axisTop = lanes.reduce((y, l) => y + l.h + LANE_GAP, 0);
+    tops = lanes.map((_, i) => BANDS_H + lanes.slice(0, i).reduce((y, l) => y + l.h + LANE_GAP, 0));
+    axisTop = lanes.reduce((y, l) => y + l.h + LANE_GAP, BANDS_H);
     canvas.style.height = `${axisTop + AXIS_H + TAG_H}px`;
   }
   layout();
@@ -206,9 +207,31 @@ export function createStrip(canvas, tip, ui, on) {
     }
   }
 
+  // LF, MF, HF and so on, each named in the middle of the part of it that is in view.
+  function drawBandNames() {
+    g.textBaseline = "middle"; g.textAlign = "center"; g.lineWidth = 1; g.strokeStyle = colour.line;
+    for (const band of ITU_BANDS) {
+      const x0 = xOf(band.lo), x1 = xOf(band.hi);
+      if (x1 < 0 || x0 > W) continue;
+      if (x0 > 0) { g.beginPath(); g.moveTo(Math.round(x0) + 0.5, 3); g.lineTo(Math.round(x0) + 0.5, BANDS_H - 3); g.stroke(); }
+      const left = Math.max(x0, 0), room = Math.min(x1, W) - left - 12;
+      g.font = `600 13px ${SCALE_FONT}`;
+      const wAbbr = g.measureText(band.abbr).width;
+      if (room < wAbbr) continue;
+      const long = band.name ? ` ${band.name}` : "";
+      g.font = `500 13px ${SCALE_FONT}`;
+      const wName = long && wAbbr + g.measureText(long).width <= room ? g.measureText(long).width : 0;
+      const x = left + 6 + room / 2 - (wAbbr + wName) / 2;
+      g.textAlign = "left";
+      g.fillStyle = colour.text; g.font = `600 13px ${SCALE_FONT}`; g.fillText(band.abbr, x, BANDS_H / 2);
+      if (wName) { g.globalAlpha = 0.75; g.font = `500 13px ${SCALE_FONT}`; g.fillText(long, x + wAbbr, BANDS_H / 2); g.globalAlpha = 1; }
+    }
+  }
+
   function renderBase() {
     if (!W) return;
     g.clearRect(0, 0, W, H);
+    drawBandNames();
     g.font = `600 13px ${SCALE_FONT}`;
     gutter = Math.max(0, ...lanes.map((l) => g.measureText(l.label).width)) + 16;
     lanes.forEach((lane, i) => {
@@ -249,17 +272,17 @@ export function createStrip(canvas, tip, ui, on) {
     if (hover != null) {
       const x = xOf(hover);
       ctx.strokeStyle = "rgba(223,232,234,0.6)"; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, axisTop + 8); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x, BANDS_H); ctx.lineTo(x, axisTop + 8); ctx.stroke();
     }
     if (ui.range) {
       const x0 = clamp(xOf(ui.range.lo), -2, W + 2), x1 = clamp(xOf(ui.range.hi), -2, W + 2);
       if (x1 > 0 && x0 < W) {
         ctx.fillStyle = "rgba(224,36,94,0.22)";
-        ctx.fillRect(x0, 0, x1 - x0, axisTop + 8);
+        ctx.fillRect(x0, BANDS_H, x1 - x0, axisTop + 8 - BANDS_H);
         ctx.strokeStyle = colour.needle; ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.moveTo(x0, 0); ctx.lineTo(x0, axisTop + 8);
-        ctx.moveTo(x1, 0); ctx.lineTo(x1, axisTop + 8);
+        ctx.moveTo(x0, BANDS_H); ctx.lineTo(x0, axisTop + 8);
+        ctx.moveTo(x1, BANDS_H); ctx.lineTo(x1, axisTop + 8);
         ctx.stroke();
         tag(fmtRange(ui.range.lo, ui.range.hi), (x0 + x1) / 2);
       }
@@ -268,7 +291,7 @@ export function createStrip(canvas, tip, ui, on) {
       const x = xOf(ui.sel);
       if (x >= 0 && x <= W) {
         ctx.strokeStyle = colour.needle; ctx.lineWidth = 2;
-        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, axisTop + 8); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x, BANDS_H); ctx.lineTo(x, axisTop + 8); ctx.stroke();
         tag(fmtFreq(ui.sel), x);
       }
     }
@@ -326,6 +349,10 @@ export function createStrip(canvas, tip, ui, on) {
     const hz = hzAt(x), seg = findSeg(hz);
     const lane = lanes[tops.findIndex((t, i) => y >= t && y < t + lanes[i].h)];
     const lines = [];
+    if (y < BANDS_H) {
+      const band = ITU_BANDS.find((q) => hz >= q.lo && hz < q.hi) || ITU_BANDS[ITU_BANDS.length - 1];
+      return [band.name ? `${band.abbr}, ${band.name}` : band.abbr, [fmtRange(band.lo, band.hi)]];
+    }
     if (!lane) return [fmtFreq(snap(hz)), lines];
     if (lane.key === "regulation") {
       const r = rulesAt(seg).filter((q) => q.licence === ui.licence);
