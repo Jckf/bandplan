@@ -405,6 +405,11 @@ def plan_channels(plan, lo, hi):
     return out
 
 
+def edition_year(edition):
+    """The latest year named in an edition text such as "Oppdatert pr jan 2019", or 0."""
+    return max((int(y) for y in re.findall(r"\b(?:19|20)\d\d\b", edition or "")), default=0)
+
+
 def band_plan_for(plans, lo, hi, top):
     """NRRL where it has a plan for the range, otherwise IARU Region 1."""
     chosen = None
@@ -418,6 +423,12 @@ def band_plan_for(plans, lo, hi, top):
                     break
         if chosen:
             break
+    if chosen and chosen["publisher"] == "NRRL":
+        # NRRL's plans take precedence, but say so when IARU has a newer one for the same range.
+        for p in plans:
+            if (p["publisher"] == "IARU Region 1" and p["kind"] == "segments" and plan_segments(p, lo, hi, top)
+                    and edition_year(p["edition"]) > edition_year(chosen["edition"])):
+                chosen["newer_alternative"] = {"publisher": p["publisher"], "year": edition_year(p["edition"])}
     extra_segments, channels = [], []
     for p in plans:
         if p["kind"] == "channels":

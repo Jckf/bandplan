@@ -156,7 +156,8 @@ const planHead = (p) => {
 const planWidth = (p) => (p.max_bandwidth_hz != null ? fmtSize(p.max_bandwidth_hz) : p.max_bandwidth_note);
 
 const editionText = (bp) => `Veiledende. ${esc(bp.publisher)}${bp.edition ? `, utgaven «${esc(bp.edition)}»` : ""}.`
-  + (bp.publisher.startsWith("IARU") ? " IARUs båndplan er på engelsk." : "");
+  + (bp.publisher.startsWith("IARU") ? " IARUs båndplan er på engelsk." : "")
+  + (bp.newer_alternative ? ` ${esc(bp.newer_alternative.publisher)} har en nyere plan for båndet (${bp.newer_alternative.year}), og den kan avvike fra denne.` : "");
 
 // ------------------------------------------------------------ one frequency
 

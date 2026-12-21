@@ -11704,6 +11704,10 @@
        "class": "all"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": [
@@ -12003,6 +12007,10 @@
        ]
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": [
@@ -12129,6 +12137,10 @@
        ]
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": [
@@ -13379,6 +13391,10 @@
        "class": "satellite"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": [
       {
        "plan": "data/nrrl/crossband.json",
@@ -16160,6 +16176,10 @@
        ]
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": [
       {
        "plan": "data/nrrl/crossband.json",
@@ -16410,6 +16430,10 @@
        "plan": "data/nrrl/hotspots.json"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": [
       {
        "plan": "data/nrrl/crossband.json",
@@ -16767,6 +16791,10 @@
        "class": "satellite"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -18300,6 +18328,10 @@
        ]
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -18541,6 +18573,10 @@
        "class": "all"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": [
       {
        "plan": "data/nrrl/crossband.json",
@@ -18826,6 +18862,10 @@
        "class": "fm"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -19032,6 +19072,10 @@
        "class": "all"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -21861,6 +21905,10 @@
        "class": "all"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -22013,6 +22061,10 @@
        "class": "satellite"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -22830,6 +22882,10 @@
        "class": "satellite"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": [
@@ -24358,6 +24414,10 @@
        ]
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -24541,6 +24601,10 @@
        "class": "all"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -24694,6 +24758,10 @@
        "class": "satellite"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -26951,6 +27019,10 @@
        ]
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -27095,6 +27167,10 @@
        ]
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -27247,6 +27323,10 @@
        "class": "all"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -30705,6 +30785,10 @@
        "class": "satellite"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []
@@ -30836,6 +30920,10 @@
        "class": "all"
       }
      ],
+     "newer_alternative": {
+      "publisher": "IARU Region 1",
+      "year": 2020
+     },
      "channels": []
     },
     "notes": []

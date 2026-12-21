@@ -21,6 +21,8 @@ Two kinds of files live here:
 | `iaru-r1/{vhf,uhf,shf,microwave}.json` | VHF-and-up band plans, effective December 2020. | [IARU Region 1 VHF & up bandplanning](https://www.iaru-r1.org/about-us/committees-and-working-groups/vhf-uhf-shf-committee-c5/vhf-up-bandplanning/) |
 | `nrrl/*.json` | Norwegian band plans 6 m – 13 mm, hotspot and crossband channel plans (2017–2024 editions). | [NRRL båndplaner](https://nrrl.no/tema/bandplaner/) |
 
+Where NRRL has a band plan it is used ahead of IARU's. When IARU's edition for the same range is newer, the build records it as `newer_alternative` and the page says so, since the two may differ.
+
 ## How `bandplan.json` is layered
 
 The spectrum is split at every band edge of levels 1–4, so each segment has one set of allocations and one set of amateur rules. The roles of the organizations are described in [`docs/organizations.md`](../docs/organizations.md).
