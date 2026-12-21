@@ -10,6 +10,7 @@ const CACHE = "bandplan";
 // that this list matches the files in the repository.
 const SHELL = [
   "./",
+  "regler.html",
   "manifest.webmanifest",
   "assets/style.css",
   "assets/favicon.svg",
@@ -42,7 +43,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== self.location.origin) return;
   // The page is the same document whatever the query string or hash says.
-  const key = request.mode === "navigate" ? "./" : request;
+  const key = request.mode !== "navigate" ? request : url.pathname.endsWith("regler.html") ? "regler.html" : "./";
   event.respondWith(caches.open(CACHE).then(async (cache) => {
     const cached = await cache.match(key);
     const fresh = fetch(request).then((response) => {

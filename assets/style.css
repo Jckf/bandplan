@@ -345,12 +345,13 @@ ul.plain li { margin: 0.2rem 0; }
 .footnotes dt { font-weight: 600; margin-top: 0.6rem; }
 .footnotes dd { margin: 0; max-width: 75ch; font-size: 0.9375rem; }
 
+.page { padding: 1rem clamp(1rem, 4vw, 3rem) 3rem; }
+.page > p { max-width: 70ch; color: var(--ink-soft); }
+.page dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.5rem 2.5rem; margin: 1.5rem 0 0; }
+.page dt { font-weight: 600; }
+.page dd { margin: 0.2rem 0 0; color: var(--ink-soft); }
+.brand h1 a { text-decoration: none; }
 .linkbtn { padding: 0; border: 0; background: none; color: inherit; text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
-.rules { padding: 0 clamp(1rem, 4vw, 3rem) 2.5rem; }
-.rules > p { max-width: 70ch; color: var(--ink-soft); }
-.rules dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem 2.5rem; margin: 1rem 0 0; }
-.rules dt { font-weight: 600; }
-.rules dd { margin: 0.15rem 0 0; color: var(--ink-soft); font-size: 0.9375rem; }
 
 .foot {
   padding: 1.5rem clamp(1rem, 4vw, 3rem) 2.5rem;
