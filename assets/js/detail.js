@@ -98,9 +98,10 @@ const exemptFreqs = (p, lo = 0, hi = Infinity) => {
 };
 
 // One provision: what it is for and its headline limit, with the regulation's wording folded away.
-function provisionHtml(p, lo, hi) {
+function provisionHtml(p, lo, hi, nested = false) {
   const conds = conditionsFor(p.section);
-  return `<details class="provision"><summary><b>${esc(p.title)}</b><span>${exemptFreqs(p, lo, hi)}${p.limit ? `, inntil ${esc(p.limit)}` : ""}${p.requires_registration ? ", må registreres hos Nkom" : ""}</span></summary>
+  const facts = `${exemptFreqs(p, lo, hi)}${p.limit ? `, inntil ${esc(p.limit)}` : ""}${p.requires_registration ? ", må registreres hos Nkom" : ""}`;
+  return `<details class="provision"><summary>${nested ? facts : `<b>${esc(p.title)}</b><span>${facts}</span>`}</summary>
     ${p.intro ? `<p>${esc(p.intro)}</p>` : ""}
     <p>${p.letter ? `${esc(p.letter)}. ` : ""}${esc(p.text)}</p>
     ${p.list ? `<ul class="plain">${p.list.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}
@@ -111,6 +112,14 @@ function provisionHtml(p, lo, hi) {
     <p class="src">Fribruksforskriften ${esc(p.ref)}.</p></details>`;
 }
 
+// Provisions with the same heading in the regulation are shown as one line that opens.
+function groupHtml(title, list, lo, hi) {
+  if (list.length === 1) return provisionHtml(list[0], lo, hi);
+  const sorted = [...list].sort((a, b) => (a.ranges[0] || a.channels)[0] - (b.ranges[0] || b.channels)[0]);
+  return `<details class="provision"><summary><b>${esc(title)}</b><span>${list.length} bestemmelser med ulike delbånd og grenser</span></summary>
+    ${sorted.map((p) => provisionHtml(p, lo, hi, true)).join("")}</details>`;
+}
+
 const EXEMPT_MAX = 40;
 
 function exemptBlock(lo, hi = lo) {
@@ -119,12 +128,14 @@ function exemptBlock(lo, hi = lo) {
   if (!found.length) return "";
   const src = model.sources.licence_exempt;
   const point = lo === hi;
-  const sorted = [...found].sort((a, b) => a.title.localeCompare(b.title, "nb"));
+  const groups = new Map();
+  for (const p of found) groups.set(p.title, [...(groups.get(p.title) || []), p]);
+  const sorted = [...groups].sort((a, b) => a[0].localeCompare(b[0], "nb"));
   const uwb = masks.length ? `<p class="src">I tillegg tillater ${esc(listAnd([...new Set(masks.map((m) => m.section))]))} ultrabredbåndsutstyr (UWB) med svært lav effekt over store deler av spekteret.</p>` : "";
   return `<section class="block"><h2>Uten egen tillatelse</h2>
     ${found.length ? `<p>${point ? "På denne frekvensen" : "I dette området"} kan hvem som helst bruke godkjent utstyr til formålene under, uten lisens. Klikk på en linje for å se vilkårene.</p>
-      ${sorted.slice(0, EXEMPT_MAX).map((p) => provisionHtml(p, point ? 0 : lo, point ? Infinity : hi)).join("")}
-      ${sorted.length > EXEMPT_MAX ? `<p class="src">Viser ${EXEMPT_MAX} av ${sorted.length} bestemmelser. Velg et smalere område for å se resten.</p>` : ""}` : ""}
+      ${sorted.slice(0, EXEMPT_MAX).map(([title, list]) => groupHtml(title, list, point ? 0 : lo, point ? Infinity : hi)).join("")}
+      ${sorted.length > EXEMPT_MAX ? `<p class="src">Viser ${EXEMPT_MAX} av ${sorted.length} formål. Velg et smalere område for å se resten.</p>` : ""}` : ""}
     ${uwb}
     <p class="src">Bindende. <a href="${esc(src.url)}">Fribruksforskriften</a>, sist endret ved ${esc(src.last_amended || "")}. Tekst fra Lovdata. Bruken er ikke beskyttet mot forstyrrelser, og dette er ikke amatørradio: amatørlisensen gir ingen ekstra rettigheter her.${zoneNote(lo, hi)}</p></section>`;
 }
