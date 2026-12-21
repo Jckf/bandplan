@@ -127,7 +127,8 @@ button, input { font: inherit; color: inherit; }
 }
 .switch label:first-of-type span { border-radius: 4px 0 0 4px; border-right: 0; }
 .switch label:last-of-type span { border-radius: 0 4px 4px 0; }
-.switch input:checked + span { background: var(--amber); color: var(--on-colour); font-weight: 600; }
+/* Selected is ink, not amber: amber is kept for the amateur service. */
+.switch input:checked + span { background: var(--ink); color: var(--paper); font-weight: 600; }
 .switch input:focus-visible + span { outline: 3px solid var(--needle); outline-offset: 2px; }
 
 .noscript { padding: 1rem clamp(1rem, 4vw, 3rem); font-weight: 500; }
@@ -172,6 +173,7 @@ button, input { font: inherit; color: inherit; }
 .switch.small { display: flex; align-items: center; margin-left: 0.75rem; font-size: 0.9375rem; }
 .switch.small legend { float: left; padding: 0; margin-right: 0.5rem; color: #b9c8cc; }
 .switch.small span { padding: 0.25rem 0.7rem; border: 1px solid var(--dial-edge); background: transparent; }
+.switch.small input:checked + span { background: var(--dial-text); border-color: var(--dial-text); color: var(--on-colour); }
 
 .lanes-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; border: 0; margin: 0 1rem 0 0; padding: 0; font-size: 0.9375rem; }
 .lanes-pick legend { float: left; padding: 0; margin-right: 0.5rem; color: #b9c8cc; }
@@ -187,7 +189,7 @@ button, input { font: inherit; color: inherit; }
 .view-opts[hidden] { display: none; }
 .legend i.hatch { background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--on-colour) 75%, transparent) 0 2px, transparent 2px 5px); }
 
-.update { margin: 0; padding: 0.6rem clamp(1rem, 4vw, 3rem); background: var(--amber); color: var(--on-colour); font-weight: 500; }
+.update { margin: 0; padding: 0.6rem clamp(1rem, 4vw, 3rem); background: var(--ink); color: var(--paper); font-weight: 500; }
 
 .strip-wrap { position: relative; }
 
