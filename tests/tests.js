@@ -201,7 +201,7 @@ noteDrawn();
 await until(() => $("#verdict .answer"));
 check("page: resetting the settings brings back the lanes and choices of a first visit",
   [["lanes", "markers", "exempt", "autozoom"].map((k) => win.localStorage.getItem(k)), $('#lanes input[value="users"]').checked, $("#auto-zoom").checked, $("#panel").hidden],
-  [[null, null, null, null], false, true, true]);
+  [[null, null, null, null], true, true, true]);
 if (theme) localStorage.setItem("theme", theme);   // the appearance chosen by whoever runs the tests in their own browser
 
 // Search by name, on the page.
@@ -235,11 +235,9 @@ await type("xyzzy");
 check("page: no hits says so", [$("#suggest").textContent, options().length], ["Ingen treff", 0]);
 press("Escape");
 
-// The users lane, switched on in the side panel.
-doc.querySelector('#lanes input[value="users"]').click();
+// The users lane, shown from the start.
 await search("380-400");
 check("page: the users lane names the holder, cut to fit", await until(() => [...drawn].some((t) => /^Direktoratet for .*…$/.test(t)), 3000), true);
-doc.querySelector('#lanes input[value="users"]').click();
 await search("2 m");
 await sleep(700);
 
