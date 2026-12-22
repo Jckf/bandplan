@@ -1,7 +1,8 @@
 // Checks of the logic that decides what the page says, and of the page itself
 // in a frame. Open tests/index.html from a local web server. The result is also left in window.testResults.
 
-import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn, airportsIn, searchNames } from "../assets/js/model.js";
+import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn, airportsIn } from "../assets/js/model.js";
+import { searchNames } from "../assets/js/search.js";
 import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
 import { fmtFreq, fmtRange, num } from "../assets/js/format.js";
 import { MARKERS, LANES } from "../assets/js/palette.js";
@@ -100,6 +101,8 @@ check("a named frequency counts within a channel's width", seaAirIn(156.805 * MH
 check("but not a channel away", seaAirIn(156.85 * MHZ).points.length, 0);
 check("every airport has a name without markup", model.airports.filter((a) => !a.airport || /[<>]/.test(a.airport + a.what)), []);
 check("a tower frequency is found from the frequency the channel is on", airportsIn(118.3 * MHZ).every((a) => a.published === "118.305 MHz") && airportsIn(118.3 * MHZ).length > 0, true);
+check("a neighbouring channel is not the same frequency", airportsIn(118.31 * MHZ).filter((a) => a.published !== "118.310 MHz"), []);
+check("a navigation aid is found on its own frequency only", [airportsIn(110.3 * MHZ).length > 0, airportsIn(110.305 * MHZ).length], [true, 0]);
 check("the emergency frequency is not repeated per airport", airportsIn(121.5 * MHZ), []);
 // Search by name
 const found = (text) => Object.fromEntries(searchNames(text, "2027-01-01").groups.map((g) => [g.name, g.hits]));
@@ -114,7 +117,7 @@ check("holders are named for reading", found("bane nor").Tillatelser[0].title, "
 check("an alias is a whole search, not a part of one", searchNames("nødnett oslo").groups, []);
 check("band plan usage is found", found("beacon")["Båndplan for radioamatører"].length > 0 && found("radiofyr")["Båndplan for radioamatører"].length > 0, true);
 check("a repeater channel is found", found("repeater")["Båndplan for radioamatører"].some((h) => h.lo === h.hi), true);
-check("PMR446 is found without the space", found("pmr446")["Uten egen tillatelse"].some((h) => h.lo === 446 * MHZ), true);
+check("PMR446 is found without the space", found("pmr446")["Fribruk: uten egen tillatelse"].some((h) => h.lo === 446 * MHZ), true);
 check("letters from two neighbouring words are not a hit", found("tog").Flyplasser, undefined);
 check("nothing for nonsense", searchNames("xyzzy").groups, []);
 check("a frequency is not a name", parseQuery("værnes"), null);
@@ -163,6 +166,26 @@ check("page: side panel opens with a row per lane and name source", [$("#panel")
 check("page: zooming to a selected range is on until switched off", $("#auto-zoom").checked, true);
 doc.dispatchEvent(new win.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
 check("page: Escape closes the side panel", [$("#panel").hidden, $("main").inert], [true, false]);
+
+// Search by name, on the page.
+const search = async (text) => { $("#freq").value = text; $("#lookup").requestSubmit(); await sleep(300); };
+const places = () => ["#strip", "main", ".dial-tools"].map((q) => Math.round($(q).getBoundingClientRect().top));
+const still = places();
+await search("xyzzy");
+check("page: a search without hits says so, and nothing moves", [$("#lookup-error").hidden, places()], [false, still]);
+await search("Værnes");
+check("page: a name gives a list of hits", [$("#lookup-error").hidden, doc.querySelectorAll(".hits li button").length > 5, /TWR: tårn/.test($(".hits").textContent)], [true, true, true]);
+[...doc.querySelectorAll(".hits li")].find((li) => /Tower/.test(li.textContent)).querySelector("button").click();
+await sleep(300);
+check("page: a hit looks up its frequency", [/MHz/.test($("#verdict .freq").textContent), /Værnes Tower/.test($("details.users").textContent)], [true, true]);
+
+// The users lane, switched on in the side panel.
+doc.querySelector('#lanes input[value="users"]').click();
+await search("380-400");
+check("page: the users lane names the holder, cut to fit", await until(() => [...drawn].some((t) => /^Direktoratet for .*…$/.test(t)), 3000), true);
+doc.querySelector('#lanes input[value="users"]').click();
+await search("2 m");
+await sleep(700);
 
 // Two quick presses on + zoom two steps, also while the first is still animating.
 const span = () => { const m = $("#strip").getAttribute("aria-label").match(/viser ([\d,]+) MHz til ([\d,]+) MHz/); return m ? parseFloat(m[2].replace(",", ".")) - parseFloat(m[1].replace(",", ".")) : NaN; };

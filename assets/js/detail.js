@@ -129,7 +129,7 @@ function exemptBlock(lo, hi = lo) {
   for (const p of found) groups.set(p.title, [...(groups.get(p.title) || []), p]);
   const sorted = [...groups].sort((a, b) => a[0].localeCompare(b[0], "nb"));
   const uwb = masks.length ? `<p class="src">I tillegg tillater ${esc(listAnd([...new Set(masks.map((m) => m.section))]))} ultrabredbåndsutstyr (UWB) med svært lav effekt over store deler av spekteret.</p>` : "";
-  return `<section class="block"><h2>Uten egen tillatelse</h2>
+  return `<section class="block"><h2>Fribruk: uten egen tillatelse</h2>
     <p>${point ? "På denne frekvensen" : "I dette området"} kan hvem som helst bruke utstyr som oppfyller kravene, til formålene under, uten lisens. Klikk på en linje for å se vilkårene.</p>
     ${sorted.slice(0, EXEMPT_MAX).map(([title, list]) => groupHtml(title, list, point ? 0 : lo, point ? Infinity : hi)).join("")}
     ${sorted.length > EXEMPT_MAX ? `<p class="src">Viser ${EXEMPT_MAX} av ${sorted.length} formål. Velg et smalere område for å se resten.</p>` : ""}
@@ -142,6 +142,20 @@ function exemptBlock(lo, hi = lo) {
 const DIRECTION = { up: " (opplink)", down: " (nedlink)" };
 // Nkom lists a date far ahead where a licence has no end.
 const until = (l) => (l.expires >= "2090" ? "uten sluttdato" : `til ${fmtDate(l.expires)}`);
+
+// The abbreviations the AIP uses for an airport's units and aids, explained
+// where one of them is shown.
+const AIR_TERMS = [
+  [/\bTWR\b/, "TWR: tårn"], [/\bAPP\b/, "APP: innflyging"], [/\bSMC\b/, "SMC: bakkekontroll"], [/\bCLR\b/, "CLR: klarering"],
+  [/\bATIS\b/, "ATIS: automatisk flyplassinformasjon"], [/\bAFIS\b/, "AFIS: flygeinformasjon fra flyplassen"],
+  [/\bLOC\b/, "LOC: retningssender i ILS"], [/\bGP\b/, "GP: glidebane i ILS"], [/\bVOR\b/, "VOR: retningsfyr"],
+  [/\bDME\b/, "DME: avstandsmåler"], [/\bNDB\b/, "NDB: rundstrålende radiofyr"], [/(^|: )L /, "L: radiofyr ved rullebanen"],
+  [/\bRWY\b/, "RWY: rullebane"],
+];
+function airTerms(texts) {
+  const used = AIR_TERMS.filter(([re]) => texts.some((t) => re.test(t))).map(([, says]) => says);
+  return used.length ? `<p class="src">${used.join(". ")}.</p>` : "";
+}
 function usersBlock(lo, hi = lo) {
   const licences = licencesIn(lo, hi).sort((p, q) => p.lower_hz - q.lower_hz || p.holder.localeCompare(q.holder, "nb"));
   const { bands, points } = seaAirIn(lo, hi);
@@ -161,10 +175,10 @@ function usersBlock(lo, hi = lo) {
     ...bands.map((b) => `<li>${fmtRange(b.lower_hz, b.upper_hz)}: ${esc(b.use)}</li>`),
   ].join("");
   const count = byHolder.size + points.length + bands.length + byAirport.size;
-  return `<details class="block users"${count <= 6 ? " open" : ""}><summary>Tillatelser, sjøfart og luftfart</summary>
+  return `<details class="block users"${count <= 6 ? " open" : ""}><summary>Tillatelser og faste frekvenser</summary>
     ${holders ? `<h3>Tillatelser</h3><ul class="plain">${holders}</ul>` : ""}
     ${sea ? `<h3>Sjøfart og luftfart</h3><ul class="plain">${sea}</ul>` : ""}
-    ${fields ? `<h3>Flyplasser</h3><ul class="plain">${fields}</ul>` : ""}
+    ${fields ? `<h3>Flyplasser</h3><ul class="plain">${fields}</ul>${airTerms([...byAirport.values()].flat().map((a) => a.what))}` : ""}
     <p class="src">Tillatelsene er fra <a href="${esc(model.sources.licences.url)}">Nkoms oversikt</a>, hentet ${fmtDate(model.sources.licences.retrieved)}. Den har ikke alle tillatelser i Norge. Bånd for sjøfart og luftfart er fra Nkoms frekvensplan, og enkeltfrekvensene fra ITUs radioreglement.
       Flyplassenes frekvenser er fra <a href="${esc(model.sources.airports.url)}">Avinors AIP Norge</a>, utgaven som gjelder fra ${fmtDate(model.sources.airports.edition)}. Talefrekvensene står som kanalnavn, slik de stilles inn i flyet.</p></details>`;
 }
@@ -329,7 +343,8 @@ function renderSearch({ text, groups, notes }, verdict, body) {
   body.innerHTML = `<div class="hits wide">${groups.map((g) => `<section><h2>${esc(g.name)}</h2><ul class="plain">${
     g.hits.slice(0, MAX_HITS).map((h) => `<li><button type="button" class="plainbtn" data-q="${query(h)}">${
       h.lo === h.hi ? fmtFreq(h.lo) : fmtRange(h.lo, h.hi)}</button><span><b>${esc(h.title)}</b>${h.detail ? `, ${esc(h.detail)}` : ""}</span></li>`).join("")}${
-    g.hits.length > MAX_HITS ? `<li>og ${g.hits.length - MAX_HITS} til. Skriv mer for å snevre inn.</li>` : ""}</ul></section>`).join("")}</div>`;
+    g.hits.length > MAX_HITS ? `<li>og ${g.hits.length - MAX_HITS} til. Skriv mer for å snevre inn.</li>` : ""}</ul>${
+    g.name === "Flyplasser" ? airTerms(g.hits.slice(0, MAX_HITS).map((h) => h.title)) : ""}</section>`).join("")}</div>`;
 }
 
 const EXAMPLES = [

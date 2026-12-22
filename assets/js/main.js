@@ -2,7 +2,8 @@
 // legend, footer and the address bar.
 
 import { num, fmtDate } from "./format.js";
-import { model, load, parseQuery, searchNames, segFor, rulesAt, bandAt, bandHash } from "./model.js";
+import { model, load, parseQuery, segFor, rulesAt, bandAt, bandHash } from "./model.js";
+import { searchNames } from "./search.js";
 import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, MARKERS, NARROW_SCREEN, WIDE_SCREEN } from "./palette.js";
 import { createStrip } from "./strip.js";
 import { renderDetail, renderError } from "./detail.js";
@@ -98,6 +99,7 @@ function showAround(hz) {
 function go(text, fromHash) {
   const q = parseQuery(text);
   const err = $("lookup-error");
+  if (fromHash) $("freq").value = text;   // so the field says what the page shows
   const opts = { push: !fromHash, scroll: !fromHash };
   if (!q) {
     // Not a frequency or a band: look for the text among the names.
@@ -237,7 +239,9 @@ $("pan-right").addEventListener("click", () => strip.panBy(0.25));
 
 // The address decides the selection: on load, and when the visitor goes back or forward.
 function fromAddress() {
-  if (location.hash.length > 1) go(decodeURIComponent(location.hash.slice(1)), true);
+  let text = location.hash.slice(1);
+  try { text = decodeURIComponent(text); } catch { /* a stray % in the address: take it as written */ }
+  if (text) go(text, true);
   else if (ui.sel != null || ui.range || ui.search) reset({ push: false });
 }
 window.addEventListener("popstate", fromAddress);
