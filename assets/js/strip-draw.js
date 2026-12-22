@@ -11,6 +11,7 @@ export const AXIS_H = 34;
 export const NAME_H = 22;   // one level in a row of band names above the lanes
 export const BANDS_H = 20;   // one row of amateur band names under the scale
 export const TAG_H = 24;    // room under the scale for the tag of the selected frequency
+const SERVICE_ROW_MIN = 14;   // the least height of a row that names a service in an allocation lane
 const UI_FONT = "Barlow, sans-serif";
 const SCALE_FONT = "'Barlow Condensed', Barlow, sans-serif";
 
@@ -57,18 +58,36 @@ export function createRenderer(canvas, v, ui) {
     return r - l;
   }
 
-  function label(text, x0, x1, y, h, weight = 500) {
+  // backing: the colour of a hatched block, to clear the hatching behind the text.
+  function label(text, x0, x1, y, h, backing = null) {
     const l = Math.max(x0, x0 < v.gutter ? v.gutter : 0), r = Math.min(x1, v.W);
     if (r - l < 24 || h < 11) return false;
-    g.font = `${weight} ${Math.min(13, h - 1)}px ${UI_FONT}`;
-    if (g.measureText(text).width > r - l - 8) return false;
+    g.font = `500 ${Math.min(13, h - 1)}px ${UI_FONT}`;
+    const tw = g.measureText(text).width;
+    if (tw > r - l - 8) return false;
+    if (backing) { g.fillStyle = backing; g.fillRect(l + 1, y + 1, tw + 6, h - 2.5); }
     g.fillStyle = colour.ink;
     g.textBaseline = "middle"; g.textAlign = "left";
     g.fillText(text, l + 4, y + h / 2 + 0.5);
     return true;
   }
 
+  // A row that stands for the services a lane has no room to name.
+  function more(text, x0, x1, y, h) {
+    const l = Math.max(x0, -2), r = Math.min(x1, v.W + 2);
+    if (r <= l) return;
+    g.fillStyle = alpha(colour.text, 0.16);
+    g.fillRect(l, y, r - l, h);
+    const from = Math.max(x0, x0 < v.gutter ? v.gutter : 0);
+    g.font = `500 12px ${UI_FONT}`;
+    if (g.measureText(text).width > Math.min(x1, v.W) - from - 8) return;
+    g.fillStyle = colour.text;
+    g.textBaseline = "middle"; g.textAlign = "left";
+    g.fillText(text, from + 4, y + h / 2 + 0.5);
+  }
+
   function drawAllocations(key, y, h) {
+    const rank = (al) => (service(al.service).class === "amateur" ? 0 : al.status === "primary" ? 1 : 2);
     const fa = v.hzAt(0), fb = v.hzAt(v.W);
     for (const s of model.segs) {
       if (s.upper_hz <= fa || s.lower_hz >= fb || s.upper_hz < 1) continue;
@@ -77,19 +96,27 @@ export function createRenderer(canvas, v, ui) {
       const x0 = v.xOf(Math.max(s.lower_hz, 1)), x1 = v.xOf(s.upper_hz);
       const inset = x1 - x0 > 3 ? 0.5 : 0;
       if (x1 - x0 >= 16 && list.length > 1) {
-        const rh = h / list.length;
-        list.forEach((al, i) => {
+        // One row per service, each tall enough for its name. Where the lane has
+        // too few rows, the last one counts the services left out: the amateur
+        // service and the primary ones are shown first.
+        const rows = Math.min(list.length, Math.max(Math.floor(h / SERVICE_ROW_MIN), 2));
+        const rh = h / rows;
+        const shown = rows < list.length ? [...list].sort((p, q) => rank(p) - rank(q)).slice(0, rows - 1) : list;
+        shown.forEach((al, i) => {
           const sv = service(al.service);
-          block(x0 + inset, x1 - inset, y + i * rh, rh - (rh > 4 ? 0.5 : 0), SERVICE_GROUPS[sv.class][1], al.status === "secondary");
-          label(sv.nb, x0, x1, y + i * rh, rh);
+          const fill = SERVICE_GROUPS[sv.class][1], secondary = al.status === "secondary";
+          block(x0 + inset, x1 - inset, y + i * rh, rh - 0.5, fill, secondary);
+          label(sv.nb, x0, x1, y + i * rh, rh, secondary ? fill : null);
         });
+        if (shown !== list) more(`+${list.length - shown.length} til`, x0 + inset, x1 - inset, y + (rows - 1) * rh, rh - 0.5);
       } else {
         // Too narrow to split: show the amateur service if present, else the first primary one.
         const main = list.find((al) => service(al.service).class === "amateur")
           || list.find((al) => al.status === "primary") || list[0];
         const sv = service(main.service);
-        block(x0 + inset, x1 - inset, y, h, SERVICE_GROUPS[sv.class][1], main.status === "secondary");
-        if (list.length === 1) label(sv.nb, x0, x1, y, h);
+        const fill = SERVICE_GROUPS[sv.class][1], secondary = main.status === "secondary";
+        block(x0 + inset, x1 - inset, y, h, fill, secondary);
+        if (list.length === 1) label(sv.nb, x0, x1, y, h, secondary ? fill : null);
       }
     }
   }
