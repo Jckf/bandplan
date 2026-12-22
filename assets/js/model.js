@@ -9,6 +9,7 @@ export const model = {
   licences: [],     // ranges of the licences in Nkom's list, widest first
   seaAir: { bands: [], points: [] },   // bands and single frequencies for sea and air
   airports: [],     // frequencies of airports: { hz, published, icao, airport, what, kind }
+  aliases: [],      // everyday names for the search: { words, holder, says }
   planSegs: [],     // band plan segments, widest first
   planPoints: [],   // band plan entries on a single frequency
   channels: [],
@@ -58,6 +59,7 @@ export async function load(url) {
   model.licences = [...data.licences].sort(widestFirst);
   model.seaAir = { bands: [...data.sea_air.bands].sort(widestFirst), points: data.sea_air.frequencies };
   model.airports = data.airports;
+  model.aliases = data.search_aliases;
   const le = data.licence_exempt;
   model.exempt = le.provisions.filter((p) => p.kind !== "mask");
   model.exemptMasks = le.provisions.filter((p) => p.kind === "mask");
@@ -216,12 +218,15 @@ export function parseQuery(text) {
 // Search by name: airports and their units, licence holders and what they use
 // the frequencies for, uses at sea and in the air, and licence-exempt use.
 // Every word must occur; "pmr446" also finds "PMR 446".
-// Returns groups of hits, each { title, detail, lo, hi } with lo === hi for
-// a single frequency.
+// An everyday name from the alias list also finds the holder it stands for.
+// Returns { groups, notes }: groups of hits, each { title, detail, lo, hi }
+// with lo === hi for a single frequency, and what the aliases say.
 export function searchNames(text, day = today()) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const squashed = words.join("");
-  if (squashed.length < 2) return [];
+  if (squashed.length < 2) return { groups: [], notes: [] };
+  const aliases = model.aliases.filter((a) => words.length === 1 && a.words.includes(words[0]));
+  const alias = (l) => aliases.some((a) => l.holder.includes(a.holder));
   const has = (...fields) => {
     const texts = fields.filter(Boolean).map((f) => f.toLowerCase());
     const hay = texts.join(" ");
@@ -235,7 +240,7 @@ export function searchNames(text, day = today()) {
       // Per airport, with voice ahead of the navigation aids.
       .sort((p, q) => p.airport.localeCompare(q.airport, "nb") || (p.kind === "voice" ? 0 : 1) - (q.kind === "voice" ? 0 : 1) || p.hz - q.hz)
       .map((a) => ({ title: `${a.airport}: ${a.what}`, detail: "", lo: a.hz, hi: a.hz }))],
-    ["Tillatelser", model.licences.filter((l) => l.expires >= day && has(l.holder, l.use, l.area))
+    ["Tillatelser", model.licences.filter((l) => l.expires >= day && (alias(l) || has(l.holder, l.use, l.area)))
       .map((l) => ({ title: l.holder, detail: l.use, lo: l.lower_hz, hi: l.upper_hz })).sort(byFreq)],
     ["Sjøfart og luftfart", [
       ...model.seaAir.points.filter((p) => has(p.use)).map((p) => ({ title: p.use, detail: "", lo: p.hz, hi: p.hz })),
@@ -246,7 +251,7 @@ export function searchNames(text, day = today()) {
       return { title: p.title, detail: p.ref, lo: Math.min(...all), hi: Math.max(...all) };
     }).sort(byFreq)],
   ];
-  return groups.filter(([, hits]) => hits.length).map(([name, hits]) => ({ name, hits }));
+  return { groups: groups.filter(([, hits]) => hits.length).map(([name, hits]) => ({ name, hits })), notes: aliases.map((a) => a.says) };
 }
 
 export const bandHash = (name) => name.toLowerCase().replace(/\s+/g, "");

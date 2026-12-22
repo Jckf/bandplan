@@ -143,6 +143,9 @@ def check_generated():
     points = {p["hz"]: p for p in sea["frequencies"]}
     for hz, kind in ((156_800_000, "maritime"), (121_500_000, "aviation"), (2_182_000, "maritime"), (518_000, "maritime")):
         check(hz in points and points[hz]["kind"] == kind, f"sea and air: {hz} Hz is missing")
+    for alias in plan["search_aliases"]:
+        check(alias["words"] and all(w == w.lower().strip() and " " not in w for w in alias["words"]), f"alias {alias['words']}: words must be single and lower case")
+        check(alias["says"] and any(alias["holder"] in l["holder"] for l in licences), f"alias {alias['words']}: no licence holder contains {alias['holder']!r}")
     fields = plan["airports"]
     check(len({a["icao"] for a in fields}) >= 40, "airports: fewer than 40 airports have frequencies")
     for a in fields:

@@ -734,6 +734,8 @@ def main():
     reg = load(DATA / "nkom" / "amateur-regulation.json")
     plan = build(nkom, eca, reg, load_plans(), load(licence_exempt.OUT),
                  load(licences_path), load(DATA / "itu" / "safety-frequencies.json"), load(airports.OUT))
+    # Everyday names for the search field; see the note in the file.
+    plan["search_aliases"] = load(DATA / "search-aliases.json")["aliases"]
     dump(plan, DATA / "bandplan.json")
     tx = [s for s in plan["segments"] if s["amateur"] and s["amateur"]["transmit"]]
     print(f"{len(nkom['bands'])} Nkom bands, {len(eca['bands'])} ECA bands -> "

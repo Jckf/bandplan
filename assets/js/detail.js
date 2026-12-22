@@ -318,9 +318,10 @@ function renderRange(ui, verdict, body, zoomTo) {
 // What a search by name found: one list per kind of hit. A hit is a button
 // that looks up its frequency or range. Long lists are cut, with the count.
 const MAX_HITS = 40;
-function renderSearch({ text, groups }, verdict, body) {
+function renderSearch({ text, groups, notes }, verdict, body) {
   const total = groups.reduce((n, g) => n + g.hits.length, 0);
   verdict.innerHTML = `<p class="answer">${total} treff på «${esc(text)}»</p>
+    ${notes.map((n) => `<p class="why">${esc(n)}</p>`).join("")}
     <p class="why">Velg et treff for å se frekvensen i spekteret.</p>`;
   const query = (h) => (h.lo === h.hi ? String(h.lo / 1e6) : `${h.lo / 1e6}-${h.hi / 1e6}`);
   body.innerHTML = `<div class="hits wide">${groups.map((g) => `<section><h2>${esc(g.name)}</h2><ul class="plain">${

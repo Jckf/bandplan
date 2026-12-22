@@ -28,7 +28,7 @@ function savedKeys(name, items, fallback) {
 const ui = {
   sel: null,       // selected frequency in Hz
   range: null,     // or a selected range { lo, hi }
-  search: null,    // or what a search by name found: { text, groups }
+  search: null,    // or what a search by name found: { text, groups, notes }
   licence: "full",
   lanes: savedKeys("lanes", LANES, DEFAULT_LANES),           // which lanes the spectrum shows
   markers: savedKeys("markers", MARKERS, DEFAULT_MARKERS),   // and which rows of band names
@@ -101,10 +101,10 @@ function go(text, fromHash) {
   const opts = { push: !fromHash, scroll: !fromHash };
   if (!q) {
     // Not a frequency or a band: look for the text among the names.
-    const groups = searchNames(text);
-    if (groups.length) {
+    const found = searchNames(text);
+    if (found.groups.length) {
       err.hidden = true;
-      ui.sel = null; ui.range = null; ui.search = { text: text.trim(), groups };
+      ui.sel = null; ui.range = null; ui.search = { text: text.trim(), ...found };
       return update(`#${encodeURIComponent(text.trim())}`, opts);
     }
     if (!fromHash) {

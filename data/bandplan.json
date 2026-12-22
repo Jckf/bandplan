@@ -56893,5 +56893,52 @@
    ],
    "mode": "all modes"
   }
+ ],
+ "search_aliases": [
+  {
+   "words": [
+    "nødnett",
+    "nødnettet"
+   ],
+   "holder": "(DSB)",
+   "says": "Nødnett er det felles radiosambandet for nød- og beredskapsetatene. Direktoratet for samfunnssikkerhet og beredskap (DSB) har tillatelsen."
+  },
+  {
+   "words": [
+    "politi",
+    "politiet",
+    "brann",
+    "brannvesen",
+    "brannvesenet",
+    "ambulanse"
+   ],
+   "holder": "(DSB)",
+   "says": "Politi, brannvesen og ambulansetjenesten bruker Nødnett, som DSB har tillatelsen til. Treffene viser hele Nødnett, ikke kanalene til én etat."
+  },
+  {
+   "words": [
+    "nrk"
+   ],
+   "holder": "NORSK RIKSKRINGKASTING",
+   "says": "NRK er Norsk rikskringkasting AS."
+  },
+  {
+   "words": [
+    "jaktradio",
+    "jakt"
+   ],
+   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "says": "Jaktradiokanalene står på tillatelsen til Norges Jeger- og Fiskerforbund."
+  },
+  {
+   "words": [
+    "tog",
+    "togradio",
+    "jernbane",
+    "jernbanen"
+   ],
+   "holder": "BANE NOR",
+   "says": "Jernbanens radionett står på tillatelsene til Bane NOR."
+  }
  ]
 }
