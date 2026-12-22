@@ -3,10 +3,14 @@
 import { clamp } from "./format.js";
 import { MIN_HZ, MAX_HZ } from "./model.js";
 
+const FULL_SPAN = Math.log10(MAX_HZ / MIN_HZ);
+// Wheel events this close together are one turn of the wheel or one swipe.
+const PAGE_SCROLL_MS = 400;
+
 /**
  * v: the shared view state. ui: { sel, range, dragMode } owned by the page.
  * act: what the input can ask for: setView, zoomAt, zoomBy, panBy, showAll,
- * click(x, y), range(lo, hi), step(hz), paint, showTip(x, y), hint(x, y, text), hideTip,
+ * click(x, y), range(lo, hi), step(hz), paint, showTip(x, y), hideTip,
  * overLabel(x, y): whether the point is on a name that can be clicked.
  */
 export function attachInput(canvas, v, ui, act) {
@@ -88,12 +92,18 @@ export function attachInput(canvas, v, ui, act) {
   canvas.addEventListener("pointercancel", endPointer);
   canvas.addEventListener("pointerleave", () => { v.hover = null; act.hideTip(); act.paint(); });
 
-  // A plain wheel scrolls the page. Ctrl or ⌘ with the wheel zooms (which is
-  // also what a trackpad pinch sends); sideways or Shift with the wheel pans.
+  // The wheel zooms at the pointer, as on a map (a trackpad pinch arrives as
+  // Ctrl with the wheel); sideways or Shift with the wheel pans. The page
+  // scrolls instead when the turn began outside the spectrum and the spectrum
+  // only passed under the pointer, and when there is nothing more to zoom out to.
+  let pageScrolled = -Infinity;
+  window.addEventListener("wheel", (e) => { if (e.target !== canvas) pageScrolled = e.timeStamp; }, { passive: true });
   canvas.addEventListener("wheel", (e) => {
     const sideways = Math.abs(e.deltaX) > Math.abs(e.deltaY);
-    if (!e.ctrlKey && !e.metaKey && !e.shiftKey && !sideways)
-      return act.hint(e.offsetX, e.offsetY, "Hold Ctrl (⌘ på Mac) og rull for å zoome");
+    if (!sideways && !e.shiftKey && !e.ctrlKey && !e.metaKey) {
+      if (e.timeStamp - pageScrolled < PAGE_SCROLL_MS) { pageScrolled = e.timeStamp; return; }
+      if (e.deltaY > 0 && v.b - v.a >= FULL_SPAN - 1e-9) return;
+    }
     e.preventDefault();
     act.hideTip();
     if (sideways || e.shiftKey) return act.panBy((e.deltaX || e.deltaY) / v.W);

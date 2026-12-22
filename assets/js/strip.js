@@ -178,10 +178,7 @@ export function createStrip(canvas, tip, ui, on) {
     return [`${fmtFreq(v.snap(hz))}, ${lane.label}`, lines];
   }
 
-  let hintTimer = 0;
-
   function placeTip(html, x, y) {
-    clearTimeout(hintTimer);
     tip.innerHTML = html;
     tip.hidden = false;
     tip.style.left = `${clamp(x + 14, 4, v.W - tip.offsetWidth - 4)}px`;
@@ -194,13 +191,7 @@ export function createStrip(canvas, tip, ui, on) {
     placeTip(`<strong>${esc(head)}</strong>${lines.map((l) => `<span>${esc(l)}</span>`).join("")}`, x, y);
   }
 
-  const hideTip = () => { clearTimeout(hintTimer); tip.hidden = true; };
-
-  // A short message at the pointer that goes away by itself.
-  function hint(x, y, text) {
-    placeTip(`<span>${esc(text)}</span>`, x, y);
-    hintTimer = setTimeout(hideTip, 1800);
-  }
+  const hideTip = () => { tip.hidden = true; };
 
   // ------------------------------------------------------------------ click
 
@@ -239,7 +230,7 @@ export function createStrip(canvas, tip, ui, on) {
   attachInput(canvas, v, ui, {
     setView, setSpanAround, zoomAt, zoomBy, panBy, showAll, click, step,
     range: (lo, hi) => on.range(lo, hi),
-    paint: draw.paint, showTip, hint, hideTip,
+    paint: draw.paint, showTip, hideTip,
     overLabel: (x, y) => !!bandLabelAt(x, y) || y < v.headH,
   });
 
