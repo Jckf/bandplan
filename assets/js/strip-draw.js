@@ -1,10 +1,12 @@
 // Draws the spectrum: the rows of band names, the lanes, the scale and the selection.
 
 import { clamp, num, fmtFreq, fmtRange, fmtSize, freqUnit } from "./format.js";
-import { model, activeRules, today } from "./model.js";
+import { model, activeRules, today, licenceActive } from "./model.js";
 import { SERVICE_GROUPS, PLAN_GROUPS, STATUS, EXEMPT_COLOUR, BAND_PRIORITY, cssVar } from "./palette.js";
 
 export const LANE_GAP = 6;
+// Airport frequencies are drawn when the view spans less than this, in decades.
+export const AIRPORT_SPAN = 0.25;
 export const AXIS_H = 34;
 export const NAME_H = 22;   // one level in a row of band names above the lanes
 export const BANDS_H = 20;   // one row of amateur band names under the scale
@@ -176,9 +178,19 @@ export function createRenderer(canvas, v, ui) {
     }
   }
 
+  // A label that is cut with an ellipsis when it does not fit whole.
+  function shortLabel(text, x0, x1, y, h) {
+    if (label(text, x0, x1, y, h)) return;
+    const room = Math.min(x1, v.W) - Math.max(x0, x0 < v.gutter ? v.gutter : 0) - 8;
+    if (room < 40) return;
+    let n = text.length;
+    while (n > 3 && g.measureText(`${text.slice(0, n).trimEnd()}…`).width > room) n--;   // label() has set the font
+    if (n > 3) label(`${text.slice(0, n).trimEnd()}…`, x0, x1, y, h);
+  }
+
   // Who uses the frequencies. Upper half: the holders of licences in Nkom's
   // list. Lower half: bands for sea and air, with lines at the frequencies
-  // named for distress, safety and navigation.
+  // named for distress, safety and navigation, and ticks at airport frequencies.
   function drawUsers(y, h) {
     const half = Math.floor(h / 2), day = today();
     const row = (items, top, height, colourOf, textOf) => {
@@ -187,17 +199,25 @@ export function createRenderer(canvas, v, ui) {
         if (x1 < 0 || x0 > v.W) continue;
         const inset = x1 - x0 > 3 ? 0.5 : 0;
         const w = block(x0 + inset, x1 - inset, top, height, colourOf(it), false, 1);
-        if (w > 30) label(textOf(it), x0, x1, top, height);
+        if (w > 30) shortLabel(textOf(it), x0, x1, top, height);
       }
     };
-    row(model.licences.filter((l) => l.expires >= day), y, half - 1, (l) => SERVICE_GROUPS[l.group][1], (l) => l.holder);
+    // A range can have several holders, in different parts of the country.
+    const spans = model.licenceSpans.map((s) => ({ ...s, licences: s.licences.filter((l) => licenceActive(l, day)) })).filter((s) => s.licences.length);
+    row(spans, y, half - 1, (s) => SERVICE_GROUPS[s.licences[0].group][1], (s) => {
+      const holders = new Set(s.licences.map((l) => l.holder));
+      return holders.size > 1 ? `${holders.size} innehavere` : s.licences[0].holder;
+    });
     row(model.seaAir.bands, y + half, h - half, (b) => SERVICE_GROUPS[b.kind][1], (b) => b.use);
-    // Airport frequencies, as thin lines once the view is narrow enough to tell them apart.
-    if (v.b - v.a < 0.25) {
-      g.fillStyle = alpha(colour.ink, 0.8);
+    // Airport frequencies, once the view is narrow enough to tell them apart:
+    // ticks along the bottom, so the names of the bands stay readable. Light
+    // beside dark, to show on any colour.
+    if (v.b - v.a < AIRPORT_SPAN) {
       for (const a of model.airports) {
-        const x = Math.round(v.xOf(a.hz));
-        if (x >= 0 && x <= v.W) g.fillRect(x, y + half + (a.kind === "voice" ? 0 : (h - half) / 2), 1, a.kind === "voice" ? h - half : (h - half) / 2);
+        const x = Math.round(v.xOf(a.hz)), tall = a.kind === "voice" ? 5 : 3;
+        if (x < 0 || x > v.W) continue;
+        g.fillStyle = colour.text; g.fillRect(x, y + h - tall, 1, tall);
+        g.fillStyle = colour.ink; g.fillRect(x + 1, y + h - tall, 1, tall);
       }
     }
     for (const p of model.seaAir.points) {

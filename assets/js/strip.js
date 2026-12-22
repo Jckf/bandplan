@@ -4,7 +4,7 @@
 import { clamp, esc, num, fmtFreq, fmtRange } from "./format.js";
 import { model, findSeg, segFor, rulesAt, planAt, exemptIn, licencesIn, seaAirIn, MIN_HZ, MAX_HZ } from "./model.js";
 import { PLAN_GROUPS, LANES, MARKERS, STATUS, NARROW_SCREEN } from "./palette.js";
-import { createRenderer, LANE_GAP, AXIS_H, NAME_H, BANDS_H, TAG_H } from "./strip-draw.js";
+import { createRenderer, LANE_GAP, AXIS_H, NAME_H, BANDS_H, TAG_H, AIRPORT_SPAN } from "./strip-draw.js";
 import { attachInput } from "./strip-input.js";
 
 const LOG_MIN = Math.log10(MIN_HZ);
@@ -160,7 +160,7 @@ export function createStrip(canvas, tip, ui, on) {
       const sea = seaAirIn(hz);
       // A named frequency counts when the pointer is within a few pixels of its line.
       const near = model.seaAir.points.filter((p) => Math.abs(v.xOf(p.hz) - x) <= 3);
-      const fields = model.airports.filter((a) => Math.abs(v.xOf(a.hz) - x) <= 3);
+      const fields = v.b - v.a < AIRPORT_SPAN ? model.airports.filter((a) => Math.abs(v.xOf(a.hz) - x) <= 3) : [];   // only while their ticks are drawn
       lines.push(...near.map((p) => `${fmtFreq(p.hz)}: ${p.use}`));
       lines.push(...fields.slice(0, 4).map((a) => `${a.published.replace(".", ",")}: ${a.what}, ${a.airport}`));
       if (fields.length > 4) lines.push(`og ${fields.length - 4} flyplassfrekvenser til`);

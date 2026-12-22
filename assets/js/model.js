@@ -7,6 +7,7 @@ export const model = {
   sources: {},
   rules: [],        // unique regulation rules
   licences: [],     // ranges of the licences in Nkom's list, widest first
+  licenceSpans: [], // the same by range, for drawing: { lower_hz, upper_hz, licences }
   seaAir: { bands: [], points: [] },   // bands and single frequencies for sea and air
   airports: [],     // frequencies of airports: { hz, published, icao, airport, what, kind }
   aliases: [],      // everyday names for the search: { words, holder, says }
@@ -60,6 +61,13 @@ export async function load(url) {
   // Widest first, so a narrow licence or band is drawn on top of a wide one.
   const widestFirst = (p, q) => (q.upper_hz - q.lower_hz) - (p.upper_hz - p.lower_hz);
   model.licences = [...data.licences].sort(widestFirst);
+  const spans = new Map();
+  for (const l of model.licences) {
+    const key = `${l.lower_hz}|${l.upper_hz}`;
+    if (!spans.has(key)) spans.set(key, { lower_hz: l.lower_hz, upper_hz: l.upper_hz, licences: [] });
+    spans.get(key).licences.push(l);
+  }
+  model.licenceSpans = [...spans.values()];
   model.seaAir = { bands: [...data.sea_air.bands].sort(widestFirst), points: data.sea_air.frequencies };
   model.airports = data.airports;
   model.aliases = data.search_aliases;
@@ -166,8 +174,9 @@ export const masksIn = (lo, hi = lo) => model.exemptMasks.filter((p) => covers(p
 export const conditionsFor = (section) => model.exemptConditions.filter((c) => c.section === section);
 
 // Licences in Nkom's list that touch the range and have not expired.
+export const licenceActive = (l, day = today()) => l.expires >= day;
 export const licencesIn = (lo, hi = lo, day = today()) =>
-  model.licences.filter((l) => l.lower_hz <= hi && l.upper_hz >= lo && l.expires >= day);
+  model.licences.filter((l) => l.lower_hz <= hi && l.upper_hz >= lo && licenceActive(l, day));
 
 // Bands for sea and air that touch the range, and the single frequencies in it.
 // For one frequency, a named frequency within a channel's width counts.
