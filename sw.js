@@ -21,6 +21,7 @@ const SHELL = [
   "assets/js/format.js",
   "assets/js/model.js",
   "assets/js/search.js",
+  "assets/js/suggest.js",
   "assets/js/palette.js",
   "assets/js/strip.js",
   "assets/js/strip-draw.js",

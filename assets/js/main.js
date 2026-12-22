@@ -1,9 +1,10 @@
 // Page wiring: lookup box, licence and drag-mode switches, band shortcuts,
 // legend, footer and the address bar.
 
-import { num, fmtDate } from "./format.js";
+import { num, fmtDate, fmtFreq, fmtRange } from "./format.js";
 import { model, load, parseQuery, segFor, rulesAt, bandAt, bandHash } from "./model.js";
-import { searchNames } from "./search.js";
+import { searchNames, hitQuery } from "./search.js";
+import { attachSuggest } from "./suggest.js";
 import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, MARKERS, NARROW_SCREEN, WIDE_SCREEN } from "./palette.js";
 import { createStrip } from "./strip.js";
 import { renderDetail, renderError } from "./detail.js";
@@ -183,7 +184,38 @@ $("home").addEventListener("click", (e) => {
   e.currentTarget.blur();
 });
 
-$("lookup").addEventListener("submit", (e) => { e.preventDefault(); go($("freq").value, false); });
+// Suggestions while typing: what a frequency, range or band would look up, or
+// the first hits of each kind for a name, with the whole list one row away.
+// Hits with the same name are one row, so a holder of many ranges does not
+// fill the list; the row leads to the first of them.
+const SUGGEST_PER_KIND = 5;
+function suggestions(text) {
+  const q = parseQuery(text);
+  if (q) {
+    const [freq, title] = q.band ? [`${q.band.name}-båndet`, "Slå opp båndet"]
+      : q.range ? [fmtRange(...q.range), "Slå opp området"] : [fmtFreq(q.hz), "Slå opp frekvensen"];
+    return { sections: [{ name: "Frekvens", items: [{ freq, title, detail: "", q: text }] }] };
+  }
+  const { groups } = searchNames(text);
+  const total = groups.reduce((n, g) => n + g.hits.length, 0);
+  let shown = 0;
+  const sections = groups.map((g) => {
+    const named = new Map();
+    for (const h of g.hits) named.set(`${h.title}|${h.detail}`, [...(named.get(`${h.title}|${h.detail}`) || []), h]);
+    const items = [...named.values()].slice(0, SUGGEST_PER_KIND).map((same) => {
+      const [h] = same;
+      shown += 1;
+      const rest = same.length - 1, kinds = h.lo === h.hi ? ["frekvens", "frekvenser"] : ["område", "områder"];
+      const more = rest ? `og ${rest} ${kinds[rest > 1 ? 1 : 0]} til` : "";
+      return { freq: h.lo === h.hi ? fmtFreq(h.lo) : fmtRange(h.lo, h.hi), title: h.title, detail: [h.detail, more].filter(Boolean).join(", "), q: hitQuery(h) };
+    });
+    return { name: g.name, items };
+  });
+  return { sections, all: total > shown ? { text: `Vis alle ${total} treff`, q: text } : null };
+}
+const suggest = attachSuggest($("freq"), $("suggest"), { find: suggestions, choose: (q) => go(q, false) });
+
+$("lookup").addEventListener("submit", (e) => { e.preventDefault(); suggest.close(); go($("freq").value, false); });
 // The message lies over the controls below, so it goes away as soon as the text is changed.
 $("freq").addEventListener("input", () => { $("lookup-error").hidden = true; });
 

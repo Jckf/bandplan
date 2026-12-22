@@ -179,6 +179,25 @@ check("page: a name gives a list of hits", [$("#lookup-error").hidden, doc.query
 await sleep(300);
 check("page: a hit looks up its frequency", [/MHz/.test($("#verdict .freq").textContent), /Værnes Tower/.test($("details.users").textContent)], [true, true]);
 
+// Suggestions while typing.
+const type = async (text) => { $("#freq").focus(); $("#freq").value = text; $("#freq").dispatchEvent(new win.Event("input", { bubbles: true })); await sleep(350); };
+const press = (key) => $("#freq").dispatchEvent(new win.KeyboardEvent("keydown", { key, bubbles: true, cancelable: true }));
+const options = () => [...doc.querySelectorAll('#suggest [role="option"]')];
+await type("vær");
+check("page: typing a name suggests hits, with the whole list one row away", [$("#suggest").hidden, options().length > 1, /^Vis alle \d+ treff$/.test(options().at(-1).textContent)], [false, true, true]);
+press("ArrowDown");
+check("page: the arrow key marks a suggestion", [options()[0].getAttribute("aria-selected"), $("#freq").getAttribute("aria-activedescendant")], ["true", options()[0].id]);
+press("Enter");
+await sleep(300);
+check("page: Enter looks the suggestion up and closes the list", [$("#suggest").hidden, /Hz/.test($("#verdict .freq").textContent)], [true, true]);
+await type("7074 khz");
+check("page: a frequency is shown as it will be read", options().map((o) => o.textContent), ["7074 kHzSlå opp frekvensen"]);
+press("Escape");
+check("page: Escape closes the list", [$("#suggest").hidden, $("#freq").getAttribute("aria-expanded")], [true, "false"]);
+await type("xyzzy");
+check("page: no hits says so", [$("#suggest").textContent, options().length], ["Ingen treff", 0]);
+press("Escape");
+
 // The users lane, switched on in the side panel.
 doc.querySelector('#lanes input[value="users"]').click();
 await search("380-400");

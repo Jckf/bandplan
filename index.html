@@ -24,9 +24,11 @@
     <form class="lookup" id="lookup" autocomplete="off">
       <label for="freq">Søk på frekvens, bånd eller navn</label>
       <div class="lookup-row">
-        <input id="freq" name="freq" type="text" placeholder="145,500, 144-146, 2 m eller Værnes" spellcheck="false" aria-describedby="lookup-error">
+        <input id="freq" name="freq" type="text" placeholder="145,500, 144-146, 2 m eller Værnes" spellcheck="false" aria-describedby="lookup-error"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest">
         <button type="submit">Søk</button>
       </div>
+      <div class="suggest" id="suggest" role="listbox" aria-label="Forslag" hidden></div>
       <p class="lookup-error" id="lookup-error" role="alert" hidden></p>
     </form>
     <fieldset class="switch">

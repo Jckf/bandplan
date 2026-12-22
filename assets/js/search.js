@@ -10,6 +10,9 @@ import { PLAN_GROUPS } from "./palette.js";
 // An everyday name from the alias list also finds the holder it stands for.
 // Returns { groups, notes }: groups of hits, each { title, detail, lo, hi }
 // with lo === hi for a single frequency, and what the aliases say.
+// What to look up for a hit: its frequency or range, in MHz.
+export const hitQuery = (h) => (h.lo === h.hi ? String(h.lo / 1e6) : `${h.lo / 1e6}-${h.hi / 1e6}`);
+
 export function searchNames(text, day = today()) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const squashed = words.join("");

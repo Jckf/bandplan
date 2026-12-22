@@ -2,6 +2,7 @@
 
 import { esc, num, fmtFreq, fmtRange, fmtSize, fmtDate, freqUnit, listAnd } from "./format.js";
 import { model, exemptIn, masksIn, conditionsFor, zonesIn, licencesIn, seaAirIn, airportsIn } from "./model.js";
+import { hitQuery } from "./search.js";
 import { PLAN_GROUPS, STATUS } from "./palette.js";
 import { frequencyVerdict, rangeVerdict, LICENCE, powerUnit } from "./verdict.js";
 
@@ -339,9 +340,8 @@ function renderSearch({ text, groups, notes }, verdict, body) {
   verdict.innerHTML = `<p class="answer">${total} treff på «${esc(text)}»</p>
     ${notes.map((n) => `<p class="why">${esc(n)}</p>`).join("")}
     <p class="why">Velg et treff for å se frekvensen i spekteret.</p>`;
-  const query = (h) => (h.lo === h.hi ? String(h.lo / 1e6) : `${h.lo / 1e6}-${h.hi / 1e6}`);
   body.innerHTML = `<div class="hits wide">${groups.map((g) => `<section><h2>${esc(g.name)}</h2><ul class="plain">${
-    g.hits.slice(0, MAX_HITS).map((h) => `<li><button type="button" class="plainbtn" data-q="${query(h)}">${
+    g.hits.slice(0, MAX_HITS).map((h) => `<li><button type="button" class="plainbtn" data-q="${hitQuery(h)}">${
       h.lo === h.hi ? fmtFreq(h.lo) : fmtRange(h.lo, h.hi)}</button><span><b>${esc(h.title)}</b>${h.detail ? `, ${esc(h.detail)}` : ""}</span></li>`).join("")}${
     g.hits.length > MAX_HITS ? `<li>og ${g.hits.length - MAX_HITS} til. Skriv mer for å snevre inn.</li>` : ""}</ul>${
     g.name === "Flyplasser" ? airTerms(g.hits.slice(0, MAX_HITS).map((h) => h.title)) : ""}</section>`).join("")}</div>`;
