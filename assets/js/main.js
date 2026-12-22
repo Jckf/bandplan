@@ -174,6 +174,8 @@ $("home").addEventListener("click", (e) => {
 });
 
 $("lookup").addEventListener("submit", (e) => { e.preventDefault(); go($("freq").value, false); });
+// The message lies over the controls below, so it goes away as soon as the text is changed.
+$("freq").addEventListener("input", () => { $("lookup-error").hidden = true; });
 
 document.querySelectorAll('input[name="licence"]').forEach((r) => r.addEventListener("change", () => {
   ui.licence = r.value;

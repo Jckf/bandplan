@@ -124,7 +124,22 @@ button, input { font: inherit; color: inherit; }
   cursor: pointer;
 }
 
-.lookup-error { margin: 0.4rem 0 0; color: var(--no); max-width: 26rem; }
+/* The message lies over what is below, so nothing moves when it appears. */
+.lookup { position: relative; }
+.lookup-error {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  margin: 0.4rem 0 0;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--no);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--no);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
 
 .switch { display: flex; flex-wrap: wrap; border: 0; margin: 0; padding: 0; }
 .switch label { display: block; margin: 0; }
