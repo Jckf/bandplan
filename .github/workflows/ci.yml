@@ -34,7 +34,7 @@ jobs:
       - run: npm ci
       - name: Scripts and stylesheet
         run: npm run lint
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -48,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: The data is consistent and built from its sources
@@ -77,7 +77,7 @@ jobs:
           node-version: 22
       - name: npm packages
         run: npm audit --audit-level=low
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Python packages
