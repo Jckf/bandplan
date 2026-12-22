@@ -178,8 +178,9 @@ button, input { font: inherit; color: inherit; }
 .switch { display: flex; flex-wrap: wrap; border: 0; margin: 0; padding: 0; }
 .switch label { display: block; margin: 0; }
 
-/* A grid, so the group is no wider than the two choices and ends at the page edge. */
-.top .switch { display: grid; grid-template-columns: auto auto; }
+/* A grid, so the group is no wider than the two choices and ends at the page edge.
+   Packed to the start, so the choices stay together where the group has a row of its own. */
+.top .switch { display: grid; grid-template-columns: auto auto; justify-content: start; }
 .top .switch legend { float: left; grid-column: 1 / -1; }
 .switch input { position: absolute; opacity: 0; }
 
