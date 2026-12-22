@@ -213,4 +213,40 @@ export function parseQuery(text) {
   return hz >= 1 && hz <= MAX_HZ ? { hz } : null;
 }
 
+// Search by name: airports and their units, licence holders and what they use
+// the frequencies for, uses at sea and in the air, and licence-exempt use.
+// Every word must occur; "pmr446" also finds "PMR 446".
+// Returns groups of hits, each { title, detail, lo, hi } with lo === hi for
+// a single frequency.
+export function searchNames(text, day = today()) {
+  const words = text.toLowerCase().split(/\s+/).filter(Boolean);
+  const squashed = words.join("");
+  if (squashed.length < 2) return [];
+  const has = (...fields) => {
+    const texts = fields.filter(Boolean).map((f) => f.toLowerCase());
+    const hay = texts.join(" ");
+    // Without spaces only for names with a number in them, and within one field,
+    // or letters from two neighbouring words would make up a hit.
+    return words.every((w) => hay.includes(w)) || (/\d/.test(squashed) && texts.some((t) => t.replace(/\s+/g, "").includes(squashed)));
+  };
+  const byFreq = (p, q) => p.lo - q.lo || p.hi - q.hi;
+  const groups = [
+    ["Flyplasser", model.airports.filter((a) => has(a.airport, a.icao, a.what))
+      // Per airport, with voice ahead of the navigation aids.
+      .sort((p, q) => p.airport.localeCompare(q.airport, "nb") || (p.kind === "voice" ? 0 : 1) - (q.kind === "voice" ? 0 : 1) || p.hz - q.hz)
+      .map((a) => ({ title: `${a.airport}: ${a.what}`, detail: "", lo: a.hz, hi: a.hz }))],
+    ["Tillatelser", model.licences.filter((l) => l.expires >= day && has(l.holder, l.use, l.area))
+      .map((l) => ({ title: l.holder, detail: l.use, lo: l.lower_hz, hi: l.upper_hz })).sort(byFreq)],
+    ["Sjøfart og luftfart", [
+      ...model.seaAir.points.filter((p) => has(p.use)).map((p) => ({ title: p.use, detail: "", lo: p.hz, hi: p.hz })),
+      ...model.seaAir.bands.filter((b) => has(b.use)).map((b) => ({ title: b.use, detail: "", lo: b.lower_hz, hi: b.upper_hz })),
+    ].sort(byFreq)],
+    ["Uten egen tillatelse", model.exempt.filter((p) => has(p.title, p.text)).map((p) => {
+      const all = p.ranges.length ? p.ranges.flat() : p.channels;
+      return { title: p.title, detail: p.ref, lo: Math.min(...all), hi: Math.max(...all) };
+    }).sort(byFreq)],
+  ];
+  return groups.filter(([, hits]) => hits.length).map(([name, hits]) => ({ name, hits }));
+}
+
 export const bandHash = (name) => name.toLowerCase().replace(/\s+/g, "");

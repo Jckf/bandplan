@@ -2,7 +2,7 @@
 // legend, footer and the address bar.
 
 import { num, fmtDate } from "./format.js";
-import { model, load, parseQuery, segFor, rulesAt, bandAt, bandHash } from "./model.js";
+import { model, load, parseQuery, searchNames, segFor, rulesAt, bandAt, bandHash } from "./model.js";
 import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, MARKERS, NARROW_SCREEN, WIDE_SCREEN } from "./palette.js";
 import { createStrip } from "./strip.js";
 import { renderDetail, renderError } from "./detail.js";
@@ -28,6 +28,7 @@ function savedKeys(name, items, fallback) {
 const ui = {
   sel: null,       // selected frequency in Hz
   range: null,     // or a selected range { lo, hi }
+  search: null,    // or what a search by name found: { text, groups }
   licence: "full",
   lanes: savedKeys("lanes", LANES, DEFAULT_LANES),           // which lanes the spectrum shows
   markers: savedKeys("markers", MARKERS, DEFAULT_MARKERS),   // and which rows of band names
@@ -61,18 +62,18 @@ function update(hash, { push = true, scroll = false } = {}) {
 }
 
 function selectFreq(hz, opts) {
-  ui.sel = hz; ui.range = null;
+  ui.sel = hz; ui.range = null; ui.search = null;
   update(`#${num(hz / 1e6)}`, opts);
 }
 
 function selectRange(lo, hi, { bandName, ...opts } = {}) {
-  ui.sel = null; ui.range = { lo, hi };
+  ui.sel = null; ui.range = { lo, hi }; ui.search = null;
   update(bandName ? `#${bandHash(bandName)}` : `#${num(lo / 1e6)}-${num(hi / 1e6)}`, opts);
 }
 
 // Back to how the page opens: nothing selected, the whole spectrum in view.
 function reset(opts) {
-  ui.sel = null; ui.range = null;
+  ui.sel = null; ui.range = null; ui.search = null;
   $("freq").value = "";
   $("lookup-error").hidden = true;
   strip.showAll();
@@ -97,15 +98,22 @@ function showAround(hz) {
 function go(text, fromHash) {
   const q = parseQuery(text);
   const err = $("lookup-error");
+  const opts = { push: !fromHash, scroll: !fromHash };
   if (!q) {
+    // Not a frequency or a band: look for the text among the names.
+    const groups = searchNames(text);
+    if (groups.length) {
+      err.hidden = true;
+      ui.sel = null; ui.range = null; ui.search = { text: text.trim(), groups };
+      return update(`#${encodeURIComponent(text.trim())}`, opts);
+    }
     if (!fromHash) {
-      err.textContent = "Skriv en frekvens som 145,500 (MHz), 7074 kHz eller 10 GHz, et område som 144-146, eller et bånd som 2 m.";
+      err.textContent = "Fant ingenting. Skriv en frekvens som 145,500 (MHz) eller 7074 kHz, et område som 144-146, et bånd som 2 m, eller et navn som Værnes eller Telenor.";
       err.hidden = false;
     }
     return;
   }
   err.hidden = true;
-  const opts = { push: !fromHash, scroll: !fromHash };
   if (q.band) selectBand(q.band, opts);
   else if (q.range) { strip.showRange(...q.range); selectRange(...q.range, opts); }
   else { selectFreq(q.hz, opts); showAround(q.hz); }
@@ -230,7 +238,7 @@ $("pan-right").addEventListener("click", () => strip.panBy(0.25));
 // The address decides the selection: on load, and when the visitor goes back or forward.
 function fromAddress() {
   if (location.hash.length > 1) go(decodeURIComponent(location.hash.slice(1)), true);
-  else if (ui.sel != null || ui.range) reset({ push: false });
+  else if (ui.sel != null || ui.range || ui.search) reset({ push: false });
 }
 window.addEventListener("popstate", fromAddress);
 

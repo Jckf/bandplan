@@ -1,7 +1,7 @@
 // Checks of the logic that decides what the page says, and of the page itself
 // in a frame. Open tests/index.html from a local web server. The result is also left in window.testResults.
 
-import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn, airportsIn } from "../assets/js/model.js";
+import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn, airportsIn, searchNames } from "../assets/js/model.js";
 import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
 import { fmtFreq, fmtRange, num } from "../assets/js/format.js";
 import { MARKERS, LANES } from "../assets/js/palette.js";
@@ -101,6 +101,16 @@ check("but not a channel away", seaAirIn(156.85 * MHZ).points.length, 0);
 check("every airport has a name without markup", model.airports.filter((a) => !a.airport || /[<>]/.test(a.airport + a.what)), []);
 check("a tower frequency is found from the frequency the channel is on", airportsIn(118.3 * MHZ).every((a) => a.published === "118.305 MHz") && airportsIn(118.3 * MHZ).length > 0, true);
 check("the emergency frequency is not repeated per airport", airportsIn(121.5 * MHZ), []);
+// Search by name
+const found = (text) => Object.fromEntries(searchNames(text, "2027-01-01").map((g) => [g.name, g.hits]));
+check("an airport is found by its name", found("værnes").Flyplasser.some((h) => /Værnes Tower/.test(h.title) && h.lo === h.hi), true);
+check("every word must match", Object.keys(found("værnes tower")).length === 1 && found("værnes tower").Flyplasser.every((h) => /Tower/.test(h.title)), true);
+check("a licence holder is found", found("bane nor").Tillatelser.some((h) => h.lo === 876 * MHZ && h.hi === 880 * MHZ), true);
+check("a type of use is found", found("nødnett").Tillatelser === undefined && found("beredskap").Tillatelser.length > 0, true);
+check("PMR446 is found without the space", found("pmr446")["Uten egen tillatelse"].some((h) => h.lo === 446 * MHZ), true);
+check("letters from two neighbouring words are not a hit", found("tog").Flyplasser, undefined);
+check("nothing for nonsense", searchNames("xyzzy"), []);
+check("a frequency is not a name", parseQuery("værnes"), null);
 check("maritime VHF around channel 16", seaAirIn(156.8 * MHZ).bands.some((b) => b.kind === "maritime"), true);
 
 // The page itself, in a frame: what the checks above cannot see, such as text
