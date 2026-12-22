@@ -7,6 +7,7 @@ Run after editing anything under data/ or tools/:
 
 Exits non-zero and lists every problem found.
 """
+import itertools
 import json
 import pathlib
 import re
@@ -27,7 +28,7 @@ def check(ok, message):
 
 
 def check_range(where, lo, hi, allow_point=False):
-    ok = isinstance(lo, int) and isinstance(hi, int) and 0 <= lo and hi <= MAX_HZ and (lo < hi or (allow_point and lo == hi))
+    ok = isinstance(lo, int) and isinstance(hi, int) and lo >= 0 and hi <= MAX_HZ and (lo < hi or (allow_point and lo == hi))
     check(ok, f"{where}: bad range {lo}–{hi}")
     return ok
 
@@ -86,7 +87,7 @@ def check_generated():
     plan = load("bandplan.json")
     segs = plan["segments"]
     check(segs[0]["lower_hz"] == 0 and segs[-1]["upper_hz"] == MAX_HZ, "bandplan: does not span 0 Hz – 3000 GHz")
-    for a, b in zip(segs, segs[1:]):
+    for a, b in itertools.pairwise(segs):
         check(a["upper_hz"] == b["lower_hz"], f"bandplan: gap or overlap at {a['upper_hz']}")
     classes = {"cw", "narrow", "all", "fm", "beacon", "satellite", "tv", "guard", "other"}
     for s in segs:

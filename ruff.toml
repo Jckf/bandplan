@@ -1,0 +1,14 @@
+# Lint rules for the Python tools. Run with `ruff check`.
+line-length = 180
+target-version = "py312"
+include = ["tools/*.py"]
+
+[lint]
+# Errors, pyflakes, import order, likely bugs, modernisation and simplifications.
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "C4", "PIE", "RUF"]
+ignore = [
+    "E741",    # short names such as `l` for a licence are used throughout
+    "RUF001",  # the texts are Norwegian and use en dashes and multiplication signs on purpose
+    "RUF002",
+    "RUF003",
+]

@@ -1,0 +1,3 @@
+# Tools for developing the project. The site and the build need only Python's standard library.
+ruff==0.17.8
+pip-audit==2.10.1

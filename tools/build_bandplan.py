@@ -23,6 +23,7 @@ import csv
 import datetime
 import html
 import io
+import itertools
 import json
 import pathlib
 import re
@@ -151,7 +152,7 @@ def dump(obj, path):
 def fetch_nkom():
     raw = json.loads(download(NKOM_API + "allocations"))
     updated = datetime.datetime.fromtimestamp(
-        json.loads(download(NKOM_API + "updatedate")) / 1000, datetime.timezone.utc)
+        json.loads(download(NKOM_API + "updatedate")) / 1000, datetime.UTC)
     footnotes = {}
 
     def refs(fns):
@@ -299,7 +300,7 @@ def sea_air(nkom, safety):
             shown = "|".join(re.escape(t) for t in (f"{khz:g} kHz", f"{khz / 1000:g} MHz"))
             if not re.search(rf"(?<![\d.])(?:{shown})", text):
                 raise SystemExit(f"{khz} kHz is not in ITU footnote {f['footnote']} as Nkom publishes it")
-        points += [{"hz": int(round(khz * 1000)), "use": f["label"], "kind": f["kind"], "footnote": f["footnote"]}
+        points += [{"hz": round(khz * 1000), "use": f["label"], "kind": f["kind"], "footnote": f["footnote"]}
                    for khz in f["khz"]]
     return {"bands": sorted(bands, key=lambda b: (b["lower_hz"], b["upper_hz"])),
             "frequencies": sorted(points, key=lambda p: p["hz"])}
@@ -646,7 +647,7 @@ def build(nkom, eca, reg, plans, exempt, licences, safety, aip):
     tops = {b for _, b in open_iv}
 
     segments = []
-    for lo, hi in zip(edges, edges[1:]):
+    for lo, hi in itertools.pairwise(edges):
         nb, eb = covering(nkom["bands"], lo, hi), covering(eca["bands"], lo, hi)
         alloc = {
             "itu_region1": eb["itu_region1"]["allocations"] if eb else [],

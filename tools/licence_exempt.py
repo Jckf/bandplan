@@ -59,7 +59,7 @@ def num(s):
 
 
 def hz(value, unit):
-    return int(round(num(value) * MULT[unit]))
+    return round(num(value) * MULT[unit])
 
 
 def clean(markup):
@@ -324,10 +324,11 @@ def main():
     print(f"{len(data['provisions'])} provisions, {len(data['section_conditions'])} section conditions, "
           f"{len(data['general'])} general sections -> {OUT.relative_to(DATA.parent)}")
     if "--list" in sys.argv:
-        mhz = lambda v: f"{v / 1e6:g}"
+        def mhz(v):
+            return f"{v / 1e6:g}"
         for p in data["provisions"]:
             freqs = ", ".join(f"{mhz(a)}–{mhz(b)}" for a, b in p["ranges"]) or "ch " + ", ".join(map(mhz, p["channels"]))
-            print(f"{label(p):14} {p['kind']:8} {str(p['limit']):22} {freqs[:110]}")
+            print(f"{label(p):14} {p['kind']:8} {p['limit']!s:22} {freqs[:110]}")
         for c in data["section_conditions"]:
             print(f"-- condition {label({**c, 'letter': None}):12} {c['text'][:110]}")
 
