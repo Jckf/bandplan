@@ -148,11 +148,14 @@ export function createStrip(canvas, tip, ui, on) {
       return [row.label, here.length ? here.map((q) => `${q.abbr}${q.name ? `, ${q.name}` : ""}: ${fmtRange(q.lo, q.hi)}`) : ["Ikke navngitt her"]];
     }
     if (!lane) return [fmtFreq(v.snap(hz)), lines];
-    if (lane.key === "regulation") {
+    if (lane.key === "amateur") {
       const r = rulesAt(seg).filter((q) => q.licence === ui.licence);
       if (r.length) lines.push(`${fmtRange(...r[0].regulation_band_hz)}: ${STATUS[r[0].status][0].toLowerCase()}, ${num(r[0].max_power_w)} ${r[0].power_reference === "e.i.r.p." ? "W e.i.r.p." : "W"}`);
       else if (rulesAt(seg).length) lines.push("Krever full lisens");
       else lines.push(...(allocated(seg) ? ["Tildelt amatørtjenesten i frekvenstabellene,", "men forskriften åpner ikke for sending her"] : ["Ikke åpent for radioamatører"]));
+      const p = planAt(seg, hz).filter((q) => !q.plan);
+      lines.push(...p.slice(0, 2).map((q) => `${PLAN_GROUPS[q.class][0]}${q.mode ? `: ${q.mode}` : ""}`));
+      if (!p.length && rulesAt(seg).length) lines.push("Ingen båndplan her");
     } else if (lane.key === "exempt") {
       const all = exemptIn(hz), found = all.filter((p) => ui.exempt.has(p.group));
       for (const p of found.slice(0, 4)) lines.push(p.title + (p.limit ? `, ${p.limit}` : ""));
@@ -171,10 +174,6 @@ export function createStrip(canvas, tip, ui, on) {
       if (fields.length > 4) lines.push(`og ${fields.length - 4} flyplassfrekvenser til`);
       lines.push(...new Set(sea.bands.map((b) => b.use)));
       if (!lines.length) lines.push("Ingen tillatelser i Nkoms oversikt her");
-    } else if (lane.key === "plan") {
-      const p = planAt(seg, hz).filter((q) => !q.plan);
-      if (p.length) lines.push(...p.slice(0, 2).map((q) => `${PLAN_GROUPS[q.class][0]}${q.mode ? `: ${q.mode}` : ""}`));
-      else lines.push("Ingen båndplan her");
     } else {
       const list = seg.allocations[lane.key];
       if (!list.length) lines.push("Ikke tildelt");

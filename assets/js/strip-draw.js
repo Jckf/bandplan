@@ -11,6 +11,7 @@ export const AXIS_H = 34;
 export const NAME_H = 22;   // one level in a row of band names above the lanes
 export const BANDS_H = 20;   // one row of amateur band names under the scale
 export const TAG_H = 24;    // room under the scale for the tag of the selected frequency
+const AMATEUR_RULE_H = 20;   // the row of the amateur lane that shows the regulation; the band plan has the rest
 const SERVICE_ROW_MIN = 14;   // the least height of a row that names a service in an allocation lane
 const UI_FONT = "Barlow, sans-serif";
 const SCALE_FONT = "'Barlow Condensed', Barlow, sans-serif";
@@ -180,11 +181,18 @@ export function createRenderer(canvas, v, ui) {
       g.font = `600 13px ${UI_FONT}`;
       const tw = g.measureText(text).width;
       if (tw < rr - l - 8) {
-        g.fillStyle = amber; g.fillRect(l + 2, y + 4, tw + 8, h - 8);   // clear the hatching behind the text
+        g.fillStyle = amber; g.fillRect(l + 2, y + 1.5, tw + 8, h - 3);   // clear the hatching behind the text
         g.fillStyle = colour.ink; g.textBaseline = "middle"; g.textAlign = "left";
         g.fillText(text, l + 6, y + h / 2 + 0.5);
       }
     }
+  }
+
+  // What radio amateurs may do and what they are advised to do. Upper row: where
+  // the regulation opens for sending, with power and status. Lower row: the band plan.
+  function drawAmateur(y, h) {
+    drawRegulation(y, AMATEUR_RULE_H - 1);
+    drawPlan(y + AMATEUR_RULE_H, h - AMATEUR_RULE_H);
   }
 
   function drawPlan(y, h) {
@@ -366,8 +374,7 @@ export function createRenderer(canvas, v, ui) {
       g.fillStyle = colour.lane;
       g.fillRect(0, y, v.W, lane.h);
       if (!model.segs.length) return;
-      if (lane.key === "regulation") drawRegulation(y, lane.h);
-      else if (lane.key === "plan") drawPlan(y, lane.h);
+      if (lane.key === "amateur") drawAmateur(y, lane.h);
       else if (lane.key === "exempt") drawExempt(y, lane.h);
       else if (lane.key === "users") drawUsers(y, lane.h);
       else drawAllocations(lane.key, y, lane.h);

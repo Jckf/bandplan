@@ -12,7 +12,9 @@ import { renderDetail, renderError } from "./detail.js";
 const $ = (id) => document.getElementById(id);
 
 // What the spectrum shows until the visitor chooses otherwise.
-const DEFAULT_LANES = ["norway", "users", "regulation", "plan", "exempt"];
+const DEFAULT_LANES = ["norway", "users", "amateur", "exempt"];
+// Lanes that have been merged into another: a choice saved under the old name counts for the new one.
+const MERGED_LANES = { regulation: "amateur", plan: "amateur" };
 const DEFAULT_MARKERS = ["itu"];
 
 function savedFlag(name, fallback) {
@@ -24,7 +26,7 @@ function savedFlag(name, fallback) {
 function savedKeys(name, items, fallback) {
   let saved = null;
   try { saved = localStorage.getItem(name); } catch { /* private mode */ }
-  return new Set(saved == null ? fallback : saved.split(",").filter((k) => items.some((it) => it.key === k)));
+  return new Set(saved == null ? fallback : saved.split(",").map((k) => (items === LANES && MERGED_LANES[k]) || k).filter((k) => items.some((it) => it.key === k)));
 }
 
 const ui = {
@@ -148,16 +150,16 @@ function renderLegend() {
     <h3>Tjenester i ITU, CEPT og Nkom</h3>
     <ul>${items(SERVICE_GROUPS)}</ul>
     <ul><li>${sw(grey)}Primær</li><li><i class="hatch" style="background-color:${grey}"></i>Sekundær</li></ul>
-    <h3>Båndplan</h3>
+    <h3>Amatør</h3>
+    <ul class="signs">
+      <li>${sw(SERVICE_GROUPS.amateur[1])}Øverst: åpent med lisensen du har valgt, med effekt og status</li>
+      <li><i class="dashed"></i>Krever full lisens. Navnet på båndet er da nedtonet</li>
+    </ul>
+    <p>Nederst: anbefalt bruk etter båndplanen.</p>
     <ul>${items(PLAN_GROUPS)}</ul>
     <ul class="signs">
       <li><i class="dot"></i>Kanal fra NRRLs kanalplaner, vises når du zoomer inn</li>
       <li><i class="bar"></i>Enkeltfrekvens i båndplanen, vises når du zoomer inn</li>
-    </ul>
-    <h3>Amatør</h3>
-    <ul class="signs">
-      <li>${sw(SERVICE_GROUPS.amateur[1])}Åpent med lisensen du har valgt</li>
-      <li><i class="dashed"></i>Krever full lisens. Navnet på båndet er da nedtonet</li>
     </ul>
     <h3>Brukere</h3>
     <ul class="signs">
