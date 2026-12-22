@@ -12,7 +12,7 @@ import { renderDetail, renderError } from "./detail.js";
 const $ = (id) => document.getElementById(id);
 
 // What the spectrum shows until the visitor chooses otherwise.
-const DEFAULT_LANES = ["norway", "regulation", "plan"];
+const DEFAULT_LANES = ["norway", "regulation", "plan", "exempt"];
 const DEFAULT_MARKERS = ["itu"];
 
 function savedFlag(name, fallback) {
