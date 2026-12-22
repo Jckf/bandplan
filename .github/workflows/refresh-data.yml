@@ -1,4 +1,5 @@
-# Fetches the allocation tables and fribruksforskriften again once a week and
+# Fetches the allocation tables, Nkom's licence list, fribruksforskriften and
+# the airport frequencies again once a week and
 # opens a pull request when one of them has changed. Nothing is published
 # without that pull request being reviewed and merged.
 #
@@ -47,4 +48,4 @@ jobs:
           git push origin "$branch"
           gh pr create --base main --head "$branch" \
             --title "A source has changed: refresh the fetched data" \
-            --body "The weekly check found a change in Nkom's allocation table, the European table or fribruksforskriften. Review the diff under data/ before merging: merging publishes it."
+            --body "The weekly check found a change in a fetched source: Nkom's allocation table or licence list, the European table, fribruksforskriften or Avinor's airport frequencies. Review the diff under data/ before merging: merging publishes it. The lint and test workflow does not start by itself on this pull request; close and reopen it to run it."

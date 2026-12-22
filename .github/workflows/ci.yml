@@ -1,0 +1,96 @@
+# Lints the scripts, the stylesheet and the Python tools, runs the data checks
+# and the browser tests, and looks for known vulnerabilities in the development
+# tools. The site itself has no dependencies.
+#
+# Runs on every push to main and every pull request, and once a week so that a
+# newly published vulnerability is found without anyone pushing.
+name: Lint, test and audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "41 5 * * 1"   # Mondays, early morning
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Scripts and stylesheet
+        run: npm run lint
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Python tools
+        run: ruff check
+
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The data is consistent and built from its sources
+        run: |
+          python3 tools/build_bandplan.py
+          # The build writes today's date; anything else that differs means
+          # bandplan.json was not rebuilt after a source or the build changed.
+          git diff --exit-code -I'"generated"' -- data
+          python3 tools/check.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Browser tests
+        run: npm test
+
+  audit:
+    name: Dependency vulnerabilities
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: npm packages
+        run: npm audit --audit-level=low
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python packages
+        run: |
+          pip install pip-audit==2.10.1
+          pip-audit --requirement requirements-dev.txt
+
+  dependency-review:
+    name: New dependencies in the pull request
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: low

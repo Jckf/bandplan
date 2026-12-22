@@ -1,0 +1,19 @@
+# Dependabot opens a pull request when a development tool or a GitHub Action
+# has a newer version, and at once when one has a known vulnerability.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      tools:
+        patterns: ["*"]
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
