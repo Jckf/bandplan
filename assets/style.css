@@ -275,6 +275,11 @@ button, input { font: inherit; color: inherit; }
 }
 .panel-head button:hover { border-color: var(--dial-text); }
 
+.panel-reset { margin: 2rem 0 0; }
+.panel-reset button { padding: 0.4rem 0.8rem; border: 1px solid var(--dial-edge); border-radius: 4px; background: transparent; color: var(--dial-text); cursor: pointer; }
+.panel-reset button:hover { border-color: var(--dial-text); }
+.panel-reset span { display: block; margin-top: 0.4rem; font-size: 0.875rem; }
+
 .pick { border: 0; margin: 0; padding: 0; }
 .pick legend { float: left; width: 100%; }
 .pick label { clear: both; display: grid; grid-template-columns: auto 1fr; gap: 0 0.65rem; padding: 0.35rem 0; cursor: pointer; }

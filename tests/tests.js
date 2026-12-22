@@ -150,11 +150,16 @@ const theme = localStorage.getItem("theme");
 frame.src = "../index.html#2m";
 document.body.append(frame);
 await new Promise((resolve) => frame.addEventListener("load", resolve));
-const win = frame.contentWindow, doc = win.document;
+const win = frame.contentWindow;
+let doc = win.document;
 const $ = (sel) => doc.querySelector(sel);
 const drawn = new Set();
-const fillText = win.CanvasRenderingContext2D.prototype.fillText;
-win.CanvasRenderingContext2D.prototype.fillText = function (text, ...rest) { drawn.add(String(text)); return fillText.call(this, text, ...rest); };
+// Notes every text drawn on a canvas. Again after the page in the frame is loaded anew.
+function noteDrawn() {
+  const fillText = win.CanvasRenderingContext2D.prototype.fillText;
+  win.CanvasRenderingContext2D.prototype.fillText = function (text, ...rest) { drawn.add(String(text)); return fillText.call(this, text, ...rest); };
+}
+noteDrawn();
 
 check("page: answers for the band in the address", await until(() => $("#verdict .answer")) && $("#verdict .answer").textContent, "Du kan sende i hele området");
 await sleep(700);   // the animated zoom
@@ -183,6 +188,21 @@ $('#exempt-groups input[value="body"]').click();
 check("page: zooming to a selected range is on until switched off", $("#auto-zoom").checked, true);
 doc.dispatchEvent(new win.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
 check("page: Escape closes the side panel", [$("#panel").hidden, $("main").inert], [true, false]);
+
+// The reset button forgets what was chosen and loads the page again.
+$("#view-toggle").click();
+doc.querySelector('#lanes input[value="users"]').click();
+$("#auto-zoom").click();
+const loaded = new Promise((resolve) => frame.addEventListener("load", resolve, { once: true }));
+$("#reset-settings").click();
+await loaded;
+doc = win.document;
+noteDrawn();
+await until(() => $("#verdict .answer"));
+check("page: resetting the settings brings back the lanes and choices of a first visit",
+  [["lanes", "markers", "exempt", "autozoom"].map((k) => win.localStorage.getItem(k)), $('#lanes input[value="users"]').checked, $("#auto-zoom").checked, $("#panel").hidden],
+  [[null, null, null, null], false, true, true]);
+if (theme) localStorage.setItem("theme", theme);   // the appearance chosen by whoever runs the tests in their own browser
 
 // Search by name, on the page.
 const search = async (text) => { $("#freq").value = text; $("#lookup").requestSubmit(); await sleep(300); };

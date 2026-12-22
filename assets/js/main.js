@@ -239,6 +239,14 @@ $("auto-zoom").addEventListener("change", (e) => {
   try { localStorage.setItem("autozoom", ui.autoZoom ? "1" : "0"); } catch { /* private mode */ }
 });
 
+// Everything the page remembers between visits. Forgetting it and loading the
+// page again shows it as on a first visit; what is selected stays, as it is in the address.
+const SAVED = ["lanes", "markers", "exempt", "autozoom", "theme"];
+$("reset-settings").addEventListener("click", () => {
+  try { for (const name of SAVED) localStorage.removeItem(name); } catch { /* private mode */ }
+  location.reload();
+});
+
 document.addEventListener("themechange", () => strip.retheme());
 
 // One row per lane, name source or kind of licence-exempt use: a checkbox, its name and what it shows.
