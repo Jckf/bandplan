@@ -50,6 +50,28 @@ export const STATUS = {
 
 export const EXEMPT_COLOUR = "#8fd6a4";
 
+// What the licence-exempt lane can show, by purpose: the sections of the
+// regulation (fribruksforskriften) in each group, and whether the group is
+// shown until the visitor chooses otherwise. A section that is not listed
+// here lands in the first group, so a new one is not hidden.
+export const EXEMPT_GROUPS = [
+  { key: "radio", label: "Samband", what: "walkie-talkie og tale: PMR446, privatradio, jaktradio, babycall og snorløse telefoner",
+    sections: ["§ 6", "§ 40", "§ 41", "§ 42"], shown: true },
+  { key: "data", label: "Nettverk og data", what: "trådløse nettverk, kortdistanseutstyr (SRD), måleravlesning og dataforbindelser",
+    sections: ["§ 5", "§ 7", "§ 8", "§ 11", "§ 12"], shown: true },
+  { key: "audio", label: "Lyd og bilde", what: "små FM-sendere, trådløse mikrofoner og lydutstyr, hjelpeutstyr for hørselshemmede og videolinker",
+    sections: ["§ 10", "§ 14", "§ 15", "§ 16", "§ 17"], shown: true },
+  { key: "control", label: "Fjernstyring, alarm og sporing", what: "fjernstyring, alarmer, peileutstyr, radiobrikker (RFID) og differensiell GPS",
+    sections: ["§ 9", "§ 21", "§ 22", "§ 24", "§ 30", "§ 36"], shown: true },
+  { key: "radar", label: "Radar, måling og transport", what: "radar og målere for nivå, bevegelse og fart, ultrabredbånd (UWB), og utstyr i kjøretøy, på vei og på jernbane",
+    sections: ["§ 13", "§ 23", "§ 25", "§ 25a", "§ 26", "§ 31", "§ 31a", "§ 31b", "§ 31c", "§ 31d", "§ 32", "§ 34a", "§ 34b", "§ 35", "§ 35a", "§ 46"], shown: false },
+  { key: "seaair", label: "Sjø, luft og satellitt", what: "radar og nødutstyr på fartøy, mobilnett om bord i skip og fly, og satellitterminaler",
+    sections: ["§ 27", "§ 28", "§ 29", "§ 29a", "§ 37", "§ 37a", "§ 38", "§ 39", "§ 43", "§ 43a", "§ 43b", "§ 43c", "§ 44"], shown: true },
+  { key: "body", label: "Induktivt og medisinsk", what: "induktive systemer, medisinske implantater og medisinsk telemetri",
+    sections: ["§ 18", "§ 19", "§ 20"], shown: false },
+];
+export const exemptGroupOf = (section) => (EXEMPT_GROUPS.find((gr) => gr.sections.includes(section)) || EXEMPT_GROUPS[0]).key;
+
 // Screen widths the scripts need to know about. The same widths are in style.css.
 export const NARROW_SCREEN = "(max-width: 860px)";   // one column; band shortcuts above the spectrum
 export const WIDE_SCREEN = "(min-width: 1300px)";    // room for the side panel beside the page

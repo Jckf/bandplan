@@ -1,11 +1,11 @@
 // Checks of the logic that decides what the page says, and of the page itself
 // in a frame. Open tests/index.html from a local web server. The result is also left in window.testResults.
 
-import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn, airportsIn } from "../assets/js/model.js";
+import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, exemptView, mergeIntervals, licencesIn, seaAirIn, airportsIn } from "../assets/js/model.js";
 import { searchNames } from "../assets/js/search.js";
 import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
 import { fmtFreq, fmtRange, fmtChannel, num } from "../assets/js/format.js";
-import { MARKERS, LANES } from "../assets/js/palette.js";
+import { MARKERS, LANES, EXEMPT_GROUPS } from "../assets/js/palette.js";
 
 const results = [];
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -89,6 +89,14 @@ check("3450–3550 MHz says the same of a range", /Nkoms frekvensplan i dette om
 check("433,5 MHz has licence-exempt provisions", exemptIn(433.5 * MHZ).length > 0, true);
 check("145,5 MHz has none", exemptIn(145.5 * MHZ).length, 0);
 check("PMR446", exemptIn(446.1 * MHZ).some((p) => p.limit === "500 mW e.r.p."), true);
+// The kinds of licence-exempt use the lane can show.
+const grouped = EXEMPT_GROUPS.flatMap((gr) => gr.sections);
+check("every licence-exempt section is in one group", [[...new Set(model.exempt.map((p) => p.section))].filter((s) => !grouped.includes(s)), grouped.length], [[], new Set(grouped).size]);
+check("PMR446 is radio for talking", exemptIn(446.1 * MHZ).map((p) => p.group), ["radio"]);
+const shownAt = (mhz, groups) => exemptView(new Set(groups)).spans.filter((s) => s.lo <= mhz * MHZ && mhz * MHZ <= s.hi).flatMap((s) => s.provisions.map((p) => p.title));
+const usual = EXEMPT_GROUPS.filter((gr) => gr.shown).map((gr) => gr.key);
+check("inductive systems are left out until asked for", [shownAt(0.1, usual), shownAt(0.1, ["body"]).includes("Induktive systemer")], [[], true]);
+check("wireless networks are shown from the start", shownAt(2440, usual).includes("Trådløse nettverk"), true);
 
 // Helpers and tables
 check("merge intervals", mergeIntervals([[5, 7], [1, 3], [2, 4]]), [[1, 4], [5, 7]]);
@@ -167,7 +175,11 @@ check("page: light appearance", doc.documentElement.dataset.theme, "light");
 if (theme) localStorage.setItem("theme", theme); else localStorage.removeItem("theme");
 
 $("#view-toggle").click();
-check("page: side panel opens with a row per lane and name source", [$("#panel").hidden, doc.querySelectorAll("#lanes input, #markers input").length], [false, LANES.length + MARKERS.length]);
+check("page: side panel opens with a row per lane and name source", [$("#panel").hidden, doc.querySelectorAll("#lanes > label input, #markers input").length], [false, LANES.length + MARKERS.length]);
+check("page: the kinds of licence-exempt use are folded away under their lane", [$("#exempt-groups").open, doc.querySelectorAll("#exempt-groups input").length, $("#exempt-groups").previousElementSibling.querySelector("input").value], [false, EXEMPT_GROUPS.length, "exempt"]);
+$('#exempt-groups input[value="body"]').click();
+check("page: a choice there is not taken for a lane", [win.localStorage.getItem("exempt").includes("body"), (win.localStorage.getItem("lanes") || "").includes("body")], [true, false]);
+$('#exempt-groups input[value="body"]').click();
 check("page: zooming to a selected range is on until switched off", $("#auto-zoom").checked, true);
 doc.dispatchEvent(new win.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
 check("page: Escape closes the side panel", [$("#panel").hidden, $("main").inert], [true, false]);

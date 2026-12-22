@@ -13,8 +13,8 @@ const LOG_MAX = Math.log10(MAX_HZ);
 const MIN_SPAN = 2e-5;
 
 /**
- * ui: { sel, range, licence, dragMode, lanes, markers } owned by the caller. lanes and markers are Sets
- * of the keys of the lanes and the rows of band names to show.
+ * ui: { sel, range, licence, dragMode, lanes, markers, exempt } owned by the caller. lanes, markers and
+ * exempt are Sets of the keys of the lanes, the rows of band names and the kinds of licence-exempt use to show.
  * on: { freq(hz, step), range(lo, hi, bandName?), band(band) } called when the user picks something.
  * step is true when the frequency was moved with the arrow keys.
  */
@@ -154,10 +154,10 @@ export function createStrip(canvas, tip, ui, on) {
       else if (rulesAt(seg).length) lines.push("Krever full lisens");
       else lines.push(...(allocated(seg) ? ["Tildelt amatørtjenesten i frekvenstabellene,", "men forskriften åpner ikke for sending her"] : ["Ikke åpent for radioamatører"]));
     } else if (lane.key === "exempt") {
-      const found = exemptIn(hz);
+      const all = exemptIn(hz), found = all.filter((p) => ui.exempt.has(p.group));
       for (const p of found.slice(0, 4)) lines.push(p.title + (p.limit ? `, ${p.limit}` : ""));
       if (found.length > 4) lines.push(`og ${found.length - 4} til`);
-      if (!found.length) lines.push("Ingen generell tillatelse her");
+      if (!found.length) lines.push(all.length ? "Bare til formål som er skjult i visningen" : "Ingen generell tillatelse her");
     } else if (lane.key === "users") {
       const holders = [...new Set(licencesIn(hz).map((l) => `${l.holder}: ${l.use}`))];
       lines.push(...holders.slice(0, 4));

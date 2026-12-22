@@ -1,5 +1,7 @@
 // The band plan data and questions asked of it. No DOM in here.
 
+import { exemptGroupOf } from "./palette.js";
+
 export const model = {
   segs: [],
   bands: [],        // amateur bands: { name, lower_hz, upper_hz, limited }
@@ -14,9 +16,8 @@ export const model = {
   planSegs: [],     // band plan segments, widest first
   planPoints: [],   // band plan entries on a single frequency
   channels: [],
-  exempt: [],       // licence-exempt provisions that open a band or channels
+  exempt: [],       // licence-exempt provisions that open a band or channels, each with its group
   exemptMasks: [],  // ultra-wideband emission masks, which cover most of the spectrum
-  exemptSpans: [],  // merged bands for drawing: { lo, hi, provisions }
   exemptConditions: [],
   zones: [],        // places where neither regulation applies in part of the spectrum
 };
@@ -69,10 +70,10 @@ export async function load(url) {
   model.airports = data.airports;
   model.aliases = data.search_aliases;
   const le = data.licence_exempt;
-  model.exempt = le.provisions.filter((p) => p.kind !== "mask");
+  model.exempt = le.provisions.filter((p) => p.kind !== "mask").map((p) => ({ ...p, group: exemptGroupOf(p.section) }));
   model.exemptMasks = le.provisions.filter((p) => p.kind === "mask");
   model.exemptConditions = le.section_conditions;
-  model.exemptSpans = exemptSpans(model.exempt);
+  exemptView.for = null;
 
   const rules = new Map(), plan = new Map(), chans = new Map();
   for (const s of data.segments) {
@@ -116,6 +117,18 @@ function exemptSpans(provisions) {
     else spans.push({ lo, hi, provisions: here });
   }
   return spans;
+}
+
+// The provisions of the chosen groups (a Set of keys) and their merged bands
+// for drawing: { provisions, spans: [{ lo, hi, provisions }] }. Kept until the choice changes.
+export function exemptView(groups) {
+  const key = [...groups].sort().join();
+  if (exemptView.for !== key) {
+    const provisions = model.exempt.filter((p) => groups.has(p.group));
+    exemptView.for = key;
+    exemptView.made = { provisions, spans: exemptSpans(provisions) };
+  }
+  return exemptView.made;
 }
 
 export function findSeg(hz) {

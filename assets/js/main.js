@@ -5,7 +5,7 @@ import { num, fmtDate, fmtFreq, fmtRange } from "./format.js";
 import { model, load, parseQuery, segFor, rulesAt, bandAt, bandHash } from "./model.js";
 import { searchNames, hitQuery } from "./search.js";
 import { attachSuggest } from "./suggest.js";
-import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, MARKERS, NARROW_SCREEN, WIDE_SCREEN } from "./palette.js";
+import { SERVICE_GROUPS, PLAN_GROUPS, LANES, EXEMPT_COLOUR, EXEMPT_GROUPS, MARKERS, NARROW_SCREEN, WIDE_SCREEN } from "./palette.js";
 import { createStrip } from "./strip.js";
 import { renderDetail, renderError } from "./detail.js";
 
@@ -34,6 +34,7 @@ const ui = {
   licence: "full",
   lanes: savedKeys("lanes", LANES, DEFAULT_LANES),           // which lanes the spectrum shows
   markers: savedKeys("markers", MARKERS, DEFAULT_MARKERS),   // and which rows of band names
+  exempt: savedKeys("exempt", EXEMPT_GROUPS, EXEMPT_GROUPS.filter((gr) => gr.shown).map((gr) => gr.key)),   // and which kinds of licence-exempt use
   dragMode: window.matchMedia("(pointer: coarse)").matches ? "pan" : "select",
   autoZoom: savedFlag("autozoom", true),   // zoom to a range or band selected in the spectrum
 };
@@ -166,7 +167,7 @@ function renderLegend() {
       <li><i class="bar thin"></i>Flyplassfrekvens, vises når du zoomer inn</li>
     </ul>
     <h3>Fribruk</h3>
-    <ul class="signs"><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse</li></ul>`;
+    <ul class="signs"><li>${sw(EXEMPT_COLOUR)}Uten egen tillatelse, i kategoriene du har valgt under laget</li></ul>`;
 }
 
 function renderSources() {
@@ -240,12 +241,13 @@ $("auto-zoom").addEventListener("change", (e) => {
 
 document.addEventListener("themechange", () => strip.retheme());
 
-// One row per lane or name source: a checkbox, its name and what it shows.
+// One row per lane, name source or kind of licence-exempt use: a checkbox, its name and what it shows.
 // The choice is remembered under storageKey.
 function renderPicker(box, items, chosen, storageKey) {
   box.insertAdjacentHTML("beforeend", items.map((it) =>
     `<label><input type="checkbox" value="${it.key}"${chosen.has(it.key) ? " checked" : ""}><b>${it.label}</b><span>${it.what}</span></label>`).join(""));
   box.addEventListener("change", (e) => {
+    if (e.target.closest(".pick, .subpick") !== box) return;   // a choice in a list folded into this one
     if (e.target.checked) chosen.add(e.target.value); else chosen.delete(e.target.value);
     try { localStorage.setItem(storageKey, [...chosen].join(",")); } catch { /* private mode */ }
     strip.relayout();
@@ -317,6 +319,10 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("pane
 
 renderPicker($("lanes"), LANES, ui.lanes, "lanes");
 renderPicker($("markers"), MARKERS, ui.markers, "markers");
+// What the licence-exempt lane shows is chosen under that lane, in a list that is folded away until asked for.
+$("lanes").querySelector('input[value="exempt"]').closest("label").insertAdjacentHTML("afterend",
+  '<details class="subpick" id="exempt-groups"><summary>Kategorier</summary></details>');
+renderPicker($("exempt-groups"), EXEMPT_GROUPS, ui.exempt, "exempt");
 renderLegend();
 renderDetail(ui, $("verdict"), $("detail"), strip.showRange);
 load("data/bandplan.json").then(() => {

@@ -283,6 +283,16 @@ button, input { font: inherit; color: inherit; }
 .pick b { color: var(--dial-text); font-weight: 600; }
 .pick span { font-size: 0.875rem; }
 
+/* A list of choices that belongs to the row above it, folded away until asked for. */
+.subpick { clear: both; margin: 0 0 0.35rem 1.75rem; }
+.subpick summary { padding: 0.2rem 0; cursor: pointer; color: var(--dial-text); font-size: 0.875rem; font-weight: 600; list-style: none; }
+.subpick summary::-webkit-details-marker { display: none; }
+
+/* Its own arrow, so the row starts exactly where the text above it does. */
+.subpick summary::before { content: ""; display: inline-block; margin-right: 0.45rem; border: solid transparent; border-width: 0.3em 0 0.3em 0.45em; border-left-color: currentcolor; }
+.subpick[open] summary::before { transform: rotate(90deg); }
+.subpick summary:focus-visible { outline: 3px solid var(--needle); outline-offset: 2px; }
+
 /* On wide screens the page makes room for the panel, so it covers nothing. */
 @media (min-width: 1300px) {
   body.panel-open { margin-right: 24rem; }

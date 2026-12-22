@@ -1,7 +1,7 @@
 // Draws the spectrum: the rows of band names, the lanes, the scale and the selection.
 
 import { clamp, num, fmtFreq, fmtRange, fmtSize, freqUnit } from "./format.js";
-import { model, activeRules, today, licenceActive } from "./model.js";
+import { model, activeRules, today, licenceActive, exemptView } from "./model.js";
 import { SERVICE_GROUPS, PLAN_GROUPS, STATUS, EXEMPT_COLOUR, BAND_PRIORITY, cssVar } from "./palette.js";
 
 export const LANE_GAP = 6;
@@ -20,7 +20,7 @@ const alpha = (hex, a) => `rgba(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i +
 
 /**
  * v: the shared view state made by createStrip (size, visible range, layout, hover).
- * ui: { sel, range, licence } owned by the page.
+ * ui: { sel, range, licence, exempt } owned by the page.
  */
 export function createRenderer(canvas, v, ui) {
   const ctx = canvas.getContext("2d");
@@ -255,8 +255,10 @@ export function createRenderer(canvas, v, ui) {
     }
   }
 
+  // Licence-exempt use, for the purposes chosen in ui.exempt.
   function drawExempt(y, h) {
-    for (const span of model.exemptSpans) {
+    const { provisions, spans } = exemptView(ui.exempt);
+    for (const span of spans) {
       const x0 = v.xOf(span.lo), x1 = v.xOf(span.hi);
       if (x1 < 0 || x0 > v.W) continue;
       const inset = x1 - x0 > 3 ? 0.5 : 0;
@@ -269,7 +271,7 @@ export function createRenderer(canvas, v, ui) {
       label(limit ? `${text}, ${limit}` : text, x0, x1, y, h) || label(limit || `${span.provisions.length} formål`, x0, x1, y, h);
     }
     g.fillStyle = EXEMPT_COLOUR;
-    for (const p of model.exempt) {
+    for (const p of provisions) {
       if (p.requires_registration) continue;
       for (const c of p.channels) {
         const x = v.xOf(c);
