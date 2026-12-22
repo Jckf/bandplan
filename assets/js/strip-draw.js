@@ -179,7 +179,6 @@ export function createRenderer(canvas, v, ui) {
   // Who uses the frequencies. Upper half: the holders of licences in Nkom's
   // list. Lower half: bands for sea and air, with lines at the frequencies
   // named for distress, safety and navigation.
-  const SEA_AIR = { maritime: "maritime", aviation: "aeronautical" };
   function drawUsers(y, h) {
     const half = Math.floor(h / 2), day = today();
     const row = (items, top, height, colourOf, textOf) => {
@@ -192,7 +191,7 @@ export function createRenderer(canvas, v, ui) {
       }
     };
     row(model.licences.filter((l) => l.expires >= day), y, half - 1, (l) => SERVICE_GROUPS[l.group][1], (l) => l.holder);
-    row(model.seaAir.bands, y + half, h - half, (b) => SERVICE_GROUPS[SEA_AIR[b.kind]][1], (b) => b.use);
+    row(model.seaAir.bands, y + half, h - half, (b) => SERVICE_GROUPS[b.kind][1], (b) => b.use);
     // Airport frequencies, as thin lines once the view is narrow enough to tell them apart.
     if (v.b - v.a < 0.25) {
       g.fillStyle = alpha(colour.ink, 0.8);

@@ -229,7 +229,7 @@ export function searchNames(text, day = today()) {
   const squashed = words.join("");
   if (squashed.length < 2) return { groups: [], notes: [] };
   const aliases = model.aliases.filter((a) => words.length === 1 && a.words.includes(words[0]));
-  const alias = (l) => aliases.some((a) => l.holder.includes(a.holder));
+  const alias = (l) => aliases.some((a) => l.holder_filed.includes(a.holder) && (!a.use || a.use === l.use));
   const bandName = (lo) => { const b = bandAt(lo); return b ? `${b.name}-båndet` : ""; };
   // A band plan part matches on a line of its usage, else on its mode or kind.
   const planHit = (p) => {

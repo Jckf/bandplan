@@ -12,10 +12,10 @@
   {"kind": "maritime", "khz": [4210, 6314, 8416.5, 12579, 16806.5, 19680.5, 22376, 26100.5], "label": "Maritim sikkerhetsinformasjon (MSI)", "footnote": "5.132"},
   {"kind": "maritime", "khz": [156525], "label": "Maritim VHF kanal 70: nød, sikkerhet og anrop med DSC", "footnote": "5.226"},
   {"kind": "maritime", "khz": [156800], "label": "Maritim VHF kanal 16: nød, sikkerhet og anrop", "footnote": "5.226"},
-  {"kind": "aviation", "khz": [3023, 5680], "label": "Søk og redning, fly og skip", "footnote": "5.115"},
-  {"kind": "aviation", "khz": [75000], "label": "Merkefyr for innflyging", "footnote": "5.180"},
-  {"kind": "aviation", "khz": [121500], "label": "Nødfrekvens for luftfart", "footnote": "5.200"},
-  {"kind": "aviation", "khz": [123100], "label": "Hjelpefrekvens for søk og redning", "footnote": "5.200"},
-  {"kind": "aviation", "khz": [243000], "label": "Redningsutstyr og overlevelsesfartøy", "footnote": "5.256"}
+  {"kind": "aeronautical", "khz": [3023, 5680], "label": "Søk og redning, fly og skip", "footnote": "5.115"},
+  {"kind": "aeronautical", "khz": [75000], "label": "Merkefyr for innflyging", "footnote": "5.180"},
+  {"kind": "aeronautical", "khz": [121500], "label": "Nødfrekvens for luftfart", "footnote": "5.200"},
+  {"kind": "aeronautical", "khz": [123100], "label": "Hjelpefrekvens for søk og redning", "footnote": "5.200"},
+  {"kind": "aeronautical", "khz": [243000], "label": "Redningsutstyr og overlevelsesfartøy", "footnote": "5.256"}
  ]
 }

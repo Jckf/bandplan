@@ -253,16 +253,46 @@ SEA_AIR_USES = {
     "EPIRBs": ("Nødpeilesendere for sjø og luft", "maritime"), "Maritime radar": ("Skipsradar", "maritime"),
     "Beacons (maritime)": ("Radiofyr for sjøfart", "maritime"),
     "On-board communications": ("Samband om bord på skip", "maritime"),
-    "Aeronautical communications": ("Flyradio", "aviation"),
-    "Aeronautical navigation": ("Flynavigasjon", "aviation"),
-    "Beacons (aeronautical)": ("Radiofyr for luftfart (NDB)", "aviation"),
-    "ILS": ("Instrumentlandingssystem (ILS)", "aviation"), "VOR": ("VOR-fyr", "aviation"),
-    "GBAS": ("Bakkebasert satellittstøtte for landing (GBAS)", "aviation"),
-    "MLS": ("Mikrobølgelandingssystem (MLS)", "aviation"),
-    "Altimeters": ("Radiohøydemålere", "aviation"),
-    "Aeronautical telemetry": ("Telemetri for luftfart", "aviation"),
-    "Airborne doppler navigation aids": ("Dopplernavigasjon i fly", "aviation"),
+    "Aeronautical communications": ("Luftfartskommunikasjon", "aeronautical"),
+    "Aeronautical navigation": ("Flynavigasjon", "aeronautical"),
+    "Beacons (aeronautical)": ("Radiofyr for luftfart (NDB)", "aeronautical"),
+    "ILS": ("Instrumentlandingssystem (ILS)", "aeronautical"), "VOR": ("VOR-fyr", "aeronautical"),
+    "GBAS": ("Bakkebasert satellittstøtte for landing (GBAS)", "aeronautical"),
+    "MLS": ("Mikrobølgelandingssystem (MLS)", "aeronautical"),
+    "Altimeters": ("Radiohøydemålere", "aeronautical"),
+    "Aeronautical telemetry": ("Telemetri for luftfart", "aeronautical"),
+    "Airborne doppler navigation aids": ("Dopplernavigasjon i fly", "aeronautical"),
 }
+
+
+# Nkom files most holders in capitals. These parts of a name keep them, the
+# small words lose theirs, and the names below are written the way the holder does.
+HOLDER_UPPER = {"AS", "ASA", "SF", "HF", "KF", "SA", "TV", "LKAB", "NEP", "TC", "KSU", "NORCE", "(DSB)"}
+HOLDER_SMALL = {"OG", "FOR", "I", "AV"}
+HOLDER_NAMES = {
+    "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+    "NORSK RIKSKRINGKASTING AS": "Norsk rikskringkasting AS",
+    "BANE NOR SF": "Bane NOR SF",
+    "STATENS VEGVESEN": "Statens vegvesen",
+    "OSLO KOMMUNE VANN- OG AVLØPSETATEN": "Oslo kommune, Vann- og avløpsetaten",
+    "GLOBALCONNECT AS": "GlobalConnect AS",
+    "CARGONET AS": "CargoNet AS",
+}
+
+
+def holder_name(filed):
+    """A holder's name for reading. Names not filed in capitals are kept."""
+    if filed in HOLDER_NAMES:
+        return HOLDER_NAMES[filed]
+    if filed != filed.upper():
+        return filed
+    def word(w):
+        if w in HOLDER_UPPER:
+            return w
+        if w in HOLDER_SMALL:
+            return w.lower()
+        return "-".join(part.capitalize() for part in w.split("-"))
+    return " ".join(word(w) for w in filed.split(" "))
 
 
 def licence_spans(licences):
@@ -276,7 +306,8 @@ def licence_spans(licences):
             lo, hi = e[key]
             if not 0 < lo < hi:
                 raise SystemExit(f"licence {e['licence']} of {e['holder']}: bad range {lo}-{hi}")
-            out.append({"lower_hz": lo, "upper_hz": hi, "holder": e["holder"], "use": use, "group": group,
+            out.append({"lower_hz": lo, "upper_hz": hi, "holder": holder_name(e["holder"]), "holder_filed": e["holder"],
+                        "use": use, "group": group,
                         "direction": direction, "national": e["national"], "area": e["area"],
                         "expires": e["expires"], "comment": e["comment"]})
     return sorted(out, key=lambda x: (x["lower_hz"], x["upper_hz"], x["holder"]))

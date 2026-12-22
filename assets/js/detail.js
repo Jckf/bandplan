@@ -140,6 +140,8 @@ function exemptBlock(lo, hi = lo) {
 // Who holds licences here in Nkom's list, and what sea and air use the
 // frequencies for. Open when the list is short.
 const DIRECTION = { up: " (opplink)", down: " (nedlink)" };
+// Nkom lists a date far ahead where a licence has no end.
+const until = (l) => (l.expires >= "2090" ? "uten sluttdato" : `til ${fmtDate(l.expires)}`);
 function usersBlock(lo, hi = lo) {
   const licences = licencesIn(lo, hi).sort((p, q) => p.lower_hz - q.lower_hz || p.holder.localeCompare(q.holder, "nb"));
   const { bands, points } = seaAirIn(lo, hi);
@@ -153,7 +155,7 @@ function usersBlock(lo, hi = lo) {
   const byHolder = new Map();
   for (const l of licences) byHolder.set(l.holder, [...(byHolder.get(l.holder) || []), l]);
   const holders = [...byHolder].map(([holder, list]) => `<li><b>${esc(holder)}</b><ul class="plain">${list.map((l) =>
-    `<li>${fmtRange(l.lower_hz, l.upper_hz)}${DIRECTION[l.direction] || ""}: ${esc(l.use)}, ${esc(where(l))}, til ${fmtDate(l.expires)}</li>`).join("")}</ul></li>`).join("");
+    `<li>${fmtRange(l.lower_hz, l.upper_hz)}${DIRECTION[l.direction] || ""}: ${esc(l.use)}, ${esc(where(l))}, ${until(l)}</li>`).join("")}</ul></li>`).join("");
   const sea = [
     ...points.map((p) => `<li><b>${fmtFreq(p.hz)}</b>: ${esc(p.use)} <span class="ref">ITU ${esc(p.footnote)}</span></li>`),
     ...bands.map((b) => `<li>${fmtRange(b.lower_hz, b.upper_hz)}: ${esc(b.use)}</li>`),

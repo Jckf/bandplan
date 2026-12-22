@@ -133,20 +133,22 @@ def check_generated():
         where = f"licence of {l['holder']} at {l['lower_hz']}"
         check_range(where, l["lower_hz"], l["upper_hz"])
         check(l["holder"] and l["use"] and len(l["expires"]) == 10, f"{where}: incomplete")
+        check(l["holder"].lower().replace(",", "") == l["holder_filed"].lower(), f"{where}: the name for reading is not the name as filed")
         check(l["direction"] in (None, "up", "down"), f"{where}: direction {l['direction']!r}")
     # Nødnett and the railway's GSM-R are long-standing licences; if they vanish the source has changed shape.
-    held = {(l["holder"], l["lower_hz"], l["upper_hz"], l["direction"]) for l in licences}
+    held = {(l["holder_filed"], l["lower_hz"], l["upper_hz"], l["direction"]) for l in licences}
     check(any(h[1:] == (380_000_000, 385_000_000, "up") and "DSB" in h[0] for h in held), "licences: Nødnett 380–385 MHz is missing")
     check(any(h[1:] == (921_000_000, 925_000_000, "down") and "BANE NOR" in h[0] for h in held), "licences: GSM-R 921–925 MHz is missing")
     for b in sea["bands"]:
         check_range(f"sea and air band {b['use']}", b["lower_hz"], b["upper_hz"])
-        check(b["kind"] in ("maritime", "aviation"), f"sea and air band {b['use']}: kind {b['kind']!r}")
+        check(b["kind"] in ("maritime", "aeronautical"), f"sea and air band {b['use']}: kind {b['kind']!r}")
     points = {p["hz"]: p for p in sea["frequencies"]}
-    for hz, kind in ((156_800_000, "maritime"), (121_500_000, "aviation"), (2_182_000, "maritime"), (518_000, "maritime")):
+    for hz, kind in ((156_800_000, "maritime"), (121_500_000, "aeronautical"), (2_182_000, "maritime"), (518_000, "maritime")):
         check(hz in points and points[hz]["kind"] == kind, f"sea and air: {hz} Hz is missing")
     for alias in plan["search_aliases"]:
         check(alias["words"] and all(w == w.lower().strip() and " " not in w for w in alias["words"]), f"alias {alias['words']}: words must be single and lower case")
-        check(alias["says"] and any(alias["holder"] in l["holder"] for l in licences), f"alias {alias['words']}: no licence holder contains {alias['holder']!r}")
+        check(alias["says"] and any(alias["holder"] in l["holder_filed"] and alias.get("use", l["use"]) == l["use"] for l in licences),
+              f"alias {alias['words']}: no licence of a holder containing {alias['holder']!r} for that use")
     fields = plan["airports"]
     check(len({a["icao"] for a in fields}) >= 40, "airports: fewer than 40 airports have frequencies")
     for a in fields:

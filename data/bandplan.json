@@ -45486,7 +45486,8 @@
   {
    "lower_hz": 138037500,
    "upper_hz": 138062500,
-   "holder": "LAST MILE AS",
+   "holder": "Last Mile AS",
+   "holder_filed": "LAST MILE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -45498,7 +45499,8 @@
   {
    "lower_hz": 138612500,
    "upper_hz": 138637500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45510,7 +45512,8 @@
   {
    "lower_hz": 138687500,
    "upper_hz": 138712500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45522,7 +45525,8 @@
   {
    "lower_hz": 138737500,
    "upper_hz": 138762500,
-   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "holder": "Norges Jeger- og Fiskerforbund",
+   "holder_filed": "NORGES JEGER- OG FISKERFORBUND",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -45534,7 +45538,8 @@
   {
    "lower_hz": 138837500,
    "upper_hz": 138862500,
-   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "holder": "Norges Jeger- og Fiskerforbund",
+   "holder_filed": "NORGES JEGER- OG FISKERFORBUND",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -45546,7 +45551,8 @@
   {
    "lower_hz": 138912500,
    "upper_hz": 138937500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45558,7 +45564,8 @@
   {
    "lower_hz": 138962500,
    "upper_hz": 138987500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45570,7 +45577,8 @@
   {
    "lower_hz": 138987500,
    "upper_hz": 139012500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45582,7 +45590,8 @@
   {
    "lower_hz": 139012500,
    "upper_hz": 139037500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45594,7 +45603,8 @@
   {
    "lower_hz": 139037500,
    "upper_hz": 139062500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45606,7 +45616,8 @@
   {
    "lower_hz": 139062500,
    "upper_hz": 139087500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45618,7 +45629,8 @@
   {
    "lower_hz": 139112500,
    "upper_hz": 139137500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45630,7 +45642,8 @@
   {
    "lower_hz": 139162500,
    "upper_hz": 139187500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45642,7 +45655,8 @@
   {
    "lower_hz": 139187500,
    "upper_hz": 139212500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45654,7 +45668,8 @@
   {
    "lower_hz": 139212500,
    "upper_hz": 139237500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45666,7 +45681,8 @@
   {
    "lower_hz": 139237500,
    "upper_hz": 139262500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45678,7 +45694,8 @@
   {
    "lower_hz": 139262500,
    "upper_hz": 139287500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45690,7 +45707,8 @@
   {
    "lower_hz": 139287500,
    "upper_hz": 139312500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45702,7 +45720,8 @@
   {
    "lower_hz": 139312500,
    "upper_hz": 139337500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45714,7 +45733,8 @@
   {
    "lower_hz": 139337500,
    "upper_hz": 139362500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45726,7 +45746,8 @@
   {
    "lower_hz": 139362500,
    "upper_hz": 139387500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -45738,7 +45759,8 @@
   {
    "lower_hz": 139387500,
    "upper_hz": 139412500,
-   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "holder": "Norges Jeger- og Fiskerforbund",
+   "holder_filed": "NORGES JEGER- OG FISKERFORBUND",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -45750,7 +45772,8 @@
   {
    "lower_hz": 142537500,
    "upper_hz": 142562500,
-   "holder": "LAST MILE AS",
+   "holder": "Last Mile AS",
+   "holder_filed": "LAST MILE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -45762,7 +45785,8 @@
   {
    "lower_hz": 143112500,
    "upper_hz": 143137500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45774,7 +45798,8 @@
   {
    "lower_hz": 143187500,
    "upper_hz": 143212500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45786,7 +45811,8 @@
   {
    "lower_hz": 143237500,
    "upper_hz": 143262500,
-   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "holder": "Norges Jeger- og Fiskerforbund",
+   "holder_filed": "NORGES JEGER- OG FISKERFORBUND",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -45798,7 +45824,8 @@
   {
    "lower_hz": 143337500,
    "upper_hz": 143362500,
-   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "holder": "Norges Jeger- og Fiskerforbund",
+   "holder_filed": "NORGES JEGER- OG FISKERFORBUND",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -45810,7 +45837,8 @@
   {
    "lower_hz": 143412500,
    "upper_hz": 143437500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45822,7 +45850,8 @@
   {
    "lower_hz": 143462500,
    "upper_hz": 143487500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45834,7 +45863,8 @@
   {
    "lower_hz": 143487500,
    "upper_hz": 143512500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45846,7 +45876,8 @@
   {
    "lower_hz": 143512500,
    "upper_hz": 143537500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45858,7 +45889,8 @@
   {
    "lower_hz": 143537500,
    "upper_hz": 143562500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45870,7 +45902,8 @@
   {
    "lower_hz": 143562500,
    "upper_hz": 143587500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45882,7 +45915,8 @@
   {
    "lower_hz": 143612500,
    "upper_hz": 143637500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45894,7 +45928,8 @@
   {
    "lower_hz": 143662500,
    "upper_hz": 143687500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45906,7 +45941,8 @@
   {
    "lower_hz": 143687500,
    "upper_hz": 143712500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45918,7 +45954,8 @@
   {
    "lower_hz": 143712500,
    "upper_hz": 143737500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45930,7 +45967,8 @@
   {
    "lower_hz": 143737500,
    "upper_hz": 143762500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45942,7 +45980,8 @@
   {
    "lower_hz": 143762500,
    "upper_hz": 143787500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45954,7 +45993,8 @@
   {
    "lower_hz": 143787500,
    "upper_hz": 143812500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45966,7 +46006,8 @@
   {
    "lower_hz": 143812500,
    "upper_hz": 143837500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45978,7 +46019,8 @@
   {
    "lower_hz": 143837500,
    "upper_hz": 143862500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -45990,7 +46032,8 @@
   {
    "lower_hz": 143862500,
    "upper_hz": 143887500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46002,7 +46045,8 @@
   {
    "lower_hz": 143887500,
    "upper_hz": 143912500,
-   "holder": "NORGES JEGER- OG FISKERFORBUND",
+   "holder": "Norges Jeger- og Fiskerforbund",
+   "holder_filed": "NORGES JEGER- OG FISKERFORBUND",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46014,7 +46058,8 @@
   {
    "lower_hz": 146487500,
    "upper_hz": 146512500,
-   "holder": "NORTROLL AS",
+   "holder": "Nortroll AS",
+   "holder_filed": "NORTROLL AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46026,7 +46071,8 @@
   {
    "lower_hz": 150987500,
    "upper_hz": 151012500,
-   "holder": "NORTROLL AS",
+   "holder": "Nortroll AS",
+   "holder_filed": "NORTROLL AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46038,7 +46084,8 @@
   {
    "lower_hz": 154712500,
    "upper_hz": 154737500,
-   "holder": "RUTER AS",
+   "holder": "Ruter AS",
+   "holder_filed": "RUTER AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46050,7 +46097,8 @@
   {
    "lower_hz": 155887500,
    "upper_hz": 155912500,
-   "holder": "MARITIME ROBOTICS AS",
+   "holder": "Maritime Robotics AS",
+   "holder_filed": "MARITIME ROBOTICS AS",
    "use": "Telemetri og fjernstyring",
    "group": "other",
    "direction": null,
@@ -46062,7 +46110,8 @@
   {
    "lower_hz": 157437500,
    "upper_hz": 157537500,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46074,7 +46123,8 @@
   {
    "lower_hz": 157762500,
    "upper_hz": 157787500,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46086,7 +46136,8 @@
   {
    "lower_hz": 157787500,
    "upper_hz": 157837500,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46098,7 +46149,8 @@
   {
    "lower_hz": 157887500,
    "upper_hz": 157987500,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46110,7 +46162,8 @@
   {
    "lower_hz": 158637500,
    "upper_hz": 158662500,
-   "holder": "STATNETT SF",
+   "holder": "Statnett SF",
+   "holder_filed": "STATNETT SF",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46122,7 +46175,8 @@
   {
    "lower_hz": 159793750,
    "upper_hz": 159881250,
-   "holder": "MOWI ASA",
+   "holder": "Mowi ASA",
+   "holder_filed": "MOWI ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46134,7 +46188,8 @@
   {
    "lower_hz": 159937500,
    "upper_hz": 159950000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46146,7 +46201,8 @@
   {
    "lower_hz": 159950000,
    "upper_hz": 159962500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46158,7 +46214,8 @@
   {
    "lower_hz": 159962500,
    "upper_hz": 159975000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46170,7 +46227,8 @@
   {
    "lower_hz": 159975000,
    "upper_hz": 159987500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46182,7 +46240,8 @@
   {
    "lower_hz": 159987500,
    "upper_hz": 160000000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46194,7 +46253,8 @@
   {
    "lower_hz": 160000000,
    "upper_hz": 160012500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46206,7 +46266,8 @@
   {
    "lower_hz": 160012500,
    "upper_hz": 160025000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46218,7 +46279,8 @@
   {
    "lower_hz": 160025000,
    "upper_hz": 160037500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46230,7 +46292,8 @@
   {
    "lower_hz": 160537500,
    "upper_hz": 160562500,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46242,7 +46305,8 @@
   {
    "lower_hz": 161237500,
    "upper_hz": 161262500,
-   "holder": "STATNETT SF",
+   "holder": "Statnett SF",
+   "holder_filed": "STATNETT SF",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46254,7 +46318,8 @@
   {
    "lower_hz": 161287500,
    "upper_hz": 161312500,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46266,7 +46331,8 @@
   {
    "lower_hz": 161337500,
    "upper_hz": 161362500,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46278,7 +46344,8 @@
   {
    "lower_hz": 161437500,
    "upper_hz": 161462500,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -46290,7 +46357,8 @@
   {
    "lower_hz": 161962500,
    "upper_hz": 161987500,
-   "holder": "KYSTVERKET",
+   "holder": "Kystverket",
+   "holder_filed": "KYSTVERKET",
    "use": "AIS, automatisk identifikasjon av skip",
    "group": "maritime",
    "direction": null,
@@ -46302,7 +46370,8 @@
   {
    "lower_hz": 162012500,
    "upper_hz": 162037500,
-   "holder": "KYSTVERKET",
+   "holder": "Kystverket",
+   "holder_filed": "KYSTVERKET",
    "use": "AIS, automatisk identifikasjon av skip",
    "group": "maritime",
    "direction": null,
@@ -46314,7 +46383,8 @@
   {
    "lower_hz": 162037500,
    "upper_hz": 162137500,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46326,7 +46396,8 @@
   {
    "lower_hz": 162162500,
    "upper_hz": 162187500,
-   "holder": "MESTA AS",
+   "holder": "Mesta AS",
+   "holder_filed": "MESTA AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46338,7 +46409,8 @@
   {
    "lower_hz": 162212500,
    "upper_hz": 162237500,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46350,7 +46422,8 @@
   {
    "lower_hz": 162262500,
    "upper_hz": 162287500,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46362,7 +46435,8 @@
   {
    "lower_hz": 162312500,
    "upper_hz": 162337500,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46374,7 +46448,8 @@
   {
    "lower_hz": 162387500,
    "upper_hz": 162437500,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46386,7 +46461,8 @@
   {
    "lower_hz": 166637500,
    "upper_hz": 166662500,
-   "holder": "STATNETT SF",
+   "holder": "Statnett SF",
+   "holder_filed": "STATNETT SF",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46398,7 +46474,8 @@
   {
    "lower_hz": 167793750,
    "upper_hz": 167881250,
-   "holder": "MOWI ASA",
+   "holder": "Mowi ASA",
+   "holder_filed": "MOWI ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46410,7 +46487,8 @@
   {
    "lower_hz": 167937500,
    "upper_hz": 167950000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46422,7 +46500,8 @@
   {
    "lower_hz": 167950000,
    "upper_hz": 167962500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46434,7 +46513,8 @@
   {
    "lower_hz": 167962500,
    "upper_hz": 167975000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46446,7 +46526,8 @@
   {
    "lower_hz": 167975000,
    "upper_hz": 167987500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46458,7 +46539,8 @@
   {
    "lower_hz": 167987500,
    "upper_hz": 168000000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46470,7 +46552,8 @@
   {
    "lower_hz": 168000000,
    "upper_hz": 168012500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46482,7 +46565,8 @@
   {
    "lower_hz": 168012500,
    "upper_hz": 168025000,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46494,7 +46578,8 @@
   {
    "lower_hz": 168025000,
    "upper_hz": 168037500,
-   "holder": "LERØY MIDT AS",
+   "holder": "Lerøy Midt AS",
+   "holder_filed": "LERØY MIDT AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46506,7 +46591,8 @@
   {
    "lower_hz": 168537500,
    "upper_hz": 168562500,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46518,7 +46604,8 @@
   {
    "lower_hz": 168762500,
    "upper_hz": 168787500,
-   "holder": "VEIDEKKE ENTREPRENØR AS",
+   "holder": "Veidekke Entreprenør AS",
+   "holder_filed": "VEIDEKKE ENTREPRENØR AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46530,7 +46617,8 @@
   {
    "lower_hz": 168812500,
    "upper_hz": 168837500,
-   "holder": "VEIDEKKE ENTREPRENØR AS",
+   "holder": "Veidekke Entreprenør AS",
+   "holder_filed": "VEIDEKKE ENTREPRENØR AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -46542,7 +46630,8 @@
   {
    "lower_hz": 169237500,
    "upper_hz": 169262500,
-   "holder": "STATNETT SF",
+   "holder": "Statnett SF",
+   "holder_filed": "STATNETT SF",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46554,7 +46643,8 @@
   {
    "lower_hz": 169437500,
    "upper_hz": 169462500,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -46566,7 +46656,8 @@
   {
    "lower_hz": 174160000,
    "upper_hz": 175696000,
-   "holder": "ROMSDALS BUDSTIKKE AS",
+   "holder": "Romsdals Budstikke AS",
+   "holder_filed": "ROMSDALS BUDSTIKKE AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46578,7 +46669,8 @@
   {
    "lower_hz": 182880000,
    "upper_hz": 184416000,
-   "holder": "HELGELANDSRADIOENE AS",
+   "holder": "Helgelandsradioene AS",
+   "holder_filed": "HELGELANDSRADIOENE AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46590,7 +46682,8 @@
   {
    "lower_hz": 182880000,
    "upper_hz": 184416000,
-   "holder": "RADIO BØ SA",
+   "holder": "Radio Bø SA",
+   "holder_filed": "RADIO BØ SA",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46602,7 +46695,8 @@
   {
    "lower_hz": 182880000,
    "upper_hz": 184416000,
-   "holder": "SAMKRING AS",
+   "holder": "Samkring AS",
+   "holder_filed": "SAMKRING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46614,7 +46708,8 @@
   {
    "lower_hz": 184592000,
    "upper_hz": 186128000,
-   "holder": "RADIO 3 BODØ AS",
+   "holder": "Radio 3 Bodø AS",
+   "holder_filed": "RADIO 3 BODØ AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46626,7 +46721,8 @@
   {
    "lower_hz": 188160000,
    "upper_hz": 189696000,
-   "holder": "HAUGALAND KRAFT FIBER AS",
+   "holder": "Haugaland Kraft Fiber AS",
+   "holder_filed": "HAUGALAND KRAFT FIBER AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46638,7 +46734,8 @@
   {
    "lower_hz": 189872000,
    "upper_hz": 191408000,
-   "holder": "HUTCHINSON AS",
+   "holder": "Hutchinson AS",
+   "holder_filed": "HUTCHINSON AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46650,7 +46747,8 @@
   {
    "lower_hz": 196880000,
    "upper_hz": 198416000,
-   "holder": "NEA RADIO AS",
+   "holder": "Nea Radio AS",
+   "holder_filed": "NEA RADIO AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46662,7 +46760,8 @@
   {
    "lower_hz": 196880000,
    "upper_hz": 198416000,
-   "holder": "P4 RADIO HELE NORGE AS",
+   "holder": "P4 Radio Hele Norge AS",
+   "holder_filed": "P4 RADIO HELE NORGE AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46674,7 +46773,8 @@
   {
    "lower_hz": 209168000,
    "upper_hz": 210704000,
-   "holder": "JÆRRADIOGRUPPEN AS",
+   "holder": "Jærradiogruppen AS",
+   "holder_filed": "JÆRRADIOGRUPPEN AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46686,7 +46786,8 @@
   {
    "lower_hz": 209168000,
    "upper_hz": 210704000,
-   "holder": "LOKALRADIOENE I INNLANDET AS",
+   "holder": "Lokalradioene i Innlandet AS",
+   "holder_filed": "LOKALRADIOENE I INNLANDET AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46698,7 +46799,8 @@
   {
    "lower_hz": 216160000,
    "upper_hz": 217696000,
-   "holder": "A-MEDIA AS",
+   "holder": "A-Media AS",
+   "holder_filed": "A-MEDIA AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46710,7 +46812,8 @@
   {
    "lower_hz": 217872000,
    "upper_hz": 219408000,
-   "holder": "LOKALRADIOENE I INNLANDET AS",
+   "holder": "Lokalradioene i Innlandet AS",
+   "holder_filed": "LOKALRADIOENE I INNLANDET AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46722,7 +46825,8 @@
   {
    "lower_hz": 217872000,
    "upper_hz": 219408000,
-   "holder": "RADIO BØ SA",
+   "holder": "Radio Bø SA",
+   "holder_filed": "RADIO BØ SA",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46734,7 +46838,8 @@
   {
    "lower_hz": 217872000,
    "upper_hz": 219408000,
-   "holder": "RADIO TROMSØ AS",
+   "holder": "Radio Tromsø AS",
+   "holder_filed": "RADIO TROMSØ AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46746,7 +46851,8 @@
   {
    "lower_hz": 217872000,
    "upper_hz": 219408000,
-   "holder": "RADIOLINK TELEMARK AS",
+   "holder": "Radiolink Telemark AS",
+   "holder_filed": "RADIOLINK TELEMARK AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46758,7 +46864,8 @@
   {
    "lower_hz": 219584000,
    "upper_hz": 221120000,
-   "holder": "FJORDINGEN AS",
+   "holder": "Fjordingen AS",
+   "holder_filed": "FJORDINGEN AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46770,7 +46877,8 @@
   {
    "lower_hz": 219584000,
    "upper_hz": 221120000,
-   "holder": "HAUGALAND KRAFT FIBER AS",
+   "holder": "Haugaland Kraft Fiber AS",
+   "holder_filed": "HAUGALAND KRAFT FIBER AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46782,7 +46890,8 @@
   {
    "lower_hz": 219584000,
    "upper_hz": 221120000,
-   "holder": "JÆRRADIOGRUPPEN AS",
+   "holder": "Jærradiogruppen AS",
+   "holder_filed": "JÆRRADIOGRUPPEN AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46794,7 +46903,8 @@
   {
    "lower_hz": 219584000,
    "upper_hz": 221120000,
-   "holder": "NEA RADIO AS",
+   "holder": "Nea Radio AS",
+   "holder_filed": "NEA RADIO AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46806,7 +46916,8 @@
   {
    "lower_hz": 221296000,
    "upper_hz": 222832000,
-   "holder": "A-MEDIA AS",
+   "holder": "A-Media AS",
+   "holder_filed": "A-MEDIA AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46818,7 +46929,8 @@
   {
    "lower_hz": 221296000,
    "upper_hz": 222832000,
-   "holder": "HUTCHINSON AS",
+   "holder": "Hutchinson AS",
+   "holder_filed": "HUTCHINSON AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46830,7 +46942,8 @@
   {
    "lower_hz": 221296000,
    "upper_hz": 222832000,
-   "holder": "JÆRRADIOGRUPPEN AS",
+   "holder": "Jærradiogruppen AS",
+   "holder_filed": "JÆRRADIOGRUPPEN AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46842,7 +46955,8 @@
   {
    "lower_hz": 221296000,
    "upper_hz": 222832000,
-   "holder": "NORDAVIS AS",
+   "holder": "Nordavis AS",
+   "holder_filed": "NORDAVIS AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46854,7 +46968,8 @@
   {
    "lower_hz": 221296000,
    "upper_hz": 222832000,
-   "holder": "RADIO BARDUFOSS AS",
+   "holder": "Radio Bardufoss AS",
+   "holder_filed": "RADIO BARDUFOSS AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46866,7 +46981,8 @@
   {
    "lower_hz": 221296000,
    "upper_hz": 222832000,
-   "holder": "RADIO METRO AS",
+   "holder": "Radio Metro AS",
+   "holder_filed": "RADIO METRO AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46878,7 +46994,8 @@
   {
    "lower_hz": 221296000,
    "upper_hz": 222832000,
-   "holder": "RISSA RADIO SA",
+   "holder": "Rissa Radio SA",
+   "holder_filed": "RISSA RADIO SA",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46890,7 +47007,8 @@
   {
    "lower_hz": 223168000,
    "upper_hz": 224704000,
-   "holder": "A-MEDIA AS",
+   "holder": "A-Media AS",
+   "holder_filed": "A-MEDIA AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46902,7 +47020,8 @@
   {
    "lower_hz": 223168000,
    "upper_hz": 224704000,
-   "holder": "HUTCHINSON AS",
+   "holder": "Hutchinson AS",
+   "holder_filed": "HUTCHINSON AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46914,7 +47033,8 @@
   {
    "lower_hz": 223168000,
    "upper_hz": 224704000,
-   "holder": "MEDIEHUSET KSU 24/7 AS",
+   "holder": "Mediehuset KSU 24/7 AS",
+   "holder_filed": "MEDIEHUSET KSU 24/7 AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46926,7 +47046,8 @@
   {
    "lower_hz": 223168000,
    "upper_hz": 224704000,
-   "holder": "RADIO SUNNHORDLAND AS",
+   "holder": "Radio Sunnhordland AS",
+   "holder_filed": "RADIO SUNNHORDLAND AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46938,7 +47059,8 @@
   {
    "lower_hz": 224880000,
    "upper_hz": 226416000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46950,7 +47072,8 @@
   {
    "lower_hz": 224880000,
    "upper_hz": 226416000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46962,7 +47085,8 @@
   {
    "lower_hz": 224880000,
    "upper_hz": 226416000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46974,7 +47098,8 @@
   {
    "lower_hz": 226592000,
    "upper_hz": 228128000,
-   "holder": "GRØNN KRINGKASTING AS",
+   "holder": "Grønn Kringkasting AS",
+   "holder_filed": "GRØNN KRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46986,7 +47111,8 @@
   {
    "lower_hz": 226592000,
    "upper_hz": 228128000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -46998,7 +47124,8 @@
   {
    "lower_hz": 226592000,
    "upper_hz": 228128000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47010,7 +47137,8 @@
   {
    "lower_hz": 228304000,
    "upper_hz": 229840000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47022,7 +47150,8 @@
   {
    "lower_hz": 230016000,
    "upper_hz": 231552000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47034,7 +47163,8 @@
   {
    "lower_hz": 231728000,
    "upper_hz": 233264000,
-   "holder": "HUTCHINSON AS",
+   "holder": "Hutchinson AS",
+   "holder_filed": "HUTCHINSON AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47046,7 +47176,8 @@
   {
    "lower_hz": 233440000,
    "upper_hz": 234976000,
-   "holder": "JÆRRADIOGRUPPEN AS",
+   "holder": "Jærradiogruppen AS",
+   "holder_filed": "JÆRRADIOGRUPPEN AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47058,7 +47189,8 @@
   {
    "lower_hz": 233440000,
    "upper_hz": 234976000,
-   "holder": "LOKALRADIOENE I INNLANDET AS",
+   "holder": "Lokalradioene i Innlandet AS",
+   "holder_filed": "LOKALRADIOENE I INNLANDET AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47070,7 +47202,8 @@
   {
    "lower_hz": 235008000,
    "upper_hz": 236544000,
-   "holder": "BORDING MEDIA",
+   "holder": "Bording Media",
+   "holder_filed": "BORDING MEDIA",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47082,7 +47215,8 @@
   {
    "lower_hz": 235008000,
    "upper_hz": 236544000,
-   "holder": "KULTURBØRSEN AS",
+   "holder": "Kulturbørsen AS",
+   "holder_filed": "KULTURBØRSEN AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47094,7 +47228,8 @@
   {
    "lower_hz": 236720000,
    "upper_hz": 238256000,
-   "holder": "JÆRRADIOGRUPPEN AS",
+   "holder": "Jærradiogruppen AS",
+   "holder_filed": "JÆRRADIOGRUPPEN AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47106,7 +47241,8 @@
   {
    "lower_hz": 236720000,
    "upper_hz": 238256000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47118,7 +47254,8 @@
   {
    "lower_hz": 236720000,
    "upper_hz": 238256000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47130,7 +47267,8 @@
   {
    "lower_hz": 238432000,
    "upper_hz": 239968000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "DAB-radio",
    "group": "broadcasting",
    "direction": null,
@@ -47142,7 +47280,8 @@
   {
    "lower_hz": 380000000,
    "upper_hz": 385000000,
-   "holder": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+   "holder": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+   "holder_filed": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "up",
@@ -47154,7 +47293,8 @@
   {
    "lower_hz": 390000000,
    "upper_hz": 395000000,
-   "holder": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+   "holder": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+   "holder_filed": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "down",
@@ -47166,7 +47306,8 @@
   {
    "lower_hz": 406306250,
    "upper_hz": 406381250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -47178,7 +47319,8 @@
   {
    "lower_hz": 406675000,
    "upper_hz": 406700000,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -47190,7 +47332,8 @@
   {
    "lower_hz": 407975000,
    "upper_hz": 408000000,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -47202,7 +47345,8 @@
   {
    "lower_hz": 408200000,
    "upper_hz": 408225000,
-   "holder": "TROMSØ BRANN OG REDNING KF",
+   "holder": "Tromsø Brann og Redning KF",
+   "holder_filed": "TROMSØ BRANN OG REDNING KF",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": null,
@@ -47214,7 +47358,8 @@
   {
    "lower_hz": 409075000,
    "upper_hz": 409100000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "down",
@@ -47226,7 +47371,8 @@
   {
    "lower_hz": 409100000,
    "upper_hz": 409125000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "down",
@@ -47238,7 +47384,8 @@
   {
    "lower_hz": 409125000,
    "upper_hz": 409150000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "down",
@@ -47250,7 +47397,8 @@
   {
    "lower_hz": 409150000,
    "upper_hz": 409175000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "down",
@@ -47262,7 +47410,8 @@
   {
    "lower_hz": 409225000,
    "upper_hz": 409250000,
-   "holder": "MESTA AS",
+   "holder": "Mesta AS",
+   "holder_filed": "MESTA AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -47274,7 +47423,8 @@
   {
    "lower_hz": 409275000,
    "upper_hz": 409300000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47286,7 +47436,8 @@
   {
    "lower_hz": 409300000,
    "upper_hz": 409325000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47298,7 +47449,8 @@
   {
    "lower_hz": 409325000,
    "upper_hz": 409350000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47310,7 +47462,8 @@
   {
    "lower_hz": 409668750,
    "upper_hz": 409681250,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47322,7 +47475,8 @@
   {
    "lower_hz": 409681250,
    "upper_hz": 409693750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47334,7 +47488,8 @@
   {
    "lower_hz": 409681250,
    "upper_hz": 409693750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47346,7 +47501,8 @@
   {
    "lower_hz": 409693750,
    "upper_hz": 409706250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47358,7 +47514,8 @@
   {
    "lower_hz": 409693750,
    "upper_hz": 409706250,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47370,7 +47527,8 @@
   {
    "lower_hz": 409706250,
    "upper_hz": 409718750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47382,7 +47540,8 @@
   {
    "lower_hz": 409706250,
    "upper_hz": 409718750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47394,7 +47553,8 @@
   {
    "lower_hz": 409718750,
    "upper_hz": 409731250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47406,7 +47566,8 @@
   {
    "lower_hz": 409718750,
    "upper_hz": 409731250,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47418,7 +47579,8 @@
   {
    "lower_hz": 409731250,
    "upper_hz": 409743750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47430,7 +47592,8 @@
   {
    "lower_hz": 409731250,
    "upper_hz": 409743750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47442,7 +47605,8 @@
   {
    "lower_hz": 409743750,
    "upper_hz": 409756250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47454,7 +47618,8 @@
   {
    "lower_hz": 409756250,
    "upper_hz": 409768750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47466,7 +47631,8 @@
   {
    "lower_hz": 409756250,
    "upper_hz": 409768750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47478,7 +47644,8 @@
   {
    "lower_hz": 409768750,
    "upper_hz": 409781250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47490,7 +47657,8 @@
   {
    "lower_hz": 409781250,
    "upper_hz": 409793750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47502,7 +47670,8 @@
   {
    "lower_hz": 409793750,
    "upper_hz": 409806250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47514,7 +47683,8 @@
   {
    "lower_hz": 409806250,
    "upper_hz": 409818750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47526,7 +47696,8 @@
   {
    "lower_hz": 409818750,
    "upper_hz": 409831250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47538,7 +47709,8 @@
   {
    "lower_hz": 409831250,
    "upper_hz": 409843750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47550,7 +47722,8 @@
   {
    "lower_hz": 409843750,
    "upper_hz": 409856250,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47562,7 +47735,8 @@
   {
    "lower_hz": 409856250,
    "upper_hz": 409868750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47574,7 +47748,8 @@
   {
    "lower_hz": 409868750,
    "upper_hz": 409881250,
-   "holder": "STANGELAND MASKIN AS",
+   "holder": "Stangeland Maskin AS",
+   "holder_filed": "STANGELAND MASKIN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47586,7 +47761,8 @@
   {
    "lower_hz": 409881250,
    "upper_hz": 409893750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47598,7 +47774,8 @@
   {
    "lower_hz": 409906250,
    "upper_hz": 409918750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47610,7 +47787,8 @@
   {
    "lower_hz": 409931250,
    "upper_hz": 409943750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47622,7 +47800,8 @@
   {
    "lower_hz": 409956250,
    "upper_hz": 409968750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47634,7 +47813,8 @@
   {
    "lower_hz": 409981250,
    "upper_hz": 409993750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47646,7 +47826,8 @@
   {
    "lower_hz": 410050000,
    "upper_hz": 410275000,
-   "holder": "LAST MILE AS",
+   "holder": "Last Mile AS",
+   "holder_filed": "LAST MILE AS",
    "use": "Landmobil radio",
    "group": "mobile",
    "direction": "down",
@@ -47658,7 +47839,8 @@
   {
    "lower_hz": 410275000,
    "upper_hz": 410425000,
-   "holder": "LAST MILE AS",
+   "holder": "Last Mile AS",
+   "holder_filed": "LAST MILE AS",
    "use": "Landmobil radio",
    "group": "mobile",
    "direction": "down",
@@ -47670,7 +47852,8 @@
   {
    "lower_hz": 410425000,
    "upper_hz": 410500000,
-   "holder": "SATEL NORGE AS",
+   "holder": "Satel Norge AS",
+   "holder_filed": "SATEL NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -47682,7 +47865,8 @@
   {
    "lower_hz": 411000000,
    "upper_hz": 411025000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47694,7 +47878,8 @@
   {
    "lower_hz": 411025000,
    "upper_hz": 411050000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47706,7 +47891,8 @@
   {
    "lower_hz": 411500000,
    "upper_hz": 411525000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47718,7 +47904,8 @@
   {
    "lower_hz": 411625000,
    "upper_hz": 411650000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47730,7 +47917,8 @@
   {
    "lower_hz": 411750000,
    "upper_hz": 411775000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47742,7 +47930,8 @@
   {
    "lower_hz": 411875000,
    "upper_hz": 411900000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47754,7 +47943,8 @@
   {
    "lower_hz": 412000000,
    "upper_hz": 412025000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47766,7 +47956,8 @@
   {
    "lower_hz": 412125000,
    "upper_hz": 412150000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47778,7 +47969,8 @@
   {
    "lower_hz": 412625000,
    "upper_hz": 414125000,
-   "holder": "TC CONNECT AS",
+   "holder": "TC Connect AS",
+   "holder_filed": "TC CONNECT AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47790,7 +47982,8 @@
   {
    "lower_hz": 414125000,
    "upper_hz": 414150000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47802,7 +47995,8 @@
   {
    "lower_hz": 414200000,
    "upper_hz": 414225000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47814,7 +48008,8 @@
   {
    "lower_hz": 414300000,
    "upper_hz": 414325000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47826,7 +48021,8 @@
   {
    "lower_hz": 414375000,
    "upper_hz": 414400000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47838,7 +48034,8 @@
   {
    "lower_hz": 414450000,
    "upper_hz": 414475000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47850,7 +48047,8 @@
   {
    "lower_hz": 414500000,
    "upper_hz": 414525000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47862,7 +48060,8 @@
   {
    "lower_hz": 414575000,
    "upper_hz": 414600000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47874,7 +48073,8 @@
   {
    "lower_hz": 414650000,
    "upper_hz": 414675000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47886,7 +48086,8 @@
   {
    "lower_hz": 414725000,
    "upper_hz": 414750000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47898,7 +48099,8 @@
   {
    "lower_hz": 414800000,
    "upper_hz": 414825000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47910,7 +48112,8 @@
   {
    "lower_hz": 414850000,
    "upper_hz": 414875000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47922,7 +48125,8 @@
   {
    "lower_hz": 414900000,
    "upper_hz": 414925000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47934,7 +48138,8 @@
   {
    "lower_hz": 414950000,
    "upper_hz": 414975000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "up",
@@ -47947,6 +48152,7 @@
    "lower_hz": 415000000,
    "upper_hz": 415025000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47959,6 +48165,7 @@
    "lower_hz": 415050000,
    "upper_hz": 415075000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47971,6 +48178,7 @@
    "lower_hz": 415100000,
    "upper_hz": 415125000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47983,6 +48191,7 @@
    "lower_hz": 415150000,
    "upper_hz": 415175000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -47995,6 +48204,7 @@
    "lower_hz": 415200000,
    "upper_hz": 415225000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -48007,6 +48217,7 @@
    "lower_hz": 415250000,
    "upper_hz": 415275000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -48019,6 +48230,7 @@
    "lower_hz": 415300000,
    "upper_hz": 415325000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -48031,6 +48243,7 @@
    "lower_hz": 415350000,
    "upper_hz": 415375000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -48043,6 +48256,7 @@
    "lower_hz": 416375000,
    "upper_hz": 416400000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48055,6 +48269,7 @@
    "lower_hz": 416450000,
    "upper_hz": 416475000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48066,7 +48281,8 @@
   {
    "lower_hz": 416500000,
    "upper_hz": 416525000,
-   "holder": "TOLLETATEN",
+   "holder": "Tolletaten",
+   "holder_filed": "TOLLETATEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48078,7 +48294,8 @@
   {
    "lower_hz": 416525000,
    "upper_hz": 416550000,
-   "holder": "NORSK OLJEVERNFORENING FOR OPERATØRSELSKAP",
+   "holder": "Norsk Oljevernforening for Operatørselskap",
+   "holder_filed": "NORSK OLJEVERNFORENING FOR OPERATØRSELSKAP",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48091,6 +48308,7 @@
    "lower_hz": 416625000,
    "upper_hz": 416650000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48103,6 +48321,7 @@
    "lower_hz": 416825000,
    "upper_hz": 416850000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48115,6 +48334,7 @@
    "lower_hz": 416900000,
    "upper_hz": 416925000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48126,7 +48346,8 @@
   {
    "lower_hz": 416950000,
    "upper_hz": 416975000,
-   "holder": "TOLLETATEN",
+   "holder": "Tolletaten",
+   "holder_filed": "TOLLETATEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48138,7 +48359,8 @@
   {
    "lower_hz": 417975000,
    "upper_hz": 418000000,
-   "holder": "NORGES RØDE KORS",
+   "holder": "Norges Røde Kors",
+   "holder_filed": "NORGES RØDE KORS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -48150,7 +48372,8 @@
   {
    "lower_hz": 419075000,
    "upper_hz": 419100000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "up",
@@ -48162,7 +48385,8 @@
   {
    "lower_hz": 419100000,
    "upper_hz": 419125000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "up",
@@ -48174,7 +48398,8 @@
   {
    "lower_hz": 419125000,
    "upper_hz": 419150000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "up",
@@ -48186,7 +48411,8 @@
   {
    "lower_hz": 419150000,
    "upper_hz": 419175000,
-   "holder": "LUFTAMBULANSETJENESTEN HF",
+   "holder": "Luftambulansetjenesten HF",
+   "holder_filed": "LUFTAMBULANSETJENESTEN HF",
    "use": "Nød- og beredskapssamband",
    "group": "mobile",
    "direction": "up",
@@ -48198,7 +48424,8 @@
   {
    "lower_hz": 419225000,
    "upper_hz": 419250000,
-   "holder": "MESTA AS",
+   "holder": "Mesta AS",
+   "holder_filed": "MESTA AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -48210,7 +48437,8 @@
   {
    "lower_hz": 419275000,
    "upper_hz": 419300000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48222,7 +48450,8 @@
   {
    "lower_hz": 419300000,
    "upper_hz": 419325000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48234,7 +48463,8 @@
   {
    "lower_hz": 419325000,
    "upper_hz": 419350000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48246,7 +48476,8 @@
   {
    "lower_hz": 419400000,
    "upper_hz": 419425000,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48258,7 +48489,8 @@
   {
    "lower_hz": 419475000,
    "upper_hz": 419500000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48270,7 +48502,8 @@
   {
    "lower_hz": 419500000,
    "upper_hz": 419525000,
-   "holder": "STATENS VEGVESEN",
+   "holder": "Statens vegvesen",
+   "holder_filed": "STATENS VEGVESEN",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48282,7 +48515,8 @@
   {
    "lower_hz": 419668750,
    "upper_hz": 419681250,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48294,7 +48528,8 @@
   {
    "lower_hz": 419681250,
    "upper_hz": 419693750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48306,7 +48541,8 @@
   {
    "lower_hz": 419681250,
    "upper_hz": 419693750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48318,7 +48554,8 @@
   {
    "lower_hz": 419693750,
    "upper_hz": 419706250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48330,7 +48567,8 @@
   {
    "lower_hz": 419693750,
    "upper_hz": 419706250,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48342,7 +48580,8 @@
   {
    "lower_hz": 419706250,
    "upper_hz": 419718750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48354,7 +48593,8 @@
   {
    "lower_hz": 419706250,
    "upper_hz": 419718750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48366,7 +48606,8 @@
   {
    "lower_hz": 419718750,
    "upper_hz": 419731250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48378,7 +48619,8 @@
   {
    "lower_hz": 419718750,
    "upper_hz": 419731250,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48390,7 +48632,8 @@
   {
    "lower_hz": 419731250,
    "upper_hz": 419743750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48402,7 +48645,8 @@
   {
    "lower_hz": 419731250,
    "upper_hz": 419743750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48414,7 +48658,8 @@
   {
    "lower_hz": 419743750,
    "upper_hz": 419756250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48426,7 +48671,8 @@
   {
    "lower_hz": 419756250,
    "upper_hz": 419768750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48438,7 +48684,8 @@
   {
    "lower_hz": 419756250,
    "upper_hz": 419768750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48450,7 +48697,8 @@
   {
    "lower_hz": 419768750,
    "upper_hz": 419781250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48462,7 +48710,8 @@
   {
    "lower_hz": 419781250,
    "upper_hz": 419793750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48474,7 +48723,8 @@
   {
    "lower_hz": 419793750,
    "upper_hz": 419806250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48486,7 +48736,8 @@
   {
    "lower_hz": 419806250,
    "upper_hz": 419818750,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48498,7 +48749,8 @@
   {
    "lower_hz": 419818750,
    "upper_hz": 419831250,
-   "holder": "EQUINOR ASA",
+   "holder": "Equinor ASA",
+   "holder_filed": "EQUINOR ASA",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48510,7 +48762,8 @@
   {
    "lower_hz": 419831250,
    "upper_hz": 419843750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48522,7 +48775,8 @@
   {
    "lower_hz": 419843750,
    "upper_hz": 419856250,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48534,7 +48788,8 @@
   {
    "lower_hz": 419856250,
    "upper_hz": 419868750,
-   "holder": "LKAB NORGE AS",
+   "holder": "LKAB Norge AS",
+   "holder_filed": "LKAB NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48546,7 +48801,8 @@
   {
    "lower_hz": 419868750,
    "upper_hz": 419881250,
-   "holder": "STANGELAND MASKIN AS",
+   "holder": "Stangeland Maskin AS",
+   "holder_filed": "STANGELAND MASKIN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48558,7 +48814,8 @@
   {
    "lower_hz": 419881250,
    "upper_hz": 419893750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48570,7 +48827,8 @@
   {
    "lower_hz": 419906250,
    "upper_hz": 419918750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48582,7 +48840,8 @@
   {
    "lower_hz": 419931250,
    "upper_hz": 419943750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48594,7 +48853,8 @@
   {
    "lower_hz": 419956250,
    "upper_hz": 419968750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48606,7 +48866,8 @@
   {
    "lower_hz": 419981250,
    "upper_hz": 419993750,
-   "holder": "KRIMINALOMSORGSDIREKTORATET",
+   "holder": "Kriminalomsorgsdirektoratet",
+   "holder_filed": "KRIMINALOMSORGSDIREKTORATET",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -48618,7 +48879,8 @@
   {
    "lower_hz": 420050000,
    "upper_hz": 420275000,
-   "holder": "LAST MILE AS",
+   "holder": "Last Mile AS",
+   "holder_filed": "LAST MILE AS",
    "use": "Landmobil radio",
    "group": "mobile",
    "direction": "up",
@@ -48630,7 +48892,8 @@
   {
    "lower_hz": 420275000,
    "upper_hz": 420425000,
-   "holder": "LAST MILE AS",
+   "holder": "Last Mile AS",
+   "holder_filed": "LAST MILE AS",
    "use": "Landmobil radio",
    "group": "mobile",
    "direction": "up",
@@ -48642,7 +48905,8 @@
   {
    "lower_hz": 420425000,
    "upper_hz": 420500000,
-   "holder": "SATEL NORGE AS",
+   "holder": "Satel Norge AS",
+   "holder_filed": "SATEL NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48654,7 +48918,8 @@
   {
    "lower_hz": 420500000,
    "upper_hz": 420525000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48666,7 +48931,8 @@
   {
    "lower_hz": 420525000,
    "upper_hz": 420550000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48678,7 +48944,8 @@
   {
    "lower_hz": 420550000,
    "upper_hz": 420575000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48690,7 +48957,8 @@
   {
    "lower_hz": 420575000,
    "upper_hz": 420600000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48702,7 +48970,8 @@
   {
    "lower_hz": 420600000,
    "upper_hz": 420625000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48714,7 +48983,8 @@
   {
    "lower_hz": 420625000,
    "upper_hz": 420650000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48726,7 +48996,8 @@
   {
    "lower_hz": 420650000,
    "upper_hz": 420675000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48738,7 +49009,8 @@
   {
    "lower_hz": 420675000,
    "upper_hz": 420700000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48750,7 +49022,8 @@
   {
    "lower_hz": 420700000,
    "upper_hz": 420725000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48762,7 +49035,8 @@
   {
    "lower_hz": 420725000,
    "upper_hz": 420750000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48774,7 +49048,8 @@
   {
    "lower_hz": 420750000,
    "upper_hz": 420775000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48786,7 +49061,8 @@
   {
    "lower_hz": 420775000,
    "upper_hz": 420800000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -48798,7 +49074,8 @@
   {
    "lower_hz": 421000000,
    "upper_hz": 421025000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48810,7 +49087,8 @@
   {
    "lower_hz": 421025000,
    "upper_hz": 421050000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48822,7 +49100,8 @@
   {
    "lower_hz": 421500000,
    "upper_hz": 421525000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48834,7 +49113,8 @@
   {
    "lower_hz": 421625000,
    "upper_hz": 421650000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48846,7 +49126,8 @@
   {
    "lower_hz": 421750000,
    "upper_hz": 421775000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48858,7 +49139,8 @@
   {
    "lower_hz": 421875000,
    "upper_hz": 421900000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48870,7 +49152,8 @@
   {
    "lower_hz": 422000000,
    "upper_hz": 422025000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48882,7 +49165,8 @@
   {
    "lower_hz": 422125000,
    "upper_hz": 422150000,
-   "holder": "AVINOR AS",
+   "holder": "Avinor AS",
+   "holder_filed": "AVINOR AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48894,7 +49178,8 @@
   {
    "lower_hz": 422625000,
    "upper_hz": 424125000,
-   "holder": "TC CONNECT AS",
+   "holder": "TC Connect AS",
+   "holder_filed": "TC CONNECT AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48906,7 +49191,8 @@
   {
    "lower_hz": 424125000,
    "upper_hz": 424150000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48918,7 +49204,8 @@
   {
    "lower_hz": 424200000,
    "upper_hz": 424225000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48930,7 +49217,8 @@
   {
    "lower_hz": 424300000,
    "upper_hz": 424325000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48942,7 +49230,8 @@
   {
    "lower_hz": 424375000,
    "upper_hz": 424400000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48954,7 +49243,8 @@
   {
    "lower_hz": 424450000,
    "upper_hz": 424475000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48966,7 +49256,8 @@
   {
    "lower_hz": 424500000,
    "upper_hz": 424525000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48978,7 +49269,8 @@
   {
    "lower_hz": 424575000,
    "upper_hz": 424600000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -48990,7 +49282,8 @@
   {
    "lower_hz": 424650000,
    "upper_hz": 424675000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -49002,7 +49295,8 @@
   {
    "lower_hz": 424725000,
    "upper_hz": 424750000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -49014,7 +49308,8 @@
   {
    "lower_hz": 424800000,
    "upper_hz": 424825000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -49026,7 +49321,8 @@
   {
    "lower_hz": 424850000,
    "upper_hz": 424875000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -49038,7 +49334,8 @@
   {
    "lower_hz": 424900000,
    "upper_hz": 424925000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -49050,7 +49347,8 @@
   {
    "lower_hz": 424950000,
    "upper_hz": 424975000,
-   "holder": "BYBANEN AS",
+   "holder": "Bybanen AS",
+   "holder_filed": "BYBANEN AS",
    "use": "TETRA-nett",
    "group": "mobile",
    "direction": "down",
@@ -49063,6 +49361,7 @@
    "lower_hz": 425000000,
    "upper_hz": 425025000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49075,6 +49374,7 @@
    "lower_hz": 425050000,
    "upper_hz": 425075000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49087,6 +49387,7 @@
    "lower_hz": 425100000,
    "upper_hz": 425125000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49099,6 +49400,7 @@
    "lower_hz": 425150000,
    "upper_hz": 425175000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49111,6 +49413,7 @@
    "lower_hz": 425200000,
    "upper_hz": 425225000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49123,6 +49426,7 @@
    "lower_hz": 425250000,
    "upper_hz": 425275000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49135,6 +49439,7 @@
    "lower_hz": 425300000,
    "upper_hz": 425325000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49147,6 +49452,7 @@
    "lower_hz": 425350000,
    "upper_hz": 425375000,
    "holder": "A/S Norske Shell",
+   "holder_filed": "A/S Norske Shell",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49158,7 +49464,8 @@
   {
    "lower_hz": 426650000,
    "upper_hz": 426675000,
-   "holder": "MESTA AS",
+   "holder": "Mesta AS",
+   "holder_filed": "MESTA AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49170,7 +49477,8 @@
   {
    "lower_hz": 426675000,
    "upper_hz": 426700000,
-   "holder": "MESTA AS",
+   "holder": "Mesta AS",
+   "holder_filed": "MESTA AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49182,7 +49490,8 @@
   {
    "lower_hz": 427062500,
    "upper_hz": 427075000,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49194,7 +49503,8 @@
   {
    "lower_hz": 427075000,
    "upper_hz": 427087500,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49206,7 +49516,8 @@
   {
    "lower_hz": 427087500,
    "upper_hz": 427100000,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49218,7 +49529,8 @@
   {
    "lower_hz": 427100000,
    "upper_hz": 427112500,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49230,7 +49542,8 @@
   {
    "lower_hz": 427112500,
    "upper_hz": 427125000,
-   "holder": "STANGELAND MASKIN AS",
+   "holder": "Stangeland Maskin AS",
+   "holder_filed": "STANGELAND MASKIN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49242,7 +49555,8 @@
   {
    "lower_hz": 427500000,
    "upper_hz": 427750000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49254,7 +49568,8 @@
   {
    "lower_hz": 428750000,
    "upper_hz": 429000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49266,7 +49581,8 @@
   {
    "lower_hz": 429000000,
    "upper_hz": 429250000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49278,7 +49594,8 @@
   {
    "lower_hz": 429250000,
    "upper_hz": 429500000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49290,7 +49607,8 @@
   {
    "lower_hz": 429600000,
    "upper_hz": 429850000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49302,7 +49620,8 @@
   {
    "lower_hz": 429925000,
    "upper_hz": 430175000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49314,7 +49633,8 @@
   {
    "lower_hz": 430500000,
    "upper_hz": 430750000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49326,7 +49646,8 @@
   {
    "lower_hz": 430750000,
    "upper_hz": 431000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49338,7 +49659,8 @@
   {
    "lower_hz": 431500000,
    "upper_hz": 431750000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49350,7 +49672,8 @@
   {
    "lower_hz": 431750000,
    "upper_hz": 432000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49362,7 +49685,8 @@
   {
    "lower_hz": 443212500,
    "upper_hz": 443237500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49374,7 +49698,8 @@
   {
    "lower_hz": 443262500,
    "upper_hz": 443287500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49386,7 +49711,8 @@
   {
    "lower_hz": 443287500,
    "upper_hz": 443312500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49398,7 +49724,8 @@
   {
    "lower_hz": 443312500,
    "upper_hz": 443337500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49410,7 +49737,8 @@
   {
    "lower_hz": 443387500,
    "upper_hz": 443412500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49422,7 +49750,8 @@
   {
    "lower_hz": 443462500,
    "upper_hz": 443487500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49434,7 +49763,8 @@
   {
    "lower_hz": 443512500,
    "upper_hz": 443537500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49446,7 +49776,8 @@
   {
    "lower_hz": 443562500,
    "upper_hz": 443587500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49458,7 +49789,8 @@
   {
    "lower_hz": 443612500,
    "upper_hz": 443637500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49470,7 +49802,8 @@
   {
    "lower_hz": 443662500,
    "upper_hz": 443687500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49482,7 +49815,8 @@
   {
    "lower_hz": 443837500,
    "upper_hz": 443862500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49494,7 +49828,8 @@
   {
    "lower_hz": 444450000,
    "upper_hz": 444462500,
-   "holder": "IMPLENIA NORGE AS",
+   "holder": "Implenia Norge AS",
+   "holder_filed": "IMPLENIA NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49506,7 +49841,8 @@
   {
    "lower_hz": 444462500,
    "upper_hz": 444475000,
-   "holder": "IMPLENIA NORGE AS",
+   "holder": "Implenia Norge AS",
+   "holder_filed": "IMPLENIA NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49518,7 +49854,8 @@
   {
    "lower_hz": 444475000,
    "upper_hz": 444487500,
-   "holder": "IMPLENIA NORGE AS",
+   "holder": "Implenia Norge AS",
+   "holder_filed": "IMPLENIA NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49530,7 +49867,8 @@
   {
    "lower_hz": 445275000,
    "upper_hz": 445287500,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49542,7 +49880,8 @@
   {
    "lower_hz": 445287500,
    "upper_hz": 445300000,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49554,7 +49893,8 @@
   {
    "lower_hz": 445300000,
    "upper_hz": 445312500,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49566,7 +49906,8 @@
   {
    "lower_hz": 445312500,
    "upper_hz": 445325000,
-   "holder": "PERSONAL SERVICE OG SIKKERHET AS",
+   "holder": "Personal Service og Sikkerhet AS",
+   "holder_filed": "PERSONAL SERVICE OG SIKKERHET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49578,7 +49919,8 @@
   {
    "lower_hz": 445987500,
    "upper_hz": 446000000,
-   "holder": "IMPLENIA NORGE AS",
+   "holder": "Implenia Norge AS",
+   "holder_filed": "IMPLENIA NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": null,
@@ -49590,7 +49932,8 @@
   {
    "lower_hz": 448212500,
    "upper_hz": 448237500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49602,7 +49945,8 @@
   {
    "lower_hz": 448262500,
    "upper_hz": 448287500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49614,7 +49958,8 @@
   {
    "lower_hz": 448287500,
    "upper_hz": 448312500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49626,7 +49971,8 @@
   {
    "lower_hz": 448312500,
    "upper_hz": 448337500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49638,7 +49984,8 @@
   {
    "lower_hz": 448387500,
    "upper_hz": 448412500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49650,7 +49997,8 @@
   {
    "lower_hz": 448462500,
    "upper_hz": 448487500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49662,7 +50010,8 @@
   {
    "lower_hz": 448512500,
    "upper_hz": 448537500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49674,7 +50023,8 @@
   {
    "lower_hz": 448562500,
    "upper_hz": 448587500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49686,7 +50036,8 @@
   {
    "lower_hz": 448612500,
    "upper_hz": 448637500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49698,7 +50049,8 @@
   {
    "lower_hz": 448662500,
    "upper_hz": 448687500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49710,7 +50062,8 @@
   {
    "lower_hz": 448837500,
    "upper_hz": 448862500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49722,7 +50075,8 @@
   {
    "lower_hz": 449450000,
    "upper_hz": 449462500,
-   "holder": "IMPLENIA NORGE AS",
+   "holder": "Implenia Norge AS",
+   "holder_filed": "IMPLENIA NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49734,7 +50088,8 @@
   {
    "lower_hz": 449462500,
    "upper_hz": 449475000,
-   "holder": "IMPLENIA NORGE AS",
+   "holder": "Implenia Norge AS",
+   "holder_filed": "IMPLENIA NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49746,7 +50101,8 @@
   {
    "lower_hz": 449475000,
    "upper_hz": 449487500,
-   "holder": "IMPLENIA NORGE AS",
+   "holder": "Implenia Norge AS",
+   "holder_filed": "IMPLENIA NORGE AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -49758,7 +50114,8 @@
   {
    "lower_hz": 450487500,
    "upper_hz": 450512500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49770,7 +50127,8 @@
   {
    "lower_hz": 450587500,
    "upper_hz": 450612500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49782,7 +50140,8 @@
   {
    "lower_hz": 450887500,
    "upper_hz": 450912500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49794,7 +50153,8 @@
   {
    "lower_hz": 451087500,
    "upper_hz": 451112500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49806,7 +50166,8 @@
   {
    "lower_hz": 451187500,
    "upper_hz": 451212500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49818,7 +50179,8 @@
   {
    "lower_hz": 451212500,
    "upper_hz": 451237500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49830,7 +50192,8 @@
   {
    "lower_hz": 451237500,
    "upper_hz": 451262500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49842,7 +50205,8 @@
   {
    "lower_hz": 451262500,
    "upper_hz": 451287500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49854,7 +50218,8 @@
   {
    "lower_hz": 451287500,
    "upper_hz": 451312500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49866,7 +50231,8 @@
   {
    "lower_hz": 451312500,
    "upper_hz": 451337500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49878,7 +50244,8 @@
   {
    "lower_hz": 451337500,
    "upper_hz": 451362500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49890,7 +50257,8 @@
   {
    "lower_hz": 451437500,
    "upper_hz": 451462500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49902,7 +50270,8 @@
   {
    "lower_hz": 452062500,
    "upper_hz": 452087500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49914,7 +50283,8 @@
   {
    "lower_hz": 452212500,
    "upper_hz": 452237500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49926,7 +50296,8 @@
   {
    "lower_hz": 452337500,
    "upper_hz": 452362500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49938,7 +50309,8 @@
   {
    "lower_hz": 452500000,
    "upper_hz": 457500000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -49950,7 +50322,8 @@
   {
    "lower_hz": 458062500,
    "upper_hz": 458075000,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49962,7 +50335,8 @@
   {
    "lower_hz": 458075000,
    "upper_hz": 458087500,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49974,7 +50348,8 @@
   {
    "lower_hz": 458087500,
    "upper_hz": 458100000,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49986,7 +50361,8 @@
   {
    "lower_hz": 458100000,
    "upper_hz": 458112500,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -49998,7 +50374,8 @@
   {
    "lower_hz": 458137500,
    "upper_hz": 458162500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "up",
@@ -50010,7 +50387,8 @@
   {
    "lower_hz": 460487500,
    "upper_hz": 460512500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50022,7 +50400,8 @@
   {
    "lower_hz": 460587500,
    "upper_hz": 460612500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50034,7 +50413,8 @@
   {
    "lower_hz": 460887500,
    "upper_hz": 460912500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50046,7 +50426,8 @@
   {
    "lower_hz": 461087500,
    "upper_hz": 461112500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50058,7 +50439,8 @@
   {
    "lower_hz": 461187500,
    "upper_hz": 461212500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50070,7 +50452,8 @@
   {
    "lower_hz": 461212500,
    "upper_hz": 461237500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50082,7 +50465,8 @@
   {
    "lower_hz": 461237500,
    "upper_hz": 461262500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50094,7 +50478,8 @@
   {
    "lower_hz": 461262500,
    "upper_hz": 461287500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50106,7 +50491,8 @@
   {
    "lower_hz": 461287500,
    "upper_hz": 461312500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50118,7 +50504,8 @@
   {
    "lower_hz": 461312500,
    "upper_hz": 461337500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50130,7 +50517,8 @@
   {
    "lower_hz": 461337500,
    "upper_hz": 461362500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50142,7 +50530,8 @@
   {
    "lower_hz": 461437500,
    "upper_hz": 461462500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50154,7 +50543,8 @@
   {
    "lower_hz": 462062500,
    "upper_hz": 462087500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50166,7 +50556,8 @@
   {
    "lower_hz": 462212500,
    "upper_hz": 462237500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50178,7 +50569,8 @@
   {
    "lower_hz": 462337500,
    "upper_hz": 462362500,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50190,7 +50582,8 @@
   {
    "lower_hz": 462500000,
    "upper_hz": 467500000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50202,7 +50595,8 @@
   {
    "lower_hz": 468062500,
    "upper_hz": 468075000,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50214,7 +50608,8 @@
   {
    "lower_hz": 468075000,
    "upper_hz": 468087500,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50226,7 +50621,8 @@
   {
    "lower_hz": 468087500,
    "upper_hz": 468100000,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50238,7 +50634,8 @@
   {
    "lower_hz": 468100000,
    "upper_hz": 468112500,
-   "holder": "CARGONET AS",
+   "holder": "CargoNet AS",
+   "holder_filed": "CARGONET AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50250,7 +50647,8 @@
   {
    "lower_hz": 468137500,
    "upper_hz": 468162500,
-   "holder": "SIKRINGSRADIOEN AS",
+   "holder": "Sikringsradioen AS",
+   "holder_filed": "SIKRINGSRADIOEN AS",
    "use": "Landmobil radio (PMR)",
    "group": "mobile",
    "direction": "down",
@@ -50262,7 +50660,8 @@
   {
    "lower_hz": 470000000,
    "upper_hz": 694000000,
-   "holder": "NORGES TELEVISJON AS",
+   "holder": "Norges Televisjon AS",
+   "holder_filed": "NORGES TELEVISJON AS",
    "use": "Digitalt bakkenett for TV",
    "group": "broadcasting",
    "direction": null,
@@ -50274,7 +50673,8 @@
   {
    "lower_hz": 703000000,
    "upper_hz": 713000000,
-   "holder": "EQUINOR ENERGY AS",
+   "holder": "Equinor Energy AS",
+   "holder_filed": "EQUINOR ENERGY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50286,7 +50686,8 @@
   {
    "lower_hz": 703000000,
    "upper_hz": 713000000,
-   "holder": "IRISTEL NORWAY AS",
+   "holder": "Iristel Norway AS",
+   "holder_filed": "IRISTEL NORWAY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50298,7 +50699,8 @@
   {
    "lower_hz": 703000000,
    "upper_hz": 713000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50310,7 +50712,8 @@
   {
    "lower_hz": 713000000,
    "upper_hz": 723000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50322,7 +50725,8 @@
   {
    "lower_hz": 713000000,
    "upper_hz": 733000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50334,7 +50738,8 @@
   {
    "lower_hz": 718000000,
    "upper_hz": 733000000,
-   "holder": "TAMPNET AS",
+   "holder": "Tampnet AS",
+   "holder_filed": "TAMPNET AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50346,7 +50751,8 @@
   {
    "lower_hz": 723000000,
    "upper_hz": 733000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50358,7 +50764,8 @@
   {
    "lower_hz": 758000000,
    "upper_hz": 768000000,
-   "holder": "EQUINOR ENERGY AS",
+   "holder": "Equinor Energy AS",
+   "holder_filed": "EQUINOR ENERGY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50370,7 +50777,8 @@
   {
    "lower_hz": 758000000,
    "upper_hz": 768000000,
-   "holder": "IRISTEL NORWAY AS",
+   "holder": "Iristel Norway AS",
+   "holder_filed": "IRISTEL NORWAY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50382,7 +50790,8 @@
   {
    "lower_hz": 758000000,
    "upper_hz": 768000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50394,7 +50803,8 @@
   {
    "lower_hz": 768000000,
    "upper_hz": 778000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50406,7 +50816,8 @@
   {
    "lower_hz": 768000000,
    "upper_hz": 788000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50418,7 +50829,8 @@
   {
    "lower_hz": 773000000,
    "upper_hz": 788000000,
-   "holder": "TAMPNET AS",
+   "holder": "Tampnet AS",
+   "holder_filed": "TAMPNET AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50430,7 +50842,8 @@
   {
    "lower_hz": 778000000,
    "upper_hz": 788000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50442,7 +50855,8 @@
   {
    "lower_hz": 791000000,
    "upper_hz": 801000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50454,7 +50868,8 @@
   {
    "lower_hz": 791000000,
    "upper_hz": 801000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50466,7 +50881,8 @@
   {
    "lower_hz": 791000000,
    "upper_hz": 811000000,
-   "holder": "TAMPNET AS",
+   "holder": "Tampnet AS",
+   "holder_filed": "TAMPNET AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50478,7 +50894,8 @@
   {
    "lower_hz": 801000000,
    "upper_hz": 811000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50490,7 +50907,8 @@
   {
    "lower_hz": 801000000,
    "upper_hz": 821000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50502,7 +50920,8 @@
   {
    "lower_hz": 811000000,
    "upper_hz": 821000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50514,7 +50933,8 @@
   {
    "lower_hz": 811000000,
    "upper_hz": 821000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50526,7 +50946,8 @@
   {
    "lower_hz": 832000000,
    "upper_hz": 842000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50538,7 +50959,8 @@
   {
    "lower_hz": 832000000,
    "upper_hz": 842000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50550,7 +50972,8 @@
   {
    "lower_hz": 832000000,
    "upper_hz": 852000000,
-   "holder": "TAMPNET AS",
+   "holder": "Tampnet AS",
+   "holder_filed": "TAMPNET AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50562,7 +50985,8 @@
   {
    "lower_hz": 842000000,
    "upper_hz": 852000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50574,7 +50998,8 @@
   {
    "lower_hz": 842000000,
    "upper_hz": 862000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50586,7 +51011,8 @@
   {
    "lower_hz": 852000000,
    "upper_hz": 862000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50598,7 +51024,8 @@
   {
    "lower_hz": 852000000,
    "upper_hz": 862000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50610,7 +51037,8 @@
   {
    "lower_hz": 876000000,
    "upper_hz": 880000000,
-   "holder": "BANE NOR SF",
+   "holder": "Bane NOR SF",
+   "holder_filed": "BANE NOR SF",
    "use": "GSM-R, jernbanens mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50623,6 +51051,7 @@
    "lower_hz": 880000000,
    "upper_hz": 885000000,
    "holder": "MegaFon PJSC",
+   "holder_filed": "MegaFon PJSC",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50634,7 +51063,8 @@
   {
    "lower_hz": 880000000,
    "upper_hz": 885100000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50646,7 +51076,8 @@
   {
    "lower_hz": 880000000,
    "upper_hz": 900000000,
-   "holder": "EQUINOR ENERGY AS",
+   "holder": "Equinor Energy AS",
+   "holder_filed": "EQUINOR ENERGY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50658,7 +51089,8 @@
   {
    "lower_hz": 885000000,
    "upper_hz": 900000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50670,7 +51102,8 @@
   {
    "lower_hz": 885100000,
    "upper_hz": 900000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50682,7 +51115,8 @@
   {
    "lower_hz": 900000000,
    "upper_hz": 905000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50694,7 +51128,8 @@
   {
    "lower_hz": 900000000,
    "upper_hz": 915000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50706,7 +51141,8 @@
   {
    "lower_hz": 900000000,
    "upper_hz": 915000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50718,7 +51154,8 @@
   {
    "lower_hz": 905000000,
    "upper_hz": 915000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50730,7 +51167,8 @@
   {
    "lower_hz": 921000000,
    "upper_hz": 925000000,
-   "holder": "BANE NOR SF",
+   "holder": "Bane NOR SF",
+   "holder_filed": "BANE NOR SF",
    "use": "GSM-R, jernbanens mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50743,6 +51181,7 @@
    "lower_hz": 925000000,
    "upper_hz": 930000000,
    "holder": "MegaFon PJSC",
+   "holder_filed": "MegaFon PJSC",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50754,7 +51193,8 @@
   {
    "lower_hz": 925000000,
    "upper_hz": 930100000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50766,7 +51206,8 @@
   {
    "lower_hz": 925000000,
    "upper_hz": 945000000,
-   "holder": "EQUINOR ENERGY AS",
+   "holder": "Equinor Energy AS",
+   "holder_filed": "EQUINOR ENERGY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50778,7 +51219,8 @@
   {
    "lower_hz": 930000000,
    "upper_hz": 945000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50790,7 +51232,8 @@
   {
    "lower_hz": 930100000,
    "upper_hz": 945000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50802,7 +51245,8 @@
   {
    "lower_hz": 945000000,
    "upper_hz": 950000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50814,7 +51258,8 @@
   {
    "lower_hz": 945000000,
    "upper_hz": 960000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50826,7 +51271,8 @@
   {
    "lower_hz": 945000000,
    "upper_hz": 960000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50838,7 +51284,8 @@
   {
    "lower_hz": 950000000,
    "upper_hz": 960000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -50850,7 +51297,8 @@
   {
    "lower_hz": 1380000000,
    "upper_hz": 1400000000,
-   "holder": "OSLO KOMMUNE VANN- OG AVLØPSETATEN",
+   "holder": "Oslo kommune, Vann- og avløpsetaten",
+   "holder_filed": "OSLO KOMMUNE VANN- OG AVLØPSETATEN",
    "use": "Landmobil radio",
    "group": "mobile",
    "direction": null,
@@ -50862,7 +51310,8 @@
   {
    "lower_hz": 1710000000,
    "upper_hz": 1715000000,
-   "holder": "MJOLNIR TELECOM AS",
+   "holder": "Mjolnir Telecom AS",
+   "holder_filed": "MJOLNIR TELECOM AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50874,7 +51323,8 @@
   {
    "lower_hz": 1710000000,
    "upper_hz": 1715000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50886,7 +51336,8 @@
   {
    "lower_hz": 1710000000,
    "upper_hz": 1730000000,
-   "holder": "TAMPNET AS",
+   "holder": "Tampnet AS",
+   "holder_filed": "TAMPNET AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50898,7 +51349,8 @@
   {
    "lower_hz": 1715000000,
    "upper_hz": 1725000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50910,7 +51362,8 @@
   {
    "lower_hz": 1725000000,
    "upper_hz": 1735000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50922,7 +51375,8 @@
   {
    "lower_hz": 1730000000,
    "upper_hz": 1750000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50934,7 +51388,8 @@
   {
    "lower_hz": 1735000000,
    "upper_hz": 1745000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50946,7 +51401,8 @@
   {
    "lower_hz": 1745000000,
    "upper_hz": 1755000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50958,7 +51414,8 @@
   {
    "lower_hz": 1750000000,
    "upper_hz": 1770000000,
-   "holder": "EQUINOR ENERGY AS",
+   "holder": "Equinor Energy AS",
+   "holder_filed": "EQUINOR ENERGY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50970,7 +51427,8 @@
   {
    "lower_hz": 1755000000,
    "upper_hz": 1765000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50982,7 +51440,8 @@
   {
    "lower_hz": 1765000000,
    "upper_hz": 1785000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -50994,7 +51453,8 @@
   {
    "lower_hz": 1765000000,
    "upper_hz": 1785000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51006,7 +51466,8 @@
   {
    "lower_hz": 1770000000,
    "upper_hz": 1785000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51018,7 +51479,8 @@
   {
    "lower_hz": 1805000000,
    "upper_hz": 1810000000,
-   "holder": "MJOLNIR TELECOM AS",
+   "holder": "Mjolnir Telecom AS",
+   "holder_filed": "MJOLNIR TELECOM AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51030,7 +51492,8 @@
   {
    "lower_hz": 1805000000,
    "upper_hz": 1810000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51042,7 +51505,8 @@
   {
    "lower_hz": 1805000000,
    "upper_hz": 1825000000,
-   "holder": "TAMPNET AS",
+   "holder": "Tampnet AS",
+   "holder_filed": "TAMPNET AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51054,7 +51518,8 @@
   {
    "lower_hz": 1810000000,
    "upper_hz": 1820000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51066,7 +51531,8 @@
   {
    "lower_hz": 1820000000,
    "upper_hz": 1830000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51078,7 +51544,8 @@
   {
    "lower_hz": 1825000000,
    "upper_hz": 1845000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51090,7 +51557,8 @@
   {
    "lower_hz": 1830000000,
    "upper_hz": 1840000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51102,7 +51570,8 @@
   {
    "lower_hz": 1840000000,
    "upper_hz": 1850000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51114,7 +51583,8 @@
   {
    "lower_hz": 1845000000,
    "upper_hz": 1865000000,
-   "holder": "EQUINOR ENERGY AS",
+   "holder": "Equinor Energy AS",
+   "holder_filed": "EQUINOR ENERGY AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51126,7 +51596,8 @@
   {
    "lower_hz": 1850000000,
    "upper_hz": 1860000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51138,7 +51609,8 @@
   {
    "lower_hz": 1860000000,
    "upper_hz": 1880000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51150,7 +51622,8 @@
   {
    "lower_hz": 1860000000,
    "upper_hz": 1880000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51162,7 +51635,8 @@
   {
    "lower_hz": 1865000000,
    "upper_hz": 1880000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51174,7 +51648,8 @@
   {
    "lower_hz": 1920000000,
    "upper_hz": 1940000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51186,7 +51661,8 @@
   {
    "lower_hz": 1920300000,
    "upper_hz": 1940100000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51198,7 +51674,8 @@
   {
    "lower_hz": 1940000000,
    "upper_hz": 1960000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51210,7 +51687,8 @@
   {
    "lower_hz": 1940100000,
    "upper_hz": 1959900000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51222,7 +51700,8 @@
   {
    "lower_hz": 1945000000,
    "upper_hz": 1950000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51234,7 +51713,8 @@
   {
    "lower_hz": 1959900000,
    "upper_hz": 1979700000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51246,7 +51726,8 @@
   {
    "lower_hz": 1960000000,
    "upper_hz": 1980000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51258,7 +51739,8 @@
   {
    "lower_hz": 1980000000,
    "upper_hz": 1995000000,
-   "holder": "INMARSAT VENTURES LIMITED",
+   "holder": "Inmarsat Ventures Limited",
+   "holder_filed": "INMARSAT VENTURES LIMITED",
    "use": "Jordstasjon på luftfartøy",
    "group": "satellite",
    "direction": null,
@@ -51270,7 +51752,8 @@
   {
    "lower_hz": 2030000000,
    "upper_hz": 2040000000,
-   "holder": "SCHIBSTED PRODUCTS & TECHNOLOGY AS",
+   "holder": "Schibsted Products & Technology AS",
+   "holder_filed": "SCHIBSTED PRODUCTS & TECHNOLOGY AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51282,7 +51765,8 @@
   {
    "lower_hz": 2040000000,
    "upper_hz": 2050000000,
-   "holder": "SCHIBSTED PRODUCTS & TECHNOLOGY AS",
+   "holder": "Schibsted Products & Technology AS",
+   "holder_filed": "SCHIBSTED PRODUCTS & TECHNOLOGY AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51295,6 +51779,7 @@
    "lower_hz": 2040000000,
    "upper_hz": 2050000000,
    "holder": "TV 2 AS",
+   "holder_filed": "TV 2 AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51306,7 +51791,8 @@
   {
    "lower_hz": 2050000000,
    "upper_hz": 2060000000,
-   "holder": "NEP NORWAY AS",
+   "holder": "NEP Norway AS",
+   "holder_filed": "NEP NORWAY AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51319,6 +51805,7 @@
    "lower_hz": 2050000000,
    "upper_hz": 2060000000,
    "holder": "TV 2 AS",
+   "holder_filed": "TV 2 AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51330,7 +51817,8 @@
   {
    "lower_hz": 2060000000,
    "upper_hz": 2070000000,
-   "holder": "NEP NORWAY AS",
+   "holder": "NEP Norway AS",
+   "holder_filed": "NEP NORWAY AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51343,6 +51831,7 @@
    "lower_hz": 2060000000,
    "upper_hz": 2070000000,
    "holder": "TV 2 AS",
+   "holder_filed": "TV 2 AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51354,7 +51843,8 @@
   {
    "lower_hz": 2070000000,
    "upper_hz": 2080000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51366,7 +51856,8 @@
   {
    "lower_hz": 2080000000,
    "upper_hz": 2090000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51378,7 +51869,8 @@
   {
    "lower_hz": 2090000000,
    "upper_hz": 2100000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51390,7 +51882,8 @@
   {
    "lower_hz": 2110000000,
    "upper_hz": 2130000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51402,7 +51895,8 @@
   {
    "lower_hz": 2110300000,
    "upper_hz": 2130100000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51414,7 +51908,8 @@
   {
    "lower_hz": 2130000000,
    "upper_hz": 2150000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51426,7 +51921,8 @@
   {
    "lower_hz": 2130100000,
    "upper_hz": 2149900000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51438,7 +51934,8 @@
   {
    "lower_hz": 2135000000,
    "upper_hz": 2140000000,
-   "holder": "TELENOR MARITIME AS",
+   "holder": "Telenor Maritime AS",
+   "holder_filed": "TELENOR MARITIME AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51450,7 +51947,8 @@
   {
    "lower_hz": 2149900000,
    "upper_hz": 2169700000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51462,7 +51960,8 @@
   {
    "lower_hz": 2150000000,
    "upper_hz": 2170000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51474,7 +51973,8 @@
   {
    "lower_hz": 2200000000,
    "upper_hz": 2210000000,
-   "holder": "NEP NORWAY AS",
+   "holder": "NEP Norway AS",
+   "holder_filed": "NEP NORWAY AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51486,7 +51986,8 @@
   {
    "lower_hz": 2210000000,
    "upper_hz": 2220000000,
-   "holder": "NEP NORWAY AS",
+   "holder": "NEP Norway AS",
+   "holder_filed": "NEP NORWAY AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51499,6 +52000,7 @@
    "lower_hz": 2230000000,
    "upper_hz": 2240000000,
    "holder": "TV 2 AS",
+   "holder_filed": "TV 2 AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51511,6 +52013,7 @@
    "lower_hz": 2240000000,
    "upper_hz": 2250000000,
    "holder": "TV 2 AS",
+   "holder_filed": "TV 2 AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51523,6 +52026,7 @@
    "lower_hz": 2250000000,
    "upper_hz": 2260000000,
    "holder": "TV 2 AS",
+   "holder_filed": "TV 2 AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51534,7 +52038,8 @@
   {
    "lower_hz": 2260000000,
    "upper_hz": 2270000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51546,7 +52051,8 @@
   {
    "lower_hz": 2270000000,
    "upper_hz": 2280000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51558,7 +52064,8 @@
   {
    "lower_hz": 2280000000,
    "upper_hz": 2290000000,
-   "holder": "NORSK RIKSKRINGKASTING AS",
+   "holder": "Norsk rikskringkasting AS",
+   "holder_filed": "NORSK RIKSKRINGKASTING AS",
    "use": "Trådløs produksjon (PMSE)",
    "group": "broadcasting",
    "direction": null,
@@ -51570,7 +52077,8 @@
   {
    "lower_hz": 2500000000,
    "upper_hz": 2530000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51582,7 +52090,8 @@
   {
    "lower_hz": 2520000000,
    "upper_hz": 2540000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51594,7 +52103,8 @@
   {
    "lower_hz": 2530000000,
    "upper_hz": 2570000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "up",
@@ -51606,7 +52116,8 @@
   {
    "lower_hz": 2570000000,
    "upper_hz": 2620000000,
-   "holder": "ALTIBOX AS",
+   "holder": "Altibox AS",
+   "holder_filed": "ALTIBOX AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": null,
@@ -51618,7 +52129,8 @@
   {
    "lower_hz": 2620000000,
    "upper_hz": 2650000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51630,7 +52142,8 @@
   {
    "lower_hz": 2640000000,
    "upper_hz": 2660000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51642,7 +52155,8 @@
   {
    "lower_hz": 2650000000,
    "upper_hz": 2690000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": "down",
@@ -51654,7 +52168,8 @@
   {
    "lower_hz": 3400000000,
    "upper_hz": 3480000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": null,
@@ -51666,7 +52181,8 @@
   {
    "lower_hz": 3480000000,
    "upper_hz": 3580000000,
-   "holder": "ALTIBOX AS",
+   "holder": "Altibox AS",
+   "holder_filed": "ALTIBOX AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": null,
@@ -51678,7 +52194,8 @@
   {
    "lower_hz": 3580000000,
    "upper_hz": 3700000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": null,
@@ -51690,7 +52207,8 @@
   {
    "lower_hz": 3600000000,
    "upper_hz": 3700000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": null,
@@ -51702,7 +52220,8 @@
   {
    "lower_hz": 3700000000,
    "upper_hz": 3800000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Mobilnett",
    "group": "mobile",
    "direction": null,
@@ -51714,7 +52233,8 @@
   {
    "lower_hz": 5510000000,
    "upper_hz": 5610000000,
-   "holder": "KONGSBERG MARITIME AS",
+   "holder": "Kongsberg Maritime AS",
+   "holder_filed": "KONGSBERG MARITIME AS",
    "use": "Maritim kommunikasjon",
    "group": "maritime",
    "direction": null,
@@ -51726,7 +52246,8 @@
   {
    "lower_hz": 5852000000,
    "upper_hz": 5872000000,
-   "holder": "KYSTVERKET",
+   "holder": "Kystverket",
+   "holder_filed": "KYSTVERKET",
    "use": "Maritim kommunikasjon",
    "group": "maritime",
    "direction": null,
@@ -51738,7 +52259,8 @@
   {
    "lower_hz": 10004000000,
    "upper_hz": 10060000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51750,7 +52272,8 @@
   {
    "lower_hz": 10060000000,
    "upper_hz": 10150000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51762,7 +52285,8 @@
   {
    "lower_hz": 10150000000,
    "upper_hz": 10238000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51774,7 +52298,8 @@
   {
    "lower_hz": 10238000000,
    "upper_hz": 10266000000,
-   "holder": "ITEAM 1 AS",
+   "holder": "Iteam 1 AS",
+   "holder_filed": "ITEAM 1 AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51786,7 +52311,8 @@
   {
    "lower_hz": 10294000000,
    "upper_hz": 10322000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51798,7 +52324,8 @@
   {
    "lower_hz": 10354000000,
    "upper_hz": 10410000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51810,7 +52337,8 @@
   {
    "lower_hz": 10410000000,
    "upper_hz": 10500000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51822,7 +52350,8 @@
   {
    "lower_hz": 10500000000,
    "upper_hz": 10588000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51834,7 +52363,8 @@
   {
    "lower_hz": 10588000000,
    "upper_hz": 10616000000,
-   "holder": "ITEAM 1 AS",
+   "holder": "Iteam 1 AS",
+   "holder_filed": "ITEAM 1 AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51846,7 +52376,8 @@
   {
    "lower_hz": 10644000000,
    "upper_hz": 10672000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51858,7 +52389,8 @@
   {
    "lower_hz": 12751000000,
    "upper_hz": 12793000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51870,7 +52402,8 @@
   {
    "lower_hz": 12891000000,
    "upper_hz": 12975000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51882,7 +52415,8 @@
   {
    "lower_hz": 13017000000,
    "upper_hz": 13059000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51894,7 +52428,8 @@
   {
    "lower_hz": 13157000000,
    "upper_hz": 13241000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51906,7 +52441,8 @@
   {
    "lower_hz": 17100000000,
    "upper_hz": 17300000000,
-   "holder": "NORCE NORWEGIAN RESEARCH CENTRE AS",
+   "holder": "NORCE Norwegian Research Centre AS",
+   "holder_filed": "NORCE NORWEGIAN RESEARCH CENTRE AS",
    "use": "Radar",
    "group": "radiolocation",
    "direction": null,
@@ -51918,7 +52454,8 @@
   {
    "lower_hz": 17100000000,
    "upper_hz": 17300000000,
-   "holder": "STIFTELSEN NORGES GEOTEKNISKE INSTITUTT",
+   "holder": "Stiftelsen Norges Geotekniske Institutt",
+   "holder_filed": "STIFTELSEN NORGES GEOTEKNISKE INSTITUTT",
    "use": "Radar",
    "group": "radiolocation",
    "direction": null,
@@ -51930,7 +52467,8 @@
   {
    "lower_hz": 17706870000,
    "upper_hz": 18112500000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51942,7 +52480,8 @@
   {
    "lower_hz": 18648750000,
    "upper_hz": 18676250000,
-   "holder": "BANE NOR SF",
+   "holder": "Bane NOR SF",
+   "holder_filed": "BANE NOR SF",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51954,7 +52493,8 @@
   {
    "lower_hz": 18716870000,
    "upper_hz": 19122500000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51966,7 +52506,8 @@
   {
    "lower_hz": 19658750000,
    "upper_hz": 19686250000,
-   "holder": "BANE NOR SF",
+   "holder": "Bane NOR SF",
+   "holder_filed": "BANE NOR SF",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -51978,7 +52519,8 @@
   {
    "lower_hz": 22008000000,
    "upper_hz": 22036000000,
-   "holder": "BANE NOR SF",
+   "holder": "Bane NOR SF",
+   "holder_filed": "BANE NOR SF",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -51990,7 +52532,8 @@
   {
    "lower_hz": 22036000000,
    "upper_hz": 22064000000,
-   "holder": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+   "holder": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+   "holder_filed": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52002,7 +52545,8 @@
   {
    "lower_hz": 22064000000,
    "upper_hz": 22204000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52014,7 +52558,8 @@
   {
    "lower_hz": 22204000000,
    "upper_hz": 22288000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52026,7 +52571,8 @@
   {
    "lower_hz": 22288000000,
    "upper_hz": 22372000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52038,7 +52584,8 @@
   {
    "lower_hz": 22512000000,
    "upper_hz": 22533000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52050,7 +52597,8 @@
   {
    "lower_hz": 22533000000,
    "upper_hz": 22561000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52062,7 +52610,8 @@
   {
    "lower_hz": 22561000000,
    "upper_hz": 22589000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52074,7 +52623,8 @@
   {
    "lower_hz": 23016000000,
    "upper_hz": 23044000000,
-   "holder": "BANE NOR SF",
+   "holder": "Bane NOR SF",
+   "holder_filed": "BANE NOR SF",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52086,7 +52636,8 @@
   {
    "lower_hz": 23044000000,
    "upper_hz": 23072000000,
-   "holder": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+   "holder": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+   "holder_filed": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52098,7 +52649,8 @@
   {
    "lower_hz": 23072000000,
    "upper_hz": 23212000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52110,7 +52662,8 @@
   {
    "lower_hz": 23212000000,
    "upper_hz": 23296000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52122,7 +52675,8 @@
   {
    "lower_hz": 23296000000,
    "upper_hz": 23380000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52134,7 +52688,8 @@
   {
    "lower_hz": 23520000000,
    "upper_hz": 23541000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52146,7 +52701,8 @@
   {
    "lower_hz": 23541000000,
    "upper_hz": 23569000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52158,7 +52714,8 @@
   {
    "lower_hz": 23569000000,
    "upper_hz": 23597000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52170,7 +52727,8 @@
   {
    "lower_hz": 24591000000,
    "upper_hz": 24675000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52182,7 +52740,8 @@
   {
    "lower_hz": 24759000000,
    "upper_hz": 24843000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52194,7 +52753,8 @@
   {
    "lower_hz": 25109000000,
    "upper_hz": 25165000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52206,7 +52766,8 @@
   {
    "lower_hz": 25165000000,
    "upper_hz": 25221000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52218,7 +52779,8 @@
   {
    "lower_hz": 25221000000,
    "upper_hz": 25277000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52230,7 +52792,8 @@
   {
    "lower_hz": 25389000000,
    "upper_hz": 25445000000,
-   "holder": "STATNETT SF",
+   "holder": "Statnett SF",
+   "holder_filed": "STATNETT SF",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52242,7 +52805,8 @@
   {
    "lower_hz": 25599000000,
    "upper_hz": 25683000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52254,7 +52818,8 @@
   {
    "lower_hz": 25767000000,
    "upper_hz": 25851000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52266,7 +52831,8 @@
   {
    "lower_hz": 26117000000,
    "upper_hz": 26173000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52278,7 +52844,8 @@
   {
    "lower_hz": 26173000000,
    "upper_hz": 26229000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52290,7 +52857,8 @@
   {
    "lower_hz": 26229000000,
    "upper_hz": 26285000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52302,7 +52870,8 @@
   {
    "lower_hz": 26397000000,
    "upper_hz": 26453000000,
-   "holder": "STATNETT SF",
+   "holder": "Statnett SF",
+   "holder_filed": "STATNETT SF",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52314,7 +52883,8 @@
   {
    "lower_hz": 27996500000,
    "upper_hz": 28052500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52326,7 +52896,8 @@
   {
    "lower_hz": 28052500000,
    "upper_hz": 28108500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52338,7 +52909,8 @@
   {
    "lower_hz": 28108500000,
    "upper_hz": 28164500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52350,7 +52922,8 @@
   {
    "lower_hz": 28164500000,
    "upper_hz": 28220500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52362,7 +52935,8 @@
   {
    "lower_hz": 28332500000,
    "upper_hz": 28444500000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52374,7 +52948,8 @@
   {
    "lower_hz": 29004500000,
    "upper_hz": 29060500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52386,7 +52961,8 @@
   {
    "lower_hz": 29060500000,
    "upper_hz": 29116500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52398,7 +52974,8 @@
   {
    "lower_hz": 29116500000,
    "upper_hz": 29172500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52410,7 +52987,8 @@
   {
    "lower_hz": 29172500000,
    "upper_hz": 29228500000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52422,7 +53000,8 @@
   {
    "lower_hz": 29340500000,
    "upper_hz": 29452500000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52434,7 +53013,8 @@
   {
    "lower_hz": 32039000000,
    "upper_hz": 32095000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52446,7 +53026,8 @@
   {
    "lower_hz": 32095000000,
    "upper_hz": 32151000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52458,7 +53039,8 @@
   {
    "lower_hz": 32151000000,
    "upper_hz": 32207000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52470,7 +53052,8 @@
   {
    "lower_hz": 32207000000,
    "upper_hz": 32543000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52482,7 +53065,8 @@
   {
    "lower_hz": 32851000000,
    "upper_hz": 32907000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52494,7 +53078,8 @@
   {
    "lower_hz": 32907000000,
    "upper_hz": 32963000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52506,7 +53091,8 @@
   {
    "lower_hz": 32963000000,
    "upper_hz": 33019000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52518,7 +53104,8 @@
   {
    "lower_hz": 33019000000,
    "upper_hz": 33355000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52530,7 +53117,8 @@
   {
    "lower_hz": 37058000000,
    "upper_hz": 37170000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52542,7 +53130,8 @@
   {
    "lower_hz": 37170000000,
    "upper_hz": 37226000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52554,7 +53143,8 @@
   {
    "lower_hz": 37394000000,
    "upper_hz": 37506000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52566,7 +53156,8 @@
   {
    "lower_hz": 37730000000,
    "upper_hz": 37842000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52578,7 +53169,8 @@
   {
    "lower_hz": 37842000000,
    "upper_hz": 37898000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52590,7 +53182,8 @@
   {
    "lower_hz": 37898000000,
    "upper_hz": 37954000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52602,7 +53195,8 @@
   {
    "lower_hz": 37954000000,
    "upper_hz": 38010000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52614,7 +53208,8 @@
   {
    "lower_hz": 38010000000,
    "upper_hz": 38066000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52626,7 +53221,8 @@
   {
    "lower_hz": 38066000000,
    "upper_hz": 38122000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52638,7 +53234,8 @@
   {
    "lower_hz": 38122000000,
    "upper_hz": 38178000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52650,7 +53247,8 @@
   {
    "lower_hz": 38318000000,
    "upper_hz": 38430000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52662,7 +53260,8 @@
   {
    "lower_hz": 38430000000,
    "upper_hz": 38486000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52674,7 +53273,8 @@
   {
    "lower_hz": 38654000000,
    "upper_hz": 38766000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52686,7 +53286,8 @@
   {
    "lower_hz": 38990000000,
    "upper_hz": 39102000000,
-   "holder": "ICE COMMUNICATION NORGE AS",
+   "holder": "Ice Communication Norge AS",
+   "holder_filed": "ICE COMMUNICATION NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52698,7 +53299,8 @@
   {
    "lower_hz": 39102000000,
    "upper_hz": 39158000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52710,7 +53312,8 @@
   {
    "lower_hz": 39158000000,
    "upper_hz": 39214000000,
-   "holder": "GLOBALCONNECT AS",
+   "holder": "GlobalConnect AS",
+   "holder_filed": "GLOBALCONNECT AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52722,7 +53325,8 @@
   {
    "lower_hz": 39214000000,
    "upper_hz": 39270000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52734,7 +53338,8 @@
   {
    "lower_hz": 39270000000,
    "upper_hz": 39326000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52746,7 +53351,8 @@
   {
    "lower_hz": 39326000000,
    "upper_hz": 39382000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52758,7 +53364,8 @@
   {
    "lower_hz": 39382000000,
    "upper_hz": 39438000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52770,7 +53377,8 @@
   {
    "lower_hz": 40550000000,
    "upper_hz": 40606000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52782,7 +53390,8 @@
   {
    "lower_hz": 40606000000,
    "upper_hz": 40662000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52794,7 +53403,8 @@
   {
    "lower_hz": 40662000000,
    "upper_hz": 40718000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52806,7 +53416,8 @@
   {
    "lower_hz": 40718000000,
    "upper_hz": 40774000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52818,7 +53429,8 @@
   {
    "lower_hz": 40774000000,
    "upper_hz": 40830000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52830,7 +53442,8 @@
   {
    "lower_hz": 40830000000,
    "upper_hz": 40886000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52842,7 +53455,8 @@
   {
    "lower_hz": 41502000000,
    "upper_hz": 41558000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52854,7 +53468,8 @@
   {
    "lower_hz": 41558000000,
    "upper_hz": 41614000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52866,7 +53481,8 @@
   {
    "lower_hz": 41614000000,
    "upper_hz": 41670000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52878,7 +53494,8 @@
   {
    "lower_hz": 41670000000,
    "upper_hz": 41726000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52890,7 +53507,8 @@
   {
    "lower_hz": 41726000000,
    "upper_hz": 41782000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52902,7 +53520,8 @@
   {
    "lower_hz": 41782000000,
    "upper_hz": 41838000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52914,7 +53533,8 @@
   {
    "lower_hz": 41838000000,
    "upper_hz": 41894000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52926,7 +53546,8 @@
   {
    "lower_hz": 41894000000,
    "upper_hz": 41950000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "down",
@@ -52938,7 +53559,8 @@
   {
    "lower_hz": 42050000000,
    "upper_hz": 42106000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52950,7 +53572,8 @@
   {
    "lower_hz": 42106000000,
    "upper_hz": 42162000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52962,7 +53585,8 @@
   {
    "lower_hz": 42162000000,
    "upper_hz": 42218000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52974,7 +53598,8 @@
   {
    "lower_hz": 42218000000,
    "upper_hz": 42274000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52986,7 +53611,8 @@
   {
    "lower_hz": 42274000000,
    "upper_hz": 42330000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -52998,7 +53624,8 @@
   {
    "lower_hz": 42330000000,
    "upper_hz": 42386000000,
-   "holder": "TELENOR NORGE AS",
+   "holder": "Telenor Norge AS",
+   "holder_filed": "TELENOR NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53010,7 +53637,8 @@
   {
    "lower_hz": 43002000000,
    "upper_hz": 43058000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53022,7 +53650,8 @@
   {
    "lower_hz": 43058000000,
    "upper_hz": 43114000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53034,7 +53663,8 @@
   {
    "lower_hz": 43114000000,
    "upper_hz": 43170000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53046,7 +53676,8 @@
   {
    "lower_hz": 43170000000,
    "upper_hz": 43226000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53058,7 +53689,8 @@
   {
    "lower_hz": 43226000000,
    "upper_hz": 43282000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53070,7 +53702,8 @@
   {
    "lower_hz": 43282000000,
    "upper_hz": 43338000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53082,7 +53715,8 @@
   {
    "lower_hz": 43338000000,
    "upper_hz": 43394000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53094,7 +53728,8 @@
   {
    "lower_hz": 43394000000,
    "upper_hz": 43450000000,
-   "holder": "TELIA NORGE AS",
+   "holder": "Telia Norge AS",
+   "holder_filed": "TELIA NORGE AS",
    "use": "Radiolinje",
    "group": "fixed",
    "direction": "up",
@@ -53110,7 +53745,7 @@
     "lower_hz": 255000,
     "upper_hz": 435000,
     "use": "Radiofyr for luftfart (NDB)",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 283500,
@@ -53140,7 +53775,7 @@
     "lower_hz": 505000,
     "upper_hz": 526500,
     "use": "Radiofyr for luftfart (NDB)",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 505000,
@@ -53193,8 +53828,8 @@
    {
     "lower_hz": 2850000,
     "upper_hz": 3155000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 3155000,
@@ -53205,8 +53840,8 @@
    {
     "lower_hz": 3400000,
     "upper_hz": 3500000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 3500000,
@@ -53217,8 +53852,8 @@
    {
     "lower_hz": 3800000,
     "upper_hz": 3950000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 4000000,
@@ -53241,14 +53876,14 @@
    {
     "lower_hz": 4650000,
     "upper_hz": 4850000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 5450000,
     "upper_hz": 5730000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 6200000,
@@ -53265,8 +53900,8 @@
    {
     "lower_hz": 6525000,
     "upper_hz": 6765000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 8100000,
@@ -53283,20 +53918,20 @@
    {
     "lower_hz": 8815000,
     "upper_hz": 9040000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 10005000,
     "upper_hz": 10100000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 11175000,
     "upper_hz": 11400000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 12230000,
@@ -53313,14 +53948,14 @@
    {
     "lower_hz": 13200000,
     "upper_hz": 13360000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 15010000,
     "upper_hz": 15100000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 16360000,
@@ -53337,8 +53972,8 @@
    {
     "lower_hz": 17900000,
     "upper_hz": 18030000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 18168000,
@@ -53367,8 +54002,8 @@
    {
     "lower_hz": 21924000,
     "upper_hz": 22000000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 22000000,
@@ -53385,8 +54020,8 @@
    {
     "lower_hz": 23200000,
     "upper_hz": 23350000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 25070000,
@@ -53416,31 +54051,31 @@
     "lower_hz": 74800000,
     "upper_hz": 75200000,
     "use": "Instrumentlandingssystem (ILS)",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 108000000,
     "upper_hz": 117975000,
     "use": "Instrumentlandingssystem (ILS)",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 108000000,
     "upper_hz": 117975000,
     "use": "Bakkebasert satellittstøtte for landing (GBAS)",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 108000000,
     "upper_hz": 117975000,
     "use": "VOR-fyr",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 108000000,
     "upper_hz": 121450000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 121450000,
@@ -53451,8 +54086,8 @@
    {
     "lower_hz": 121550000,
     "upper_hz": 137000000,
-    "use": "Flyradio",
-    "kind": "aviation"
+    "use": "Luftfartskommunikasjon",
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 154000000,
@@ -53494,7 +54129,7 @@
     "lower_hz": 328600000,
     "upper_hz": 335400000,
     "use": "Instrumentlandingssystem (ILS)",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 406000000,
@@ -53518,37 +54153,37 @@
     "lower_hz": 1164000000,
     "upper_hz": 1215000000,
     "use": "Flynavigasjon",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 2300000000,
     "upper_hz": 2400000000,
     "use": "Telemetri for luftfart",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 2700000000,
     "upper_hz": 2900000000,
     "use": "Flynavigasjon",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 4200000000,
     "upper_hz": 4400000000,
     "use": "Radiohøydemålere",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 5030000000,
     "upper_hz": 5091000000,
     "use": "Mikrobølgelandingssystem (MLS)",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 5150000000,
     "upper_hz": 5250000000,
     "use": "Telemetri for luftfart",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 5250000000,
@@ -53560,13 +54195,13 @@
     "lower_hz": 8500000000,
     "upper_hz": 10000000000,
     "use": "Flynavigasjon",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 13250000000,
     "upper_hz": 13750000000,
     "use": "Dopplernavigasjon i fly",
-    "kind": "aviation"
+    "kind": "aeronautical"
    },
    {
     "lower_hz": 13250000000,
@@ -53578,7 +54213,7 @@
     "lower_hz": 15400000000,
     "upper_hz": 15700000000,
     "use": "Dopplernavigasjon i fly",
-    "kind": "aviation"
+    "kind": "aeronautical"
    }
   ],
   "frequencies": [
@@ -53615,7 +54250,7 @@
    {
     "hz": 3023000,
     "use": "Søk og redning, fly og skip",
-    "kind": "aviation",
+    "kind": "aeronautical",
     "footnote": "5.115"
    },
    {
@@ -53639,7 +54274,7 @@
    {
     "hz": 5680000,
     "use": "Søk og redning, fly og skip",
-    "kind": "aviation",
+    "kind": "aeronautical",
     "footnote": "5.115"
    },
    {
@@ -53735,19 +54370,19 @@
    {
     "hz": 75000000,
     "use": "Merkefyr for innflyging",
-    "kind": "aviation",
+    "kind": "aeronautical",
     "footnote": "5.180"
    },
    {
     "hz": 121500000,
     "use": "Nødfrekvens for luftfart",
-    "kind": "aviation",
+    "kind": "aeronautical",
     "footnote": "5.200"
    },
    {
     "hz": 123100000,
     "use": "Hjelpefrekvens for søk og redning",
-    "kind": "aviation",
+    "kind": "aeronautical",
     "footnote": "5.200"
    },
    {
@@ -53765,7 +54400,7 @@
    {
     "hz": 243000000,
     "use": "Redningsutstyr og overlevelsesfartøy",
-    "kind": "aviation",
+    "kind": "aeronautical",
     "footnote": "5.256"
    }
   ]
@@ -56901,6 +57536,7 @@
     "nødnettet"
    ],
    "holder": "(DSB)",
+   "use": "Nød- og beredskapssamband",
    "says": "Nødnett er det felles radiosambandet for nød- og beredskapsetatene. Direktoratet for samfunnssikkerhet og beredskap (DSB) har tillatelsen."
   },
   {
@@ -56913,6 +57549,7 @@
     "ambulanse"
    ],
    "holder": "(DSB)",
+   "use": "Nød- og beredskapssamband",
    "says": "Politi, brannvesen og ambulansetjenesten bruker Nødnett, som DSB har tillatelsen til. Treffene viser hele Nødnett, ikke kanalene til én etat."
   },
   {

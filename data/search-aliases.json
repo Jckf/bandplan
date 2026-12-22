@@ -1,14 +1,16 @@
 {
- "note": "Everyday names that the sources do not use, for the search field. Hand-maintained. Each entry is this project's own statement, not Nkom's: 'holder' must occur in a licence holder's name in nkom/licences.json, and 'says' is shown above the results so the reader sees why they matched.",
+ "note": "Everyday names that the sources do not use, for the search field. Hand-maintained. Each entry is this project's own statement, not Nkom's: 'holder' must occur in a licence holder's name as filed in nkom/licences.json, 'use' (optional) keeps only the licences for that use, and 'says' is shown above the results so the reader sees why they matched.",
  "aliases": [
   {
    "words": ["nødnett", "nødnettet"],
    "holder": "(DSB)",
+   "use": "Nød- og beredskapssamband",
    "says": "Nødnett er det felles radiosambandet for nød- og beredskapsetatene. Direktoratet for samfunnssikkerhet og beredskap (DSB) har tillatelsen."
   },
   {
    "words": ["politi", "politiet", "brann", "brannvesen", "brannvesenet", "ambulanse"],
    "holder": "(DSB)",
+   "use": "Nød- og beredskapssamband",
    "says": "Politi, brannvesen og ambulansetjenesten bruker Nødnett, som DSB har tillatelsen til. Treffene viser hele Nødnett, ikke kanalene til én etat."
   },
   {

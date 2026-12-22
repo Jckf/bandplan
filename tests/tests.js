@@ -109,6 +109,8 @@ check("a licence holder is found", found("bane nor").Tillatelser.some((h) => h.l
 check("a type of use is found", found("beredskap").Tillatelser.length > 0, true);
 check("an everyday name finds the holder it stands for", found("nødnett").Tillatelser.some((h) => h.lo === 380 * MHZ && /DSB/.test(h.title)), true);
 check("and says why", searchNames("Nødnett").notes.length, 1);
+check("Nødnett is the emergency network, not every licence of DSB", found("nødnett").Tillatelser.map((h) => [h.lo / MHZ, h.hi / MHZ]), [[380, 385], [390, 395]]);
+check("holders are named for reading", found("bane nor").Tillatelser[0].title, "Bane NOR SF");
 check("an alias is a whole search, not a part of one", searchNames("nødnett oslo").groups, []);
 check("band plan usage is found", found("beacon")["Båndplan for radioamatører"].length > 0 && found("radiofyr")["Båndplan for radioamatører"].length > 0, true);
 check("a repeater channel is found", found("repeater")["Båndplan for radioamatører"].some((h) => h.lo === h.hi), true);
