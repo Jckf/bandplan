@@ -1,6 +1,6 @@
 // The answer and the detail blocks below the spectrum.
 
-import { esc, num, fmtFreq, fmtRange, fmtSize, fmtDate, freqUnit, listAnd } from "./format.js";
+import { esc, num, fmtFreq, fmtRange, fmtSize, fmtChannel, fmtDate, freqUnit, listAnd } from "./format.js";
 import { model, exemptIn, masksIn, conditionsFor, zonesIn, licencesIn, seaAirIn, airportsIn } from "./model.js";
 import { hitQuery } from "./search.js";
 import { PLAN_GROUPS, STATUS } from "./palette.js";
@@ -170,7 +170,7 @@ function usersBlock(lo, hi = lo) {
   const byHolder = new Map();
   for (const l of licences) byHolder.set(l.holder, [...(byHolder.get(l.holder) || []), l]);
   const holders = [...byHolder].map(([holder, list]) => `<li><b>${esc(holder)}</b><ul class="plain">${list.map((l) =>
-    `<li>${fmtRange(l.lower_hz, l.upper_hz)}${DIRECTION[l.direction] || ""}: ${esc(l.use)}, ${esc(where(l))}, ${until(l)}</li>`).join("")}</ul></li>`).join("");
+    `<li>${fmtChannel(l.lower_hz, l.upper_hz)}${DIRECTION[l.direction] || ""}: ${esc(l.use)}, ${esc(where(l))}, ${until(l)}</li>`).join("")}</ul></li>`).join("");
   const sea = [
     ...points.map((p) => `<li><b>${fmtFreq(p.hz)}</b>: ${esc(p.use)} <span class="ref">ITU ${esc(p.footnote)}</span></li>`),
     ...bands.map((b) => `<li>${fmtRange(b.lower_hz, b.upper_hz)}: ${esc(b.use)}</li>`),

@@ -4,7 +4,7 @@
 import { model, load, parseQuery, segFor, rulesAt, ruleActive, exemptIn, mergeIntervals, licencesIn, seaAirIn, airportsIn } from "../assets/js/model.js";
 import { searchNames } from "../assets/js/search.js";
 import { frequencyVerdict, rangeVerdict } from "../assets/js/verdict.js";
-import { fmtFreq, fmtRange, num } from "../assets/js/format.js";
+import { fmtFreq, fmtRange, fmtChannel, num } from "../assets/js/format.js";
 import { MARKERS, LANES } from "../assets/js/palette.js";
 
 const results = [];
@@ -22,6 +22,8 @@ await load("../data/bandplan.json");
 check("decimal comma", num(145.5), "145,5");
 check("kHz below 30 MHz", fmtFreq(7.074 * MHZ), "7074 kHz");
 check("range in MHz", fmtRange(144 * MHZ, 146 * MHZ), "144–146 MHz");
+check("a narrow range is a channel", fmtChannel(138.0375 * MHZ, 138.0625 * MHZ), "138,05 MHz, 25 kHz båndbredde (138,0375–138,0625 MHz)");
+check("a wide range is its edges", fmtChannel(791 * MHZ, 801 * MHZ), "791–801 MHz, 10 MHz bredt");
 
 // What the search field understands
 check("frequency defaults to MHz", parseQuery("145,500"), { hz: 145.5 * MHZ });

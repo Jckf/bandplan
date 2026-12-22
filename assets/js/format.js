@@ -42,6 +42,16 @@ export function fmtSize(hz, decimals) {
   return `${num(hz / u, decimals)} ${name}`;
 }
 
+// A narrow range reads better as a channel: its centre frequency and width,
+// then the edges. A wide one as its edges and width.
+const CHANNEL_MAX_HZ = 2e6;
+export function fmtChannel(lo, hi) {
+  const width = fmtSize(hi - lo);
+  return hi - lo <= CHANNEL_MAX_HZ
+    ? `${fmtFreq((lo + hi) / 2)}, ${width} båndbredde (${fmtRange(lo, hi)})`
+    : `${fmtRange(lo, hi)}, ${width} bredt`;
+}
+
 export function fmtDate(iso) {
   return iso.split("-").reverse().join(".");
 }
