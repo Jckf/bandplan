@@ -36,6 +36,9 @@ export const ruleActive = (r, day = today()) =>
 
 // The IARU plans are in English and the NRRL plans in Norwegian. The page shows
 // one wording; the data keeps what the source says.
+// What a band plan part is for, as the search knows it. The legend has the same names.
+const PLAN_KINDS = { cw: "telegrafi", narrow: "smalbånd digitalt", fm: "FM DV repeater", beacon: "radiofyr", satellite: "satellitt", tv: "amatør-TV" };
+
 const MODE_NB = {
   "all modes": "Alle modulasjonstyper", "all mode": "Alle modulasjonstyper", "all modes (1)": "Alle modulasjonstyper",
   "cw": "Telegrafi", "narrow band modes": "Smalbånd", "cw, narrow band modes": "Telegrafi, smalbånd",
@@ -216,8 +219,8 @@ export function parseQuery(text) {
 }
 
 // Search by name: airports and their units, licence holders and what they use
-// the frequencies for, uses at sea and in the air, and licence-exempt use.
-// Every word must occur; "pmr446" also finds "PMR 446".
+// the frequencies for, uses at sea and in the air, the amateur band plan and
+// licence-exempt use. Every word must occur; "pmr446" also finds "PMR 446".
 // An everyday name from the alias list also finds the holder it stands for.
 // Returns { groups, notes }: groups of hits, each { title, detail, lo, hi }
 // with lo === hi for a single frequency, and what the aliases say.
@@ -227,6 +230,13 @@ export function searchNames(text, day = today()) {
   if (squashed.length < 2) return { groups: [], notes: [] };
   const aliases = model.aliases.filter((a) => words.length === 1 && a.words.includes(words[0]));
   const alias = (l) => aliases.some((a) => l.holder.includes(a.holder));
+  const bandName = (lo) => { const b = bandAt(lo); return b ? `${b.name}-båndet` : ""; };
+  // A band plan part matches on a line of its usage, else on its mode or kind.
+  const planHit = (p) => {
+    const lines = [].concat(p.usage || []).filter((line) => has(line));
+    const title = lines.length ? lines.join("; ") : has(p.mode, PLAN_KINDS[p.cls]) ? p.mode : null;
+    return title && { title, detail: bandName(p.lo), lo: p.lo, hi: p.hi };
+  };
   const has = (...fields) => {
     const texts = fields.filter(Boolean).map((f) => f.toLowerCase());
     const hay = texts.join(" ");
@@ -245,6 +255,11 @@ export function searchNames(text, day = today()) {
     ["Sjøfart og luftfart", [
       ...model.seaAir.points.filter((p) => has(p.use)).map((p) => ({ title: p.use, detail: "", lo: p.hz, hi: p.hz })),
       ...model.seaAir.bands.filter((b) => has(b.use)).map((b) => ({ title: b.use, detail: "", lo: b.lower_hz, hi: b.upper_hz })),
+    ].sort(byFreq)],
+    ["Båndplan for radioamatører", [
+      ...[...model.planSegs, ...model.planPoints].map(planHit).filter(Boolean),
+      ...model.channels.filter((c) => has(c.name, c.section, c.mode, ...[].concat(c.usage || [])))
+        .map((c) => ({ title: `${c.section}: ${c.name}`, detail: c.mode || "", lo: c.frequency_hz, hi: c.frequency_hz })),
     ].sort(byFreq)],
     ["Uten egen tillatelse", model.exempt.filter((p) => has(p.title, p.text)).map((p) => {
       const all = p.ranges.length ? p.ranges.flat() : p.channels;

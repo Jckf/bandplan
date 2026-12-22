@@ -110,6 +110,8 @@ check("a type of use is found", found("beredskap").Tillatelser.length > 0, true)
 check("an everyday name finds the holder it stands for", found("nødnett").Tillatelser.some((h) => h.lo === 380 * MHZ && /DSB/.test(h.title)), true);
 check("and says why", searchNames("Nødnett").notes.length, 1);
 check("an alias is a whole search, not a part of one", searchNames("nødnett oslo").groups, []);
+check("band plan usage is found", found("beacon")["Båndplan for radioamatører"].length > 0 && found("radiofyr")["Båndplan for radioamatører"].length > 0, true);
+check("a repeater channel is found", found("repeater")["Båndplan for radioamatører"].some((h) => h.lo === h.hi), true);
 check("PMR446 is found without the space", found("pmr446")["Uten egen tillatelse"].some((h) => h.lo === 446 * MHZ), true);
 check("letters from two neighbouring words are not a hit", found("tog").Flyplasser, undefined);
 check("nothing for nonsense", searchNames("xyzzy").groups, []);
