@@ -4,13 +4,7 @@ import { esc, num, fmtFreq, fmtRange, fmtSize, fmtChannel, fmtDate, freqUnit, li
 import { model, exemptIn, masksIn, conditionsFor, zonesIn, licencesIn, seaAirIn, airportsIn } from "./model.js";
 import { hitQuery } from "./search.js";
 import { PLAN_GROUPS, STATUS } from "./palette.js";
-import { frequencyVerdict, rangeVerdict, LICENCE, powerUnit } from "./verdict.js";
-
-const LEVELS = {
-  itu_region1: "ITUs tabell for Region 1",
-  eca: "den europeiske tabellen",
-  norway: "Nkoms frekvensplan",
-};
+import { frequencyVerdict, rangeVerdict, LICENCE, LEVELS, powerUnit } from "./verdict.js";
 
 // Both regulations leave out part of the spectrum around Ny-Ålesund.
 const zoneNote = (lo, hi = lo) => zonesIn(lo, hi).map((z) =>
@@ -19,7 +13,8 @@ const zoneNote = (lo, hi = lo) => zonesIn(lo, hi).map((z) =>
 const statusWord = (s) => STATUS[s][0].toLowerCase();
 const capital = (s) => s[0].toUpperCase() + s.slice(1);
 
-// Turns the build script's note codes into sentences.
+// Turns the build script's note codes into sentences. The answer itself says
+// where the tables have the amateur service and the regulation does not open for it.
 function noteText(n) {
   if (n.code === "not_allocated") {
     if (n.level === "norway") return "Forskriften åpner for amatører her, men Nkoms frekvensplan har ingen tildeling til amatørtjenesten.";
@@ -29,10 +24,6 @@ function noteText(n) {
   if (n.code === "status_differs") {
     return `${capital(LEVELS[n.level])} har amatørtjenesten som ${statusWord(n.status)}, mens forskriften sier ${n.regulation.map(statusWord).join("/")}.`
       + (n.level === "norway" ? " Forskriften gjelder." : "");
-  }
-  if (n.code === "not_opened") {
-    if (!n.levels.length) return "Bare amatørsatellittjenesten står i tabellene her. Forskriften åpner ikke for sending.";
-    return `Amatørtjenesten står i ${listAnd(n.levels.map((l) => LEVELS[l]))}, men forskriften åpner ikke dette området for sending.`;
   }
   return "";
 }

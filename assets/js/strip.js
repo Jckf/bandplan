@@ -6,6 +6,7 @@ import { model, findSeg, segFor, rulesAt, planAt, exemptIn, licencesIn, seaAirIn
 import { PLAN_GROUPS, LANES, MARKERS, STATUS, NARROW_SCREEN } from "./palette.js";
 import { createRenderer, LANE_GAP, AXIS_H, NAME_H, BANDS_H, TAG_H, AIRPORT_SPAN } from "./strip-draw.js";
 import { attachInput } from "./strip-input.js";
+import { notOpened } from "./verdict.js";
 
 const LOG_MIN = Math.log10(MIN_HZ);
 const LOG_MAX = Math.log10(MAX_HZ);
@@ -132,6 +133,9 @@ export function createStrip(canvas, tip, ui, on) {
   const rowAt = (y) => v.rows.find((r) => y < r.y + r.h);
   const bandLabelAt = (x, y) => v.bandLabels.find((l) => x >= l.x0 && x <= l.x1 && y >= l.y0 && y <= l.y1);
 
+  // In the tables for the amateur service, but not opened for sending by the regulation.
+  const allocated = (seg) => !!notOpened(seg);
+
   function describe(x, y) {
     const hz = v.hzAt(x), seg = findSeg(hz);
     const lane = v.lanes[v.tops.findIndex((t, i) => y >= t && y < t + v.lanes[i].h)];
@@ -147,7 +151,8 @@ export function createStrip(canvas, tip, ui, on) {
     if (lane.key === "regulation") {
       const r = rulesAt(seg).filter((q) => q.licence === ui.licence);
       if (r.length) lines.push(`${fmtRange(...r[0].regulation_band_hz)}: ${STATUS[r[0].status][0].toLowerCase()}, ${num(r[0].max_power_w)} ${r[0].power_reference === "e.i.r.p." ? "W e.i.r.p." : "W"}`);
-      else lines.push(rulesAt(seg).length ? "Krever full lisens" : "Ikke åpent for radioamatører");
+      else if (rulesAt(seg).length) lines.push("Krever full lisens");
+      else lines.push(...(allocated(seg) ? ["Tildelt amatørtjenesten i frekvenstabellene,", "men forskriften åpner ikke for sending her"] : ["Ikke åpent for radioamatører"]));
     } else if (lane.key === "exempt") {
       const found = exemptIn(hz);
       for (const p of found.slice(0, 4)) lines.push(p.title + (p.limit ? `, ${p.limit}` : ""));
@@ -174,6 +179,7 @@ export function createStrip(canvas, tip, ui, on) {
       const list = seg.allocations[lane.key];
       if (!list.length) lines.push("Ikke tildelt");
       for (const al of list) lines.push(model.services[al.service].nb + (al.status === "secondary" ? " (sekundær)" : ""));
+      if (allocated(seg) && list.some((al) => model.services[al.service].class === "amateur")) lines.push("Forskriften åpner ikke for amatørsending her");
     }
     return [`${fmtFreq(v.snap(hz))}, ${lane.label}`, lines];
   }

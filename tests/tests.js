@@ -60,6 +60,8 @@ check("1270 MHz with limited licence", answer(1270, "limited"), "Krever full lis
 check("100 MHz", answer(100), "Ikke åpent for radioamatører");
 check("100 MHz names the licence requirement", frequencyVerdict(100 * MHZ, "full").why.includes("frekvenstillatelse fra Nkom"), true);
 check("433,5 MHz points to licence-free use", frequencyVerdict(433.5 * MHZ, "limited", "2026-12-21").cls, "yes");
+check("3500 MHz says the plan has the amateur service where the regulation does not", /den europeiske tabellen og Nkoms frekvensplan.*forskriften som gjelder/.test(frequencyVerdict(3500 * MHZ, "full").why), true);
+check("3405 MHz is in the part the regulation opens", answer(3405), "Du kan sende her");
 check("866 MHz points to licence-free use", frequencyVerdict(866 * MHZ, "full").why.includes("uten egen tillatelse"), true);
 check("1270 MHz before 2028: 300 W", frequencyVerdict(1270 * MHZ, "full", "2027-12-31").why.includes("300 W"), true);
 check("1270 MHz from 2028: 0,02 W", frequencyVerdict(1270 * MHZ, "full", "2028-01-01").why.includes("0,02 W"), true);
@@ -81,6 +83,7 @@ check("140–150 MHz", rangeAnswer(140, 150), "Du kan sende i deler av området"
 check("140–150 MHz lists the open part", rangeVerdict(140 * MHZ, 150 * MHZ, "full", "2026-12-21").why, "Åpent med full lisens: 144–146 MHz.");
 check("1240–1300 MHz with limited licence", rangeAnswer(1240, 1300, "limited"), "Krever full lisens");
 check("100–101 MHz", rangeAnswer(100, 101), "Ikke åpent for radioamatører");
+check("3450–3550 MHz says the same of a range", /Nkoms frekvensplan i dette området/.test(rangeVerdict(3450 * MHZ, 3550 * MHZ, "full", "2026-12-21").why), true);
 
 // Licence-exempt use
 check("433,5 MHz has licence-exempt provisions", exemptIn(433.5 * MHZ).length > 0, true);
