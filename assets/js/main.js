@@ -15,13 +15,13 @@ const DEFAULT_MARKERS = ["itu"];
 
 function savedFlag(name, fallback) {
   let saved = null;
-  try { saved = localStorage.getItem(name); } catch (e) { /* private mode */ }
+  try { saved = localStorage.getItem(name); } catch { /* private mode */ }
   return saved == null ? fallback : saved === "1";
 }
 
 function savedKeys(name, items, fallback) {
   let saved = null;
-  try { saved = localStorage.getItem(name); } catch (e) { /* private mode */ }
+  try { saved = localStorage.getItem(name); } catch { /* private mode */ }
   return new Set(saved == null ? fallback : saved.split(",").filter((k) => items.some((it) => it.key === k)));
 }
 
@@ -201,7 +201,7 @@ strip.setDragMode(ui.dragMode);
 $("auto-zoom").checked = ui.autoZoom;
 $("auto-zoom").addEventListener("change", (e) => {
   ui.autoZoom = e.target.checked;
-  try { localStorage.setItem("autozoom", ui.autoZoom ? "1" : "0"); } catch (err) { /* private mode */ }
+  try { localStorage.setItem("autozoom", ui.autoZoom ? "1" : "0"); } catch { /* private mode */ }
 });
 
 document.addEventListener("themechange", () => strip.retheme());
@@ -213,7 +213,7 @@ function renderPicker(box, items, chosen, storageKey) {
     `<label><input type="checkbox" value="${it.key}"${chosen.has(it.key) ? " checked" : ""}><b>${it.label}</b><span>${it.what}</span></label>`).join(""));
   box.addEventListener("change", (e) => {
     if (e.target.checked) chosen.add(e.target.value); else chosen.delete(e.target.value);
-    try { localStorage.setItem(storageKey, [...chosen].join(",")); } catch (err) { /* private mode */ }
+    try { localStorage.setItem(storageKey, [...chosen].join(",")); } catch { /* private mode */ }
     strip.relayout();
   });
 }

@@ -73,9 +73,9 @@ export async function load(url) {
   for (const s of data.segments) {
     const am = s.amateur;
     if (!am || !am.regulation) continue;
-    for (const r of am.regulation.rules) {
-      const key = `${r.licence}|${r.regulation_band_hz}|${r.valid_from || ""}`;
-      if (!rules.has(key)) rules.set(key, { ...r, lo: r.regulation_band_hz[0], hi: r.regulation_band_hz[1] });
+    for (const rule of am.regulation.rules) {
+      const key = `${rule.licence}|${rule.regulation_band_hz}|${rule.valid_from || ""}`;
+      if (!rules.has(key)) rules.set(key, { ...rule, lo: rule.regulation_band_hz[0], hi: rule.regulation_band_hz[1] });
     }
     const bp = am.band_plan;
     if (!bp) continue;

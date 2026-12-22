@@ -248,7 +248,7 @@ async function showFootnotes(ids, box, status, list) {
     }
     list.innerHTML = ids.map((id) => `<dt>${esc(id)}</dt><dd>${esc(footnotes[id.trim()] || "Teksten finnes ikke i kildene.")}</dd>`).join("");
     status.hidden = true;
-  } catch (e) {
+  } catch {
     delete box.dataset.loaded;   // closing and opening again retries
     status.textContent = "Kunne ikke hente fotnotene. Lukk og åpne for å prøve igjen.";
   }

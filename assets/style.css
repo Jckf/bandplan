@@ -1,7 +1,11 @@
-@font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/barlow-400.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/barlow-500.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/barlow-600.woff2") format("woff2"); }
+@font-face { font-family: Barlow; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/barlow-400.woff2") format("woff2"); }
+
+@font-face { font-family: Barlow; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/barlow-500.woff2") format("woff2"); }
+
+@font-face { font-family: Barlow; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/barlow-600.woff2") format("woff2"); }
+
 @font-face { font-family: "Barlow Condensed"; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/barlow-condensed-500.woff2") format("woff2"); }
+
 @font-face { font-family: "Barlow Condensed"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/barlow-condensed-600.woff2") format("woff2"); }
 
 :root {
@@ -25,7 +29,9 @@
   --no: #8a2b2b;
   --on-colour: #0f2a33;   /* text on amber and on the coloured blocks, in both themes */
   --th: #f3f6f6;
+
   color-scheme: light;
+
   --body: "Barlow", system-ui, sans-serif;
   --cond: "Barlow Condensed", "Barlow", system-ui, sans-serif;
 }
@@ -43,12 +49,14 @@
   --ok: #6ad3a6;
   --no: #f29a9a;
   --th: #0f2830;
+
   color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+/* Safari on iPhone only knows the prefixed form. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; } /* stylelint-disable-line property-no-vendor-prefix */
 
 body {
   margin: 0;
@@ -126,6 +134,7 @@ button, input { font: inherit; color: inherit; }
 
 /* The message lies over what is below, so nothing moves when it appears. */
 .lookup { position: relative; }
+
 .lookup-error {
   position: absolute;
   top: 100%;
@@ -138,15 +147,17 @@ button, input { font: inherit; color: inherit; }
   border-radius: 4px;
   background: var(--panel);
   color: var(--no);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 25%);
 }
 
 .switch { display: flex; flex-wrap: wrap; border: 0; margin: 0; padding: 0; }
 .switch label { display: block; margin: 0; }
+
 /* A grid, so the group is no wider than the two choices and ends at the page edge. */
 .top .switch { display: grid; grid-template-columns: auto auto; }
 .top .switch legend { float: left; grid-column: 1 / -1; }
 .switch input { position: absolute; opacity: 0; }
+
 .switch span {
   display: inline-block;
   padding: 0.6rem 1rem;
@@ -156,6 +167,7 @@ button, input { font: inherit; color: inherit; }
 }
 .switch label:first-of-type span { border-radius: 4px 0 0 4px; border-right: 0; }
 .switch label:last-of-type span { border-radius: 0 4px 4px 0; }
+
 /* Selected is ink, not amber: amber is kept for the amateur service. */
 .switch input:checked + span { background: var(--ink); color: var(--paper); font-weight: 600; }
 .switch input:focus-visible + span { outline: 3px solid var(--needle); outline-offset: 2px; }
@@ -229,6 +241,7 @@ button, input { font: inherit; color: inherit; }
 .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.5rem; }
 .panel h2 { margin: 0; font: 600 1.35rem/1.2 var(--cond); color: var(--dial-text); }
 .panel h3, .pick legend { margin: 1.5rem 0 0.5rem; padding: 0; font: 600 1.05rem/1.2 var(--cond); color: var(--dial-text); }
+
 .panel-head button {
   width: 2.25rem; height: 2.25rem;
   border: 1px solid var(--dial-edge); border-radius: 4px;
@@ -266,7 +279,7 @@ button, input { font: inherit; color: inherit; }
   color: var(--ink);
   font-size: 0.875rem;
   line-height: 1.35;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 2px 10px rgb(0 0 0 / 35%);
   pointer-events: none;
 }
 .tip strong, .tip span { display: block; }
@@ -401,6 +414,7 @@ ul.plain li { margin: 0.2rem 0; }
 .hits section:first-child h2 { margin-top: 0; }
 .hits ul.plain { list-style: none; padding: 0; }
 .hits li { display: grid; grid-template-columns: 13.5rem 1fr; align-items: baseline; gap: 0.75rem; margin: 0.3rem 0; }
+
 @media (max-width: 860px) {
   .hits li { grid-template-columns: 1fr; gap: 0.2rem; margin: 0.8rem 0; }
   .hits .plainbtn { justify-self: start; }

@@ -30,8 +30,8 @@ export function createStrip(canvas, tip, ui, on) {
     // Round a position to a precision that makes sense at the current zoom.
     snap(hz) {
       const perPx = v.hzAt(v.xOf(hz) + 1) - hz;
-      const step = Math.pow(10, Math.ceil(Math.log10(Math.max(perPx, 1))));
-      return Math.max(Math.round(hz / step) * step, 1);
+      const grid = Math.pow(10, Math.ceil(Math.log10(Math.max(perPx, 1))));
+      return Math.max(Math.round(hz / grid) * grid, 1);
     },
   };
 
