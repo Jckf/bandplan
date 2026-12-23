@@ -4,6 +4,11 @@
 // the background, so a visit always starts fast and the next visit has the
 // newest files. When a refreshed file differs from the saved one, open pages
 // are told so they can offer a reload. There is no version number to bump.
+//
+// "Differs" means the bytes. The server's ETag and Last-Modified cannot be
+// used: GitHub Pages builds them from the time each of its servers unpacked
+// the deploy, so the same unchanged file comes with different ones depending
+// on which server answers, and all of them change on every push.
 
 const CACHE = "bandplan";
 
@@ -54,7 +59,10 @@ async function announceUpdate() {
   for (const client of await self.clients.matchAll()) client.postMessage({ type: "updated" });
 }
 
-const stamp = (response) => response.headers.get("etag") || response.headers.get("last-modified");
+async function differs(a, b) {
+  const [x, y] = (await Promise.all([a.arrayBuffer(), b.arrayBuffer()])).map((buffer) => new Uint8Array(buffer));
+  return x.length !== y.length || x.some((byte, i) => byte !== y[i]);
+}
 
 self.addEventListener("fetch", (event) => {
   const request = event.request;
@@ -64,11 +72,13 @@ self.addEventListener("fetch", (event) => {
   const key = request.mode !== "navigate" ? request : url.pathname.endsWith("regler.html") ? "regler.html" : "./";
   event.respondWith(caches.open(CACHE).then(async (cache) => {
     const cached = await cache.match(key);
+    // A second copy to compare with: the page reads the first one.
+    const saved = cached && cached.clone();
     // no-cache: ask the server every time. Otherwise the browser's own cache can
     // answer, and a stale copy would be saved again as if it were fresh.
-    const fresh = fetch(request, { cache: "no-cache" }).then((response) => {
+    const fresh = fetch(request, { cache: "no-cache" }).then(async (response) => {
       if (response.ok) {
-        if (cached && stamp(cached) && stamp(response) && stamp(cached) !== stamp(response)) announceUpdate();
+        if (saved && await differs(saved, response.clone())) announceUpdate();
         cache.put(key, response.clone());
       }
       return response;
