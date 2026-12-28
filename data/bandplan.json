@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-28",
  "description": "Frequency allocations for Norway, 0 Hz - 3000 GHz, layered by authority. amateur.transmit is true where the regulation permits amateur transmission. Footnote texts are in data/nkom/allocations.json and data/cept/eca.json.",
  "precedence": [
   {
@@ -51,7 +51,7 @@
    "title": "European Table of Frequency Allocations and Applications (ECA Table, ERC Report 25)",
    "url": "https://efis.cept.org/sitecontent.jsp?sitecontent=ecatable",
    "csv": "https://efis.cept.org/reports/ReportDownloader?reportid=3",
-   "retrieved": "2026-12-21",
+   "retrieved": "2026-12-28",
    "note": "itu_region1 is the ITU Radio Regulations Region 1 allocation as given in the ECA table (footnotes limited to those applicable to CEPT)."
   },
   "nkom": {
@@ -60,7 +60,7 @@
    "url": "https://frekvens.nkom.no/#/main",
    "api": "https://frekvens.nkom.no/frekvensportalen_service/rest/allocations",
    "table_updated": "2023-04-13",
-   "retrieved": "2026-12-21"
+   "retrieved": "2026-12-28"
   },
   "regulation": {
    "publisher": "Nasjonal kommunikasjonsmyndighet (Nkom)",
@@ -78,7 +78,7 @@
    "id": "FOR-2012-01-19-77",
    "url": "https://lovdata.no/dokument/SF/forskrift/2012-01-19-77",
    "last_amended": "FOR-2023-04-25-624 fra 01.05.2023",
-   "retrieved": "2026-12-21",
+   "retrieved": "2026-12-28",
    "note": "Parsed from Lovdata's consolidated text by tools/licence_exempt.py. Frequencies and the headline limit are extracted; all other conditions are the regulation's own wording."
   },
   "licences": {
@@ -86,7 +86,7 @@
    "title": "Frekvensportalen – tillatelser",
    "url": "https://frekvens.nkom.no/#/spektrum",
    "api": "https://frekvens.nkom.no/frekvensportalen_service/rest/rightofuseinfos",
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-28",
    "note": "Not every licence in Norway: Nkom lists the spectrum licences and a selection of others."
   },
   "airports": {
@@ -94,7 +94,7 @@
    "title": "AIP Norge, AD 2: ATS communication facilities (2.18) and radio navigation and landing aids (2.19)",
    "url": "https://aim-prod.avinor.no/no/AIP/",
    "edition": "2026-11-26",
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-28",
    "note": "Voice frequencies are 8.33 kHz channel names as printed, not exact carrier frequencies."
   }
  },

@@ -4,7 +4,7 @@
   "title": "European Table of Frequency Allocations and Applications (ECA Table, ERC Report 25)",
   "url": "https://efis.cept.org/sitecontent.jsp?sitecontent=ecatable",
   "csv": "https://efis.cept.org/reports/ReportDownloader?reportid=3",
-  "retrieved": "2026-12-21",
+  "retrieved": "2026-12-28",
   "note": "itu_region1 is the ITU Radio Regulations Region 1 allocation as given in the ECA table (footnotes limited to those applicable to CEPT)."
  },
  "footnotes": {
