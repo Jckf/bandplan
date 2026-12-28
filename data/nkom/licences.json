@@ -4,7 +4,7 @@
   "title": "Frekvensportalen – tillatelser",
   "url": "https://frekvens.nkom.no/#/spektrum",
   "api": "https://frekvens.nkom.no/frekvensportalen_service/rest/rightofuseinfos",
-  "retrieved": "2026-12-22",
+  "retrieved": "2026-12-28",
   "note": "Not every licence in Norway: Nkom lists the spectrum licences and a selection of others."
  },
  "licences": [
